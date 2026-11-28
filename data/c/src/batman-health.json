@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T06:26:25.525Z",
+ "runAt": "2026-11-28T18:43:25.189Z",
  "mode": "full",
- "total": 98,
+ "total": 91,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 61,
-   "prevCount": 52,
+   "count": 53,
+   "prevCount": 61,
    "error": "",
    "notes": [
-    "açık veri: 56 seans",
-    "biletinial.com/tr-tr/tiyatro/batman: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 49 seans",
+    "biletinial.com/tr-tr/tiyatro/batman: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/batman: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 95,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:26:25.525Z",
-   "okCount": 61
+   "lastOk": "2026-11-28T18:43:25.189Z",
+   "okCount": 53
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 126,
-   "failStreak": 4,
+   "seconds": 141,
+   "failStreak": 5,
    "lastOk": "2026-11-26T07:02:55.194Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -80,7 +80,7 @@
    "error": "",
    "notes": [
     "allevents.in/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/batman/all: 0 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/batman/all: 0 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/concerts: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/parties: 0 bağlantı, 10 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/comedy: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
@@ -88,8 +88,8 @@
     "allevents.in/batman/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 171,
-   "failStreak": 20,
+   "seconds": 176,
+   "failStreak": 21,
    "lastOk": "2026-11-18T13:02:04.821Z",
    "okCount": null
   },
@@ -99,17 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 8,
-   "prevCount": 9,
+   "count": 10,
+   "prevCount": 8,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/batman: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. 90’lar Türkçe Pop Party |  |  |  | 2026-11-27)"
+    "www.biletimgo.com/sehir-etkinlikleri/batman: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 24,
+   "seconds": 30,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:26:25.525Z",
-   "okCount": 8
+   "lastOk": "2026-11-28T18:43:25.189Z",
+   "okCount": 10
   }
  }
 }

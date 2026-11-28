@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T06:25:58.117Z",
+ "runAt": "2026-11-28T18:43:30.571Z",
  "mode": "full",
- "total": 88,
+ "total": 78,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 81,
-   "prevCount": 71,
+   "count": 71,
+   "prevCount": 81,
    "error": "",
    "notes": [
-    "açık veri: 72 seans",
+    "açık veri: 63 seans",
     "biletinial.com/tr-tr/tiyatro/bolu: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bolu: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bolu: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 86,
+   "seconds": 85,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:25:58.117Z",
-   "okCount": 81
+   "lastOk": "2026-11-28T18:43:30.571Z",
+   "okCount": 71
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 150,
-   "failStreak": 4,
+   "seconds": 137,
+   "failStreak": 5,
    "lastOk": "2026-11-26T06:57:30.495Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/bolu/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bolu/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 155,
-   "failStreak": 25,
+   "seconds": 156,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:25:58.117Z",
+   "lastOk": "2026-11-28T18:43:30.571Z",
    "okCount": 1
   }
  }

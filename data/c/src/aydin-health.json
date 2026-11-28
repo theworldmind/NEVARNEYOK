@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T06:26:10.231Z",
+ "runAt": "2026-11-28T18:43:58.867Z",
  "mode": "full",
- "total": 132,
+ "total": 126,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 122,
-   "prevCount": 116,
+   "count": 109,
+   "prevCount": 122,
    "error": "",
    "notes": [
-    "açık veri: 87 seans, 11 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/aydin: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 77 seans, 10 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/aydin: 48 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aydin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 104,
+   "seconds": 113,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:26:10.231Z",
-   "okCount": 122
+   "lastOk": "2026-11-28T18:43:58.867Z",
+   "okCount": 109
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 630,
-   "failStreak": 4,
+   "seconds": 679,
+   "failStreak": 5,
    "lastOk": "2026-11-26T06:57:30.435Z",
    "okCount": 38
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -73,25 +73,25 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": false,
-   "status": "bos",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 3,
    "prevCount": 0,
    "error": "",
    "notes": [
-    "allevents.in/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/all: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/comedy: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/performances: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/all: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/concerts: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/parties: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/comedy: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/performances: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/workshops: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 179,
-   "failStreak": 25,
-   "lastOk": null,
-   "okCount": null
+   "seconds": 170,
+   "failStreak": 0,
+   "lastOk": "2026-11-28T18:43:58.867Z",
+   "okCount": 3
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 2,
+   "count": 3,
    "prevCount": 2,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/aydin: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 10,
+   "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:26:10.231Z",
-   "okCount": 2
+   "lastOk": "2026-11-28T18:43:58.867Z",
+   "okCount": 3
   }
  }
 }

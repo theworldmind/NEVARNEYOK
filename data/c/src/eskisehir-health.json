@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T06:32:04.628Z",
+ "runAt": "2026-11-28T18:50:02.057Z",
  "mode": "full",
- "total": 347,
+ "total": 333,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 246,
-   "prevCount": 233,
+   "count": 227,
+   "prevCount": 246,
    "error": "",
    "notes": [
-    "açık veri: 230 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/eskisehir: 90 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 208 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 84 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/eskisehir: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/eskisehir: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 136,
+   "seconds": 133,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:32:04.628Z",
-   "okCount": 246
+   "lastOk": "2026-11-28T18:50:02.057Z",
+   "okCount": 227
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1124,
-   "failStreak": 4,
+   "seconds": 1091,
+   "failStreak": 5,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -76,11 +76,11 @@
    "ok": true,
    "status": "calisiyor",
    "count": 28,
-   "prevCount": 31,
+   "prevCount": 28,
    "error": "",
    "notes": [
     "allevents.in/eskisehir: 18 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/all: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/all: 31 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/concerts: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/parties: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,9 +88,9 @@
     "allevents.in/eskisehir/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 186,
+   "seconds": 178,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:32:04.628Z",
+   "lastOk": "2026-11-28T18:50:02.057Z",
    "okCount": 28
   },
   "biletimgo": {
@@ -99,17 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
-   "prevCount": 12,
+   "count": 12,
+   "prevCount": 11,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. PANDAMI MUSIC | 27 Kasım Cuma |  |  | 2026-11-27)"
+    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 26,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:32:04.628Z",
-   "okCount": 11
+   "lastOk": "2026-11-28T18:50:02.057Z",
+   "okCount": 12
   },
   "efkm": {
    "id": "efkm",
@@ -123,9 +122,9 @@
    "notes": [
     "www.efkm.com.tr/etkinlikler: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 14,
+   "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:32:04.628Z",
+   "lastOk": "2026-11-28T18:50:02.057Z",
    "okCount": 15
   }
  }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T06:43:28.799Z",
+ "runAt": "2026-11-28T19:00:58.590Z",
  "mode": "full",
- "total": 53,
+ "total": 47,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 50,
-   "prevCount": 44,
+   "count": 43,
+   "prevCount": 50,
    "error": "",
    "notes": [
-    "açık veri: 45 seans",
-    "biletinial.com/tr-tr/tiyatro/kirklareli: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 38 seans",
+    "biletinial.com/tr-tr/tiyatro/kirklareli: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kirklareli: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kirklareli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 93,
+   "seconds": 96,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:43:28.799Z",
-   "okCount": 50
+   "lastOk": "2026-11-28T19:00:58.590Z",
+   "okCount": 43
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 909,
-   "failStreak": 4,
+   "seconds": 901,
+   "failStreak": 5,
    "lastOk": "2026-11-26T07:15:58.276Z",
    "okCount": 37
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/kirklareli/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/kirklareli/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 25,
+   "seconds": 157,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-11-28T06:43:28.799Z",
+   "lastOk": "2026-11-28T19:00:58.590Z",
    "okCount": 3
   }
  }
