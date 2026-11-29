@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T20:45:20.738Z",
- "mode": "refresh",
- "total": 2595,
+ "runAt": "2026-11-29T12:17:58.072Z",
+ "mode": "full",
+ "total": 2440,
  "written": true,
  "sources": {
   "biletix": {
@@ -10,17 +10,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 531,
-   "prevCount": 663,
+   "count": 632,
+   "prevCount": 531,
    "error": "",
    "notes": [
-    "açık veri: 383 seans, 376 detay sayfası, dizinde 3287 kayıt",
+    "açık veri: 376 seans, 370 detay sayfası, dizinde 3255 kayıt",
     "elenen: etkinlik değil 2 (ör. Ofest Ankara - Kombine | Milyon Performance Hall Ankara |  | Ankara | 2026-12-11)"
    ],
-   "seconds": 254,
+   "seconds": 447,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 531
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 632
   },
   "biletinial": {
    "id": "biletinial",
@@ -28,17 +28,21 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 1723,
-   "prevCount": 1830,
+   "count": 1718,
+   "prevCount": 1723,
    "error": "",
    "notes": [
-    "açık veri: 1204 seans, 100 detay sayfası",
-    "elenen: etkinlik değil 1 (ör. Beşiktaş - Galatasaray Derbi Heyecanı | Nergiz Gösteri Merkezi Salon 1-svgli |  | Ankara | 2026-11-30); geçmiş 20 (ör. 6.2.2. Evrenin Merkezine Yolculuk |  |  |  | 2026-11-13)"
+    "açık veri: 1196 seans, 99 detay sayfası",
+    "biletinial.com/tr-tr/sehrineozel/ankara: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/tiyatro/ankara: 152 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/ankara: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/ankara: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Beşiktaş - Galatasaray Derbi Heyecanı | Nergiz Gösteri Merkezi Salon 1-svgli |  | Ankara | 2026-11-30)"
    ],
-   "seconds": 69,
+   "seconds": 156,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 1723
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 1718
   },
   "sanatcepte": {
    "id": "sanatcepte",
@@ -46,14 +50,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 311,
-   "prevCount": 346,
+   "count": 337,
+   "prevCount": 311,
    "error": "",
-   "notes": [],
-   "seconds": 37,
+   "notes": [
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler?search=ankara: 136 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 378 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 99,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 311
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 337
   },
   "bubilet": {
    "id": "bubilet",
@@ -64,9 +71,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 9,
-   "failStreak": 9,
+   "notes": [
+    "www.bubilet.com.tr/ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 14,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -76,14 +85,18 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 20,
+   "count": 49,
    "prevCount": 20,
    "error": "",
-   "notes": [],
-   "seconds": 54,
+   "notes": [
+    "www.passo.com.tr/tr/kategori/konser/4615: 12 bağlantı, 0 yapısal, 26 JSON kaydı, durum 200",
+    "www.passo.com.tr/tr/arama?city=Ankara: 408 bağlantı, 0 yapısal, 491 JSON kaydı, durum 200, daha fazla düğmesi sınıra ulaştı (liste kesilmiş olabilir)",
+    "elenen: geçmiş 85 (ör. Trendyol 1.Lig Karşılaşmaları |  |  |  | 0001-01-01); etkinlik değil 55 (ör. Arca Çorum FK - Kocaelispor | Çorum Şehir Stadyumu |  |  | 2026-11-29)"
+   ],
+   "seconds": 566,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 20
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 49
   },
   "mobilet": {
    "id": "mobilet",
@@ -94,9 +107,12 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.mobilet.com/tr/search/?city=ankara: 20 bağlantı, 0 yapısal, 20 JSON kaydı, durum 200",
+    "elenen: geçmiş 20 (ör. Tarihi Haliç’te Kano Deneyimi |  |  |  | 2026-11-01)"
+   ],
+   "seconds": 61,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -109,9 +125,12 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 11,
-   "failStreak": 9,
+   "notes": [
+    "iticket.com.tr/tr/events: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/en/events/music: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 21,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -121,29 +140,34 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 8,
    "prevCount": 9,
    "error": "",
    "notes": [
-    "açık veri: 9 seans"
+    "açık veri: 8 seans"
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 9
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 8
   },
   "tiyatrolar": {
    "id": "tiyatrolar",
    "name": "tiyatrolar.com.tr",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
-   "notes": [],
-   "seconds": 2,
-   "failStreak": 0,
+   "notes": [
+    "tiyatrolar.com.tr/ankara-tiyatro-oyunlari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/tiyatro-oyunlari?sehir=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "site haritası: 2000 adres",
+    "elenen: geçmiş 79 (ör. Ceren Kaçar |  |  |  | 2025-05-14); etkinlik değil 2 (ör. Getto |  |  |  | 2027-05-26)"
+   ],
+   "seconds": 98,
+   "failStreak": 1,
    "lastOk": "2026-11-28T20:45:20.738Z",
    "okCount": 1
   },
@@ -154,12 +178,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 13,
-   "prevCount": 14,
+   "prevCount": 13,
    "error": "",
-   "notes": [],
-   "seconds": 6,
+   "notes": [
+    "ticket.bilkent.edu.tr/: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 7,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
+   "lastOk": "2026-11-29T12:17:58.072Z",
    "okCount": 13
   },
   "biletino": {
@@ -171,9 +197,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "biletino.com/tr/ankara/: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 8,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -184,14 +212,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 30,
-   "prevCount": 31,
+   "prevCount": 30,
    "error": "",
    "notes": [
     "açık veri: 30 seans"
    ],
-   "seconds": 19,
+   "seconds": 18,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
+   "lastOk": "2026-11-29T12:17:58.072Z",
    "okCount": 30
   },
   "cso": {
@@ -203,9 +231,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "liste açılmadı: https://www.cso.gov.tr/tr/konserler (page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.cso.gov.tr/tr/konserler\nCall log:\n  - navigating to \"https://www.cso.gov.tr/tr/konserler\", waiting until \"domcontentloaded\"\n)"
+   ],
+   "seconds": 1,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -218,9 +248,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.ankara.bel.tr/sehir-tiyatrolari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 8,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -233,9 +265,12 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.ankara.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 20 takvim satırı, durum 200",
+    "elenen: geçmiş 20 (ör. Anneler Günü Kadınlar Matinesi | Ankara Büyükşehir Belediyesi Başkent Sosyal Tesisi Salonu |  | Ankara | 2026-05-10)"
+   ],
+   "seconds": 6,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -248,9 +283,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.cankaya.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 6,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -263,9 +300,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.yenimahalle.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 8,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -278,9 +317,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "www.kecioren.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
+   ],
+   "seconds": 6,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -293,9 +334,12 @@
    "count": 0,
    "prevCount": 1,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 3,
+   "notes": [
+    "www.etimesgut.bel.tr/etkinlikler: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 7 (ör. BİR TROYA HİKAYESİ |  |  | Ankara | 2026-11-09)"
+   ],
+   "seconds": 13,
+   "failStreak": 4,
    "lastOk": "2026-11-27T12:53:04.683Z",
    "okCount": 1
   },
@@ -312,8 +356,8 @@
     "açık veri: 6 seans",
     "elenen: geçmiş 6 (ör. Cumhuriyet Bayramı Özel Musiki Muallim Mektebi Öğrencileri Konseri | Musiki Muallim Mektebi |  | Ankara | 2026-11-01)"
    ],
-   "seconds": 7,
-   "failStreak": 9,
+   "seconds": 8,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -326,9 +370,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "kkm.metu.edu.tr/tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
+   ],
+   "seconds": 10,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   },
@@ -336,45 +382,55 @@
    "id": "akansel",
    "name": "Akansel",
    "kind": "mekan",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 2,
    "prevCount": 2,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 1,
-   "lastOk": "2026-11-28T12:04:47.313Z",
+   "notes": [
+    "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
+   ],
+   "seconds": 8,
+   "failStreak": 0,
+   "lastOk": "2026-11-29T12:17:58.072Z",
    "okCount": 2
   },
   "cermodern": {
    "id": "cermodern",
    "name": "CerModern",
    "kind": "mekan",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 6,
    "prevCount": 7,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 5,
-   "lastOk": "2026-11-26T12:57:36.487Z",
-   "okCount": 7
+   "notes": [
+    "www.cermodern.org/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200",
+    "elenen: geçmiş 1 (ör. CerEdebiyat Kitap Kulübü | CerModern |  | Ankara | 2026-11-28)"
+   ],
+   "seconds": 7,
+   "failStreak": 0,
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 6
   },
   "erimtan": {
    "id": "erimtan",
    "name": "Erimtan Müzesi",
    "kind": "mekan",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 11,
    "prevCount": 11,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 1,
-   "lastOk": "2026-11-28T12:04:47.313Z",
+   "notes": [
+    "erimtanmuseum.org/tr/takvim?&month=11&year=2026: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 20 takvim satırı, durum 200",
+    "erimtanmuseum.org/tr/takvim?&month=12&year=2026: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 9 takvim satırı, durum 200",
+    "afiş: 11/11 etkinlik sayfasından",
+    "elenen: geçmiş 18 (ör. Eski Ankara Hafıza Rotaları | Erimtan Arkeoloji ve Sanat Müzesi |  | Ankara | 2026-11-01)"
+   ],
+   "seconds": 25,
+   "failStreak": 0,
+   "lastOk": "2026-11-29T12:17:58.072Z",
    "okCount": 11
   },
   "film-ankara": {
@@ -389,8 +445,8 @@
    "notes": [
     "açık veri: 0 seans, programda 69 film"
    ],
-   "seconds": 4,
-   "failStreak": 13,
+   "seconds": 2,
+   "failStreak": 14,
    "lastOk": null,
    "okCount": null
   },
@@ -401,28 +457,37 @@
    "ok": true,
    "status": "calisiyor",
    "count": 5,
-   "prevCount": 6,
+   "prevCount": 5,
    "error": "",
    "notes": [
     "açık veri: 5 seans, 2 gün okundu, 0 mekân adı"
    ],
    "seconds": 71,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
+   "lastOk": "2026-11-29T12:17:58.072Z",
    "okCount": 5
   },
   "radar": {
    "id": "radar",
    "name": "Radar Türkiye",
    "kind": "toplayici",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
-   "notes": [],
-   "seconds": 530,
-   "failStreak": 0,
+   "notes": [
+    "www.radarturkiye.com/ankara-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 664,
+   "failStreak": 1,
    "lastOk": "2026-11-28T20:45:20.738Z",
    "okCount": 1
   },
@@ -432,16 +497,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 97,
-   "prevCount": 158,
+   "count": 152,
+   "prevCount": 97,
    "error": "",
    "notes": [
-    "elenen: etkinlik değil 1 (ör. UZI in Ankara |  |  |  | 2026-11-28)"
+    "allevents.in/ankara: 68 bağlantı, 56 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/all: 71 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/concerts: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/music: 47 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/parties: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/comedy: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/performances: 44 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/theatre: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 43,
+   "seconds": 392,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 97
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 152
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -449,16 +521,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 91,
-   "prevCount": 101,
+   "count": 86,
+   "prevCount": 91,
    "error": "",
    "notes": [
-    "elenen: etkinlik değil 10 (ör. BİBLO & FİGÜR BOYAMA WORKSHOP ANKARA |  |  |  | 2026-11-28)"
+    "www.biletimgo.com/sehir-etkinlikleri/ankara: 86 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 11 (ör. W'EQUAL | ODTÜ Kültür ve Kongre Merkezi | Kültür ve Kongre Merkezi, ODTÜ - Çankaya / Ankara, Ankara |  | 2026-11-28); etkinlik değil 1 (ör. Parfüm Workshop | Ankara Parfüm Atölyesi |  |  |  | 2026-11-29)"
    ],
-   "seconds": 154,
+   "seconds": 148,
    "failStreak": 0,
-   "lastOk": "2026-11-28T20:45:20.738Z",
-   "okCount": 91
+   "lastOk": "2026-11-29T12:17:58.072Z",
+   "okCount": 86
   },
   "ra": {
    "id": "ra",
@@ -469,9 +542,11 @@
    "count": 0,
    "prevCount": 0,
    "error": "",
-   "notes": [],
-   "seconds": 0,
-   "failStreak": 9,
+   "notes": [
+    "ra.co/events/tr/ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 5,
+   "failStreak": 10,
    "lastOk": null,
    "okCount": null
   }
