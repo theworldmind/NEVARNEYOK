@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T05:51:49.727Z",
+ "runAt": "2026-11-29T19:09:29.900Z",
  "mode": "full",
- "total": 158,
+ "total": 151,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 138,
-   "prevCount": 130,
+   "count": 130,
+   "prevCount": 138,
    "error": "",
    "notes": [
-    "açık veri: 130 seans",
-    "biletinial.com/tr-tr/tiyatro/gaziantep: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 122 seans",
+    "biletinial.com/tr-tr/tiyatro/gaziantep: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/gaziantep: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/gaziantep: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 104,
+   "seconds": 100,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:49.727Z",
-   "okCount": 138
+   "lastOk": "2026-11-29T19:09:29.900Z",
+   "okCount": 130
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 189,
-   "failStreak": 6,
+   "seconds": 162,
+   "failStreak": 7,
    "lastOk": "2026-11-26T07:08:26.718Z",
    "okCount": 57
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -76,11 +76,11 @@
    "ok": true,
    "status": "calisiyor",
    "count": 14,
-   "prevCount": 15,
+   "prevCount": 14,
    "error": "",
    "notes": [
     "allevents.in/gaziantep: 19 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/all: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/all: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/gaziantep/concerts: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/gaziantep/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/gaziantep/comedy: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,9 +88,9 @@
     "allevents.in/gaziantep/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/gaziantep/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 180,
+   "seconds": 195,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:49.727Z",
+   "lastOk": "2026-11-29T19:09:29.900Z",
    "okCount": 14
   },
   "biletimgo": {
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   }

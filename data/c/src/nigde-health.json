@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T06:09:14.248Z",
+ "runAt": "2026-11-29T19:23:23.362Z",
  "mode": "full",
- "total": 88,
+ "total": 78,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 74,
-   "prevCount": 64,
+   "count": 64,
+   "prevCount": 74,
    "error": "",
    "notes": [
-    "açık veri: 68 seans",
+    "açık veri: 58 seans",
     "biletinial.com/tr-tr/tiyatro/nigde: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/nigde: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/nigde: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 85,
+   "seconds": 90,
    "failStreak": 0,
-   "lastOk": "2026-11-29T06:09:14.248Z",
-   "okCount": 74
+   "lastOk": "2026-11-29T19:23:23.362Z",
+   "okCount": 64
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 138,
-   "failStreak": 6,
+   "seconds": 126,
+   "failStreak": 7,
    "lastOk": "2026-11-26T07:21:26.103Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 27,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   },
@@ -76,7 +76,7 @@
    "ok": true,
    "status": "calisiyor",
    "count": 15,
-   "prevCount": 18,
+   "prevCount": 15,
    "error": "",
    "notes": [
     "allevents.in/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,9 +88,9 @@
     "allevents.in/nigde/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/nigde/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 173,
+   "seconds": 169,
    "failStreak": 0,
-   "lastOk": "2026-11-29T06:09:14.248Z",
+   "lastOk": "2026-11-29T19:23:23.362Z",
    "okCount": 15
   },
   "biletimgo": {
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 7,
-   "failStreak": 27,
+   "seconds": 5,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   }

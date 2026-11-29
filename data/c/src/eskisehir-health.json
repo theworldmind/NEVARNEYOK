@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T05:51:37.408Z",
+ "runAt": "2026-11-29T19:08:52.923Z",
  "mode": "full",
- "total": 304,
+ "total": 295,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 238,
-   "prevCount": 227,
+   "count": 220,
+   "prevCount": 238,
    "error": "",
    "notes": [
-    "açık veri: 222 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/eskisehir: 84 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/eskisehir: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 199 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 79 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/eskisehir: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/eskisehir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/eskisehir: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 132,
+   "seconds": 121,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:37.408Z",
-   "okCount": 238
+   "lastOk": "2026-11-29T19:08:52.923Z",
+   "okCount": 220
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1067,
-   "failStreak": 6,
+   "seconds": 708,
+   "failStreak": 7,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 27,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 26,
-   "prevCount": 28,
+   "count": 30,
+   "prevCount": 26,
    "error": "",
    "notes": [
-    "allevents.in/eskisehir: 16 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/all: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/concerts: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir: 19 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/all: 32 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/concerts: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/parties: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/performances: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 172,
+   "seconds": 197,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:37.408Z",
-   "okCount": 26
+   "lastOk": "2026-11-29T19:08:52.923Z",
+   "okCount": 30
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,15 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 11,
-   "prevCount": 12,
+   "prevCount": 11,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. Waidmann Gothic Night @ Orfe |  |  |  | 2026-11-28)"
+    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 25,
+   "seconds": 24,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:37.408Z",
+   "lastOk": "2026-11-29T19:08:52.923Z",
    "okCount": 11
   },
   "efkm": {
@@ -125,7 +124,7 @@
    ],
    "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:51:37.408Z",
+   "lastOk": "2026-11-29T19:08:52.923Z",
    "okCount": 15
   }
  }

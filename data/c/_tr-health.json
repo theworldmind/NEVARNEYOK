@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T05:45:29.134Z",
+ "runAt": "2026-11-29T19:02:19.261Z",
  "mode": "full",
- "total": 4820,
+ "total": 4807,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -10,16 +10,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 1053,
+   "count": 1036,
    "prevCount": 1053,
    "error": "",
    "notes": [
-    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 384 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 375 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 89,
+   "seconds": 101,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:45:29.134Z",
-   "okCount": 1053
+   "lastOk": "2026-11-29T19:02:19.261Z",
+   "okCount": 1036
   },
   "akansel": {
    "id": "akansel",
@@ -33,9 +33,9 @@
    "notes": [
     "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
    ],
-   "seconds": 10,
+   "seconds": 8,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:45:29.134Z",
+   "lastOk": "2026-11-29T19:02:19.261Z",
    "okCount": 7
   },
   "dob": {
@@ -44,16 +44,16 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 209,
+   "count": 208,
    "prevCount": 209,
    "error": "",
    "notes": [
-    "açık veri: 209 seans"
+    "açık veri: 208 seans"
    ],
    "seconds": 18,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:45:29.134Z",
-   "okCount": 209
+   "lastOk": "2026-11-29T19:02:19.261Z",
+   "okCount": 208
   },
   "tiyatrolar": {
    "id": "tiyatrolar",
@@ -61,22 +61,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 36,
-   "prevCount": 37,
+   "count": 37,
+   "prevCount": 36,
    "error": "",
    "notes": [
-    "tiyatrolar.com.tr/: 220 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/: 221 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "tiyatrolar.com.tr/sahnedekiler/?tip=1: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 31 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "tiyatrolar.com.tr/sahnedekiler/?tip=3: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: etkinlik değil 22 (ör. Aşk Olsun Shakespeare |  |  |  | 2026-12-08); geçmiş 352 (ör. Vazgeçtim Balık Olmaktan |  |  |  | 2026-10-29)"
+    "elenen: etkinlik değil 30 (ör. Aşk Olsun Shakespeare |  |  |  | 2026-12-08); geçmiş 354 (ör. Çok Küçük Bir İhtimalin Hikayesi |  |  |  | 2026-04-27)"
    ],
-   "seconds": 208,
+   "seconds": 219,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:45:29.134Z",
-   "okCount": 36
+   "lastOk": "2026-11-29T19:02:19.261Z",
+   "okCount": 37
   },
   "iticket": {
    "id": "iticket",
@@ -97,8 +97,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 319,
-   "failStreak": 9,
+   "seconds": 294,
+   "failStreak": 10,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -108,17 +108,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 6290,
-   "prevCount": 6328,
+   "count": 6102,
+   "prevCount": 6290,
    "error": "",
    "notes": [
-    "açık veri: 3285 seans, 3215 detay sayfası, dizinde 3285 kayıt",
-    "elenen: etkinlik değil 51 (ör. FIBA 2027 Basketbol Dünya Kupası Elemeleri - Türkiye - İzlanda | Basketbol Gelişim Merkezi |  | İstanbul | 2026-11-29); kalite 31 (ör. Fırat Devecioğlu ile Psikofelsefe: Kırılganlık, Cesaret ve İlişkiler - Jung Felsefesi  - Online Katılım | Online Etkinlikler |  | İstanbul | 2026-12-04); geçmiş 91 (ör. Tufting Atölyesi - Kasım | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-11-01)"
+    "açık veri: 3129 seans, 3067 detay sayfası, dizinde 3129 kayıt",
+    "elenen: etkinlik değil 49 (ör. Yukatel Denizli Basket 2026-2027 Kombine | PAU Arena Spor Salonu |  | Denizli | 2026-11-30); kalite 31 (ör. Fırat Devecioğlu ile Psikofelsefe: Kırılganlık, Cesaret ve İlişkiler - Jung Felsefesi  - Online Katılım | Online Etkinlikler |  | İstanbul | 2026-12-04); geçmiş 91 (ör. Tufting Atölyesi - Kasım | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-11-01)"
    ],
-   "seconds": 3112,
+   "seconds": 3575,
    "failStreak": 0,
-   "lastOk": "2026-11-29T05:45:29.134Z",
-   "okCount": 6290
+   "lastOk": "2026-11-29T19:02:19.261Z",
+   "okCount": 6102
   }
  }
 }

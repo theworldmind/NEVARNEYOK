@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T06:16:55.166Z",
+ "runAt": "2026-11-29T19:33:34.520Z",
  "mode": "full",
- "total": 90,
+ "total": 84,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 82,
-   "prevCount": 74,
+   "count": 74,
+   "prevCount": 82,
    "error": "",
    "notes": [
-    "açık veri: 67 seans, 4 detay sayfası",
+    "açık veri: 60 seans, 4 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/zonguldak: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/zonguldak: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 98,
+   "seconds": 105,
    "failStreak": 0,
-   "lastOk": "2026-11-29T06:16:55.166Z",
-   "okCount": 82
+   "lastOk": "2026-11-29T19:33:34.520Z",
+   "okCount": 74
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 137,
-   "failStreak": 6,
+   "seconds": 141,
+   "failStreak": 7,
    "lastOk": "2026-11-26T07:32:12.593Z",
    "okCount": 8
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 26,
+   "failStreak": 27,
    "lastOk": null,
    "okCount": null
   },
@@ -75,8 +75,8 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 12,
-   "prevCount": 13,
+   "count": 11,
+   "prevCount": 12,
    "error": "",
    "notes": [
     "allevents.in/zonguldak: 7 bağlantı, 7 yapısal, 0 JSON kaydı, durum 200",
@@ -88,10 +88,10 @@
     "allevents.in/zonguldak/workshops: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/zonguldak/kids: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 173,
+   "seconds": 170,
    "failStreak": 0,
-   "lastOk": "2026-11-29T06:16:55.166Z",
-   "okCount": 12
+   "lastOk": "2026-11-29T19:33:34.520Z",
+   "okCount": 11
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -103,11 +103,10 @@
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. AREM & ARMAN ♠️ ZONGULDAK | 28 Kasım Cumartesi |  |  | 2026-11-28)"
+    "www.biletimgo.com/sehir-etkinlikleri/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 9,
-   "failStreak": 1,
+   "seconds": 6,
+   "failStreak": 2,
    "lastOk": "2026-11-28T19:15:12.452Z",
    "okCount": 1
   }
