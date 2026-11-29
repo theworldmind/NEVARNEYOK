@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T19:15:12.452Z",
+ "runAt": "2026-11-29T06:16:55.166Z",
  "mode": "full",
- "total": 88,
+ "total": 90,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 74,
-   "prevCount": 85,
+   "count": 82,
+   "prevCount": 74,
    "error": "",
    "notes": [
-    "açık veri: 60 seans, 4 detay sayfası",
+    "açık veri: 67 seans, 4 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/zonguldak: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/zonguldak: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 102,
+   "seconds": 98,
    "failStreak": 0,
-   "lastOk": "2026-11-28T19:15:12.452Z",
-   "okCount": 74
+   "lastOk": "2026-11-29T06:16:55.166Z",
+   "okCount": 82
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 173,
-   "failStreak": 5,
+   "seconds": 137,
+   "failStreak": 6,
    "lastOk": "2026-11-26T07:32:12.593Z",
    "okCount": 8
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": null,
    "okCount": null
   },
@@ -75,38 +75,39 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 13,
-   "prevCount": 14,
+   "count": 12,
+   "prevCount": 13,
    "error": "",
    "notes": [
     "allevents.in/zonguldak: 7 bağlantı, 7 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/all: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/concerts: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/parties: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/performances: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/zonguldak/all: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/concerts: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/comedy: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/performances: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/workshops: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/kids: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 196,
+   "seconds": 173,
    "failStreak": 0,
-   "lastOk": "2026-11-28T19:15:12.452Z",
-   "okCount": 13
+   "lastOk": "2026-11-29T06:16:55.166Z",
+   "okCount": 12
   },
   "biletimgo": {
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. AREM & ARMAN ♠️ ZONGULDAK | 28 Kasım Cumartesi |  |  | 2026-11-28)"
    ],
-   "seconds": 11,
-   "failStreak": 0,
+   "seconds": 9,
+   "failStreak": 1,
    "lastOk": "2026-11-28T19:15:12.452Z",
    "okCount": 1
   }
