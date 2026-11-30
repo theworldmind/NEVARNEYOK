@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T19:08:26.844Z",
+ "runAt": "2026-11-30T06:27:41.034Z",
  "mode": "full",
- "total": 103,
+ "total": 99,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 87,
-   "prevCount": 101,
+   "count": 88,
+   "prevCount": 87,
    "error": "",
    "notes": [
-    "açık veri: 80 seans, 1 detay sayfası",
+    "açık veri: 81 seans, 1 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/edirne: 30 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/edirne: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/edirne: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 99,
+   "seconds": 94,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:08:26.844Z",
-   "okCount": 87
+   "lastOk": "2026-11-30T06:27:41.034Z",
+   "okCount": 88
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 133,
-   "failStreak": 7,
+   "seconds": 145,
+   "failStreak": 8,
    "lastOk": "2026-11-26T07:03:39.608Z",
    "okCount": 22
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/edirne/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
+   "count": 9,
    "prevCount": 10,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/edirne: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/edirne: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. KEŞAN 4 |  |  |  | 2026-11-29)"
    ],
-   "seconds": 23,
+   "seconds": 24,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:08:26.844Z",
-   "okCount": 10
+   "lastOk": "2026-11-30T06:27:41.034Z",
+   "okCount": 9
   }
  }
 }

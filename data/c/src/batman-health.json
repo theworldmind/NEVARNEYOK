@@ -1,5 +1,5 @@
 {
- "runAt": "2026-11-29T19:02:50.424Z",
+ "runAt": "2026-11-30T06:21:37.200Z",
  "mode": "full",
  "total": 62,
  "written": true,
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 52,
-   "prevCount": 61,
+   "count": 53,
+   "prevCount": 52,
    "error": "",
    "notes": [
-    "açık veri: 48 seans",
+    "açık veri: 49 seans",
     "biletinial.com/tr-tr/tiyatro/batman: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/batman: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/batman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 96,
+   "seconds": 91,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:02:50.424Z",
-   "okCount": 52
+   "lastOk": "2026-11-30T06:21:37.200Z",
+   "okCount": 53
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 142,
-   "failStreak": 7,
+   "seconds": 148,
+   "failStreak": 8,
    "lastOk": "2026-11-26T07:02:55.194Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -73,10 +73,10 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
-   "prevCount": 0,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 1,
    "error": "",
    "notes": [
     "allevents.in/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,8 +88,8 @@
     "allevents.in/batman/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 194,
-   "failStreak": 0,
+   "seconds": 187,
+   "failStreak": 1,
    "lastOk": "2026-11-29T19:02:50.424Z",
    "okCount": 1
   },
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/batman: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 20,
+   "seconds": 21,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:02:50.424Z",
+   "lastOk": "2026-11-30T06:21:37.200Z",
    "okCount": 8
   }
  }

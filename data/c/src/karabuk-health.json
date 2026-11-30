@@ -1,30 +1,30 @@
 {
- "runAt": "2026-11-29T19:15:08.689Z",
+ "runAt": "2026-11-30T06:34:22.332Z",
  "mode": "full",
- "total": 34,
+ "total": 21,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 24,
-   "prevCount": 22,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 24,
    "error": "",
    "notes": [
-    "açık veri: 13 seans",
-    "biletinial.com/tr-tr/tiyatro/karabuk: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/karabuk: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/karabuk: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/karabuk: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: karabuk",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/karabuk\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/karabuk (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/karabuk\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/karabuk\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 89,
-   "failStreak": 0,
+   "seconds": 549,
+   "failStreak": 1,
    "lastOk": "2026-11-29T19:15:08.689Z",
    "okCount": 24
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 439,
-   "failStreak": 7,
+   "seconds": 392,
+   "failStreak": 8,
    "lastOk": "2026-11-26T07:11:06.491Z",
    "okCount": 62
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 27,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/karabuk/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/karabuk/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 159,
-   "failStreak": 27,
+   "seconds": 154,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/karabuk: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 5,
-   "failStreak": 27,
+   "failStreak": 28,
    "lastOk": null,
    "okCount": null
   }

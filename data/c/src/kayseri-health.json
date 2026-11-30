@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T19:16:08.694Z",
+ "runAt": "2026-11-30T06:35:41.965Z",
  "mode": "full",
- "total": 86,
+ "total": 80,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 69,
-   "prevCount": 82,
+   "count": 70,
+   "prevCount": 69,
    "error": "",
    "notes": [
-    "açık veri: 65 seans",
+    "açık veri: 66 seans",
     "biletinial.com/tr-tr/tiyatro/kayseri: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 93,
+   "seconds": 102,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:16:08.694Z",
-   "okCount": 69
+   "lastOk": "2026-11-30T06:35:41.965Z",
+   "okCount": 70
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 140,
-   "failStreak": 7,
+   "seconds": 119,
+   "failStreak": 8,
    "lastOk": "2026-11-26T07:15:07.254Z",
    "okCount": 16
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -80,33 +80,34 @@
    "error": "",
    "notes": [
     "allevents.in/kayseri: 13 bağlantı, 8 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/kayseri/all: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/kayseri/concerts: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/all: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/concerts: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kayseri/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kayseri/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kayseri/performances: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kayseri/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kayseri/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 215,
+   "seconds": 174,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:16:08.694Z",
+   "lastOk": "2026-11-30T06:35:41.965Z",
    "okCount": 17
   },
   "biletimgo": {
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. noqtclubradio meeting 5.1 The Noqt Ritual | JJ Pub Kayseri |  |  | 2026-11-29)"
    ],
    "seconds": 11,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastOk": "2026-11-29T19:16:08.694Z",
    "okCount": 1
   },
@@ -124,7 +125,7 @@
     "elenen: geçmiş 17 (ör. DÜŞÜNEN ŞEHİR DERGİSİ 25 SAYISI |  |  |  | 2026-11-26); etkinlik değil 1 (ör. 2. Çocuk Kitap Fuarı ve Şenliği |  |  |  | 2027-04-27)"
    ],
    "seconds": 13,
-   "failStreak": 6,
+   "failStreak": 7,
    "lastOk": "2026-11-26T20:19:52.098Z",
    "okCount": 1
   }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T19:02:28.225Z",
+ "runAt": "2026-11-30T06:21:36.820Z",
  "mode": "full",
- "total": 71,
+ "total": 72,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 69,
-   "prevCount": 79,
+   "count": 71,
+   "prevCount": 69,
    "error": "",
    "notes": [
-    "açık veri: 61 seans",
+    "açık veri: 62 seans",
     "biletinial.com/tr-tr/tiyatro/bolu: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bolu: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bolu: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 95,
+   "seconds": 96,
    "failStreak": 0,
-   "lastOk": "2026-11-29T19:02:28.225Z",
-   "okCount": 69
+   "lastOk": "2026-11-30T06:21:36.820Z",
+   "okCount": 71
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 113,
-   "failStreak": 7,
+   "seconds": 122,
+   "failStreak": 8,
    "lastOk": "2026-11-26T06:57:30.495Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/bolu/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bolu/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 28,
+   "seconds": 157,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -97,16 +97,17 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/bolu: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/bolu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. TURKISH TECHNO |  |  |  | 2026-11-29)"
    ],
    "seconds": 12,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastOk": "2026-11-29T19:02:28.225Z",
    "okCount": 1
   }
