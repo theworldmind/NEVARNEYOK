@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T21:09:06.512Z",
+ "updated": "2026-11-30T14:06:35.093Z",
  "notes": [
   "trt: 0 aday",
-  "aa: 6 aday",
+  "aa: 5 aday",
   "yeniankara: 0 aday",
   "evrensel: 0 aday",
   "hurriyet: 0 aday",
-  "haberturk: 6 aday",
+  "haberturk: 7 aday",
   "sabah: 1 aday",
   "cumhuriyet: 12 aday",
   "sozcu: 0 aday",
@@ -16,7 +16,7 @@
   "haberturk-gundem: 0 aday",
   "sabah-yasam: 0 aday",
   "cumhuriyet-turkiye: 0 aday",
-  "mansetankara: 0 aday",
+  "mansetankara: 1 aday",
   "mansetankara2: 404",
   "ankarahaber: fetch failed",
   "iha: akış değil",
@@ -29,13 +29,13 @@
   "milliyet-gundem: 0 aday",
   "yenisafak-kultur: 0 aday",
   "t24-kultur: 403",
-  "birgun: 2 aday",
+  "birgun: 0 aday",
   "duvar: 403",
   "karar: 410",
   "star: 0 aday",
   "haberler-kultur: 9 aday",
-  "haberler-yasam: 2 aday",
-  "haber7-kultur: 1 aday",
+  "haberler-yasam: 0 aday",
+  "haber7-kultur: 0 aday",
   "iha-kultur: 404",
   "aa-yasam: 0 aday",
   "trt-yasam: 0 aday",
@@ -62,14 +62,14 @@
   "olay-1: 0 aday",
   "bursahakimiyet: 0 aday",
   "bursahakimiyet-1: 404",
-  "bursadabugun: akış değil",
+  "bursadabugun: 403",
   "bursadabugun-1: 404",
-  "antalyakorfez: 0 aday",
-  "antalyasondakika: 0 aday",
+  "antalyakorfez: 1 aday",
+  "antalyasondakika: fetch failed",
   "akdenizgazetesi: fetch failed",
   "yeniadana: 404",
   "adanamedya: 403",
-  "konyayenigun: 0 aday",
+  "konyayenigun: 1 aday",
   "yenikonya: 0 aday",
   "esanadolugazetesi: fetch failed",
   "sakaryayenigun: fetch failed",
@@ -79,7 +79,7 @@
   "olaygazetesi: fetch failed",
   "samsunhaber: 0 aday",
   "takagazete: 1 aday",
-  "mersinhaber: 0 aday",
+  "mersinhaber: işlem 25 sn içinde bitmedi",
   "hataygazetesi: fetch failed",
   "denizlihaber: 403",
   "muglahaber: 0 aday",
@@ -96,7 +96,7 @@
   "tekirdaghaber: 0 aday",
   "balikesirhaber: akış değil",
   "manisahaber: akış değil",
-  "aydinses: 0 aday",
+  "aydinses: 1 aday",
   "ispartahaber: fetch failed",
   "afyonhaber: 0 aday",
   "kutahyahaber: fetch failed",
@@ -104,7 +104,7 @@
   "boluolay: 403",
   "duzcehaber: akış değil",
   "orduolay: 403",
-  "giresunhaber: 404",
+  "giresunhaber: 429",
   "rizehaber: fetch failed",
   "kastamonuhaber: 404",
   "urfanatik: 0 aday",
@@ -310,6 +310,24 @@
    "seen": "2026-11-27T21:48:43.554Z"
   },
   {
+   "id": "retro-azerbayvan-mahnilari-ankara",
+   "city": "ankara",
+   "title": "Retro Azerbayvan Mahnıları",
+   "cat": "konser",
+   "venue": "Atatürk Sanat Merkezi",
+   "days": [
+    "2026-12-07"
+   ],
+   "until": "",
+   "from": "",
+   "t": "20:00",
+   "free": true,
+   "img": "https://media.cumhuriyet.com.tr/Archive/6985f21d-7927-4378-b228-88c2fc6c8813.jpg",
+   "site": "Cumhuriyet",
+   "url": "https://www.cumhuriyet.com.tr/kultur-sanat/tutav-dan-retro-azerbayvan-mahnilari-konseri-2560707",
+   "seen": "2026-11-30T14:06:35.093Z"
+  },
+  {
    "id": "altin-taka-film-festivali-trabzon",
    "city": "trabzon",
    "title": "Altın Taka Film Festivali",
@@ -400,13 +418,13 @@
     "2026-12-10",
     "2026-12-13"
    ],
-   "until": "",
+   "until": "2026-12-13",
    "from": "",
    "t": "20:30",
    "img": "https://antalyakorfezcom.teimg.com/crop/1280x720/antalyakorfez-com/uploads/2026/11/antalyanin-piyano-festivali-basliyor-iste-sahne-alacak-unlu-isimler.jpg",
    "site": "Antalya Körfez",
-   "url": "https://www.antalyakorfez.com/antalya-piyano-festivali-basliyor-iste-sahne-alacak-unlu-isimler",
-   "seen": "2026-11-25T13:15:31.981Z"
+   "url": "https://www.antalyakorfez.com/antalya-piyano-festivalinde-sahne-duo-fidelis-ve-hugues-leclerein-oldu",
+   "seen": "2026-11-30T14:06:35.093Z"
   },
   {
    "id": "sefika-kutluer-festivali-ankara",
@@ -478,6 +496,26 @@
    "site": "BirGün",
    "url": "https://www.birgun.net/haber/locarno-film-festivali-istanbul-da-sanat-bir-fanusun-icinde-var-olamaz-747735",
    "seen": "2026-11-22T11:44:21.947Z"
+  },
+  {
+   "id": "esenler-film-festivali-van",
+   "city": "van",
+   "title": "Esenler Film Festivali",
+   "cat": "sinema",
+   "venue": "",
+   "days": [
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-17",
+    "2027-01-18",
+    "2027-01-19"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "site": "Haberler.com",
+   "url": "https://www.haberler.com/guncel/esenler-film-festivali-nin-kisa-film-yapim-destegi-20476186-haberi/",
+   "seen": "2026-11-30T14:06:35.093Z"
   },
   {
    "id": "ankara-film-festivali-ankara",
@@ -677,6 +715,23 @@
    "imgBy": "Haberler.com"
   },
   {
+   "id": "sessiz-hikayeler-2-ankara",
+   "city": "ankara",
+   "title": "Sessiz Hikayeler 2",
+   "cat": "atolye",
+   "venue": "Temmuz Demokrasi Müzesi",
+   "days": [
+    "2026-12-01"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "img": "https://mansetankara.com/d/news/138387.jpg",
+   "site": "Manşet Ankara",
+   "url": "https://mansetankara.com/ankara/ankarada-sessiz-hikayeler-2-sergisi-aciliyor-276235h",
+   "seen": "2026-11-30T14:06:35.093Z"
+  },
+  {
    "id": "tiyatro-festivali-istanbul",
    "city": "istanbul",
    "title": "Tiyatro Festivali",
@@ -806,6 +861,23 @@
    "site": "Haberler.com",
    "url": "https://www.haberler.com/guncel/italya-buyukelciligi-ve-puccini-vakfi-9-aralik-20472467-haberi/",
    "seen": "2026-11-29T12:16:48.061Z"
+  },
+  {
+   "id": "destek-yarisi-istanbul",
+   "city": "istanbul",
+   "title": "Destek Yarışı",
+   "cat": "konser",
+   "venue": "",
+   "days": [
+    "2026-12-19"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "img": "https://im.haberturk.com/l/2026/11/30/ver1796046613/3931266/jpg/1200x628",
+   "site": "Habertürk",
+   "url": "https://www.haberturk.com/kultur-sanat/gala-modern-e-destek-yarisi-3931266",
+   "seen": "2026-11-30T14:06:35.093Z"
   },
   {
    "id": "baba-ve-baba-istanbul",
