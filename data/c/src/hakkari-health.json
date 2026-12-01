@@ -1,21 +1,21 @@
 {
- "runAt": "2026-11-30T06:33:01.150Z",
+ "runAt": "2026-12-01T00:04:33.172Z",
  "mode": "full",
- "total": 0,
+ "total": 5,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "bos",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 5,
    "prevCount": 0,
    "error": "",
    "notes": [
-    "açık veri: 0 seans",
-    "biletinial.com/tr-tr/tiyatro/hakkari: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 4 seans",
+    "biletinial.com/tr-tr/tiyatro/hakkari: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/hakkari: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/hakkari: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 75,
-   "failStreak": 33,
-   "lastOk": null,
-   "okCount": null
+   "seconds": 76,
+   "failStreak": 0,
+   "lastOk": "2026-12-01T00:04:33.172Z",
+   "okCount": 5
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 142,
-   "failStreak": 8,
+   "seconds": 150,
+   "failStreak": 9,
    "lastOk": "2026-11-26T07:09:15.555Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 29,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/hakkari/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/hakkari/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 29,
+   "seconds": 158,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/hakkari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 29,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   }

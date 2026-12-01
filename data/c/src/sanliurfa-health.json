@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-30T06:47:10.388Z",
+ "runAt": "2026-12-01T00:21:45.129Z",
  "mode": "full",
- "total": 50,
+ "total": 41,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,13 +10,13 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 46,
-   "prevCount": 47,
+   "count": 40,
+   "prevCount": 46,
    "error": "",
    "notes": [
-    "açık veri: 42 seans",
-    "biletinial.com/tr-tr/tiyatro/sanliurfa: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/sanliurfa: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 36 seans",
+    "biletinial.com/tr-tr/tiyatro/sanliurfa: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/sanliurfa: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/sanliurfa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/sanliurfa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/sanliurfa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 94,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:47:10.388Z",
-   "okCount": 46
+   "lastOk": "2026-12-01T00:21:45.129Z",
+   "okCount": 40
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=sanliurfa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=sanliurfa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 153,
-   "failStreak": 8,
+   "seconds": 119,
+   "failStreak": 9,
    "lastOk": "2026-11-26T07:27:04.786Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/sanliurfa/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/sanliurfa/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 160,
-   "failStreak": 28,
+   "seconds": 156,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/sanliurfa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": null,
    "okCount": null
   }

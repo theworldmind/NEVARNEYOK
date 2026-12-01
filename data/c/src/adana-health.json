@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-30T06:21:46.450Z",
+ "runAt": "2026-11-30T23:57:00.875Z",
  "mode": "full",
- "total": 173,
+ "total": 168,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 148,
+   "count": 143,
    "prevCount": 148,
    "error": "",
    "notes": [
-    "açık veri: 141 seans",
+    "açık veri: 130 seans, 2 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/adana: 64 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/adana: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/adana: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 124,
+   "seconds": 109,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:21:46.450Z",
-   "okCount": 148
+   "lastOk": "2026-11-30T23:57:00.875Z",
+   "okCount": 143
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 464,
-   "failStreak": 8,
+   "seconds": 133,
+   "failStreak": 9,
    "lastOk": "2026-11-26T06:57:57.691Z",
    "okCount": 128
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 29,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 37,
-   "prevCount": 36,
+   "count": 35,
+   "prevCount": 37,
    "error": "",
    "notes": [
     "allevents.in/adana: 16 bağlantı, 16 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/all: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/concerts: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/performances: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/workshops: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/adana/all: 32 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/concerts: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/parties: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/comedy: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/performances: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 187,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:21:46.450Z",
-   "okCount": 37
+   "lastOk": "2026-11-30T23:57:00.875Z",
+   "okCount": 35
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/adana: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 12,
+   "seconds": 14,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:21:46.450Z",
+   "lastOk": "2026-11-30T23:57:00.875Z",
    "okCount": 3
   }
  }

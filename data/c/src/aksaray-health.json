@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-30T06:21:43.140Z",
+ "runAt": "2026-11-30T23:57:01.067Z",
  "mode": "full",
- "total": 24,
+ "total": 22,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 22,
-   "prevCount": 24,
+   "count": 19,
+   "prevCount": 22,
    "error": "",
    "notes": [
-    "açık veri: 18 seans",
-    "biletinial.com/tr-tr/tiyatro/aksaray: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 16 seans",
+    "biletinial.com/tr-tr/tiyatro/aksaray: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/aksaray: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aksaray: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 82,
+   "seconds": 87,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:21:43.140Z",
-   "okCount": 22
+   "lastOk": "2026-11-30T23:57:01.067Z",
+   "okCount": 19
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 150,
-   "failStreak": 8,
+   "seconds": 168,
+   "failStreak": 9,
    "lastOk": "2026-11-26T06:57:31.079Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 29,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   },
@@ -88,27 +88,26 @@
     "allevents.in/aksaray/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aksaray/kids: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 176,
    "failStreak": 0,
-   "lastOk": "2026-11-30T06:21:43.140Z",
+   "lastOk": "2026-11-30T23:57:01.067Z",
    "okCount": 2
   },
   "biletimgo": {
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. Erkek Uyuyor Kadın Ağlıyor | 29 Kasım Pazar |  |  | 2026-11-29)"
+    "www.biletimgo.com/sehir-etkinlikleri/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 10,
-   "failStreak": 1,
-   "lastOk": "2026-11-29T19:02:31.041Z",
+   "failStreak": 0,
+   "lastOk": "2026-11-30T23:57:01.067Z",
    "okCount": 1
   }
  }
