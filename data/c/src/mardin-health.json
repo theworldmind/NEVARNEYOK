@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-01T00:15:48.144Z",
+ "runAt": "2026-12-01T14:44:49.296Z",
  "mode": "full",
  "total": 52,
  "written": true,
@@ -8,23 +8,23 @@
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 51,
-   "prevCount": 59,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 51,
    "error": "",
    "notes": [
-    "açık veri: 46 seans",
-    "biletinial.com/tr-tr/tiyatro/mardin: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/mardin: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/mardin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/mardin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: mardin",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/mardin\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/mardin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/mardin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/mardin\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 97,
-   "failStreak": 0,
+   "seconds": 760,
+   "failStreak": 1,
    "lastOk": "2026-12-01T00:15:48.144Z",
    "okCount": 51
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 164,
-   "failStreak": 9,
+   "seconds": 144,
+   "failStreak": 10,
    "lastOk": "2026-11-26T07:20:29.488Z",
    "okCount": 7
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/mardin/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/mardin/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 30,
+   "seconds": 154,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -106,8 +106,8 @@
     "www.biletimgo.com/sehir-etkinlikleri/mardin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: başka il (adres/mekân) 1 (ör. “E OLSUN “ Stand up Metin Omuzlar | PRİVADO ROOF | Diyarbakır Kapı, Antik kent avm B blok teras, 47100 Artuklu/ |  | 2026-12-06)"
    ],
-   "seconds": 10,
-   "failStreak": 3,
+   "seconds": 9,
+   "failStreak": 4,
    "lastOk": "2026-11-29T06:04:26.669Z",
    "okCount": 1
   }
