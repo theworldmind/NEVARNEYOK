@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:45:06.341Z",
+ "runAt": "2026-12-02T08:55:49.067Z",
  "mode": "full",
- "total": 109,
+ "total": 97,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 75,
-   "prevCount": 78,
+   "count": 65,
+   "prevCount": 75,
    "error": "",
    "notes": [
-    "açık veri: 66 seans, 2 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/ordu: 25 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 56 seans, 2 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/ordu: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/ordu: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 99,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:45:06.341Z",
-   "okCount": 75
+   "lastOk": "2026-12-02T08:55:49.067Z",
+   "okCount": 65
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 168,
-   "failStreak": 10,
+   "seconds": 130,
+   "failStreak": 11,
    "lastOk": "2026-11-26T07:22:42.236Z",
    "okCount": 44
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -80,7 +80,7 @@
    "error": "",
    "notes": [
     "allevents.in/ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/ordu/all: 0 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ordu/all: 0 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/ordu/concerts: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/ordu/parties: 0 bağlantı, 13 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/ordu/comedy: 0 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
@@ -89,7 +89,7 @@
     "allevents.in/ordu/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 170,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": "2026-11-18T13:37:00.563Z",
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/ordu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   }

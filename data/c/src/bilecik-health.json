@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:26:27.363Z",
+ "runAt": "2026-12-02T08:33:30.374Z",
  "mode": "full",
- "total": 10,
+ "total": 7,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
+   "count": 7,
    "prevCount": 10,
    "error": "",
    "notes": [
-    "açık veri: 9 seans",
+    "açık veri: 6 seans",
     "biletinial.com/tr-tr/tiyatro/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 87,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:26:27.363Z",
-   "okCount": 10
+   "lastOk": "2026-12-02T08:33:30.374Z",
+   "okCount": 7
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 110,
-   "failStreak": 10,
+   "seconds": 181,
+   "failStreak": 11,
    "lastOk": "2026-11-26T06:57:35.578Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -84,12 +84,12 @@
     "allevents.in/bilecik/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bilecik/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bilecik/comedy: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
-    "allevents.in/bilecik/performances: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "liste açılmadı: https://allevents.in/bilecik/performances (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://allevents.in/bilecik/performances\", waiting until \"domcontentloaded\"\n)",
     "allevents.in/bilecik/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bilecik/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 31,
+   "seconds": 181,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   }

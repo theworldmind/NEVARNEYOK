@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T00:03:01.495Z",
+ "runAt": "2026-12-02T08:40:21.934Z",
  "mode": "full",
- "total": 92,
+ "total": 102,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 82,
-   "prevCount": 88,
+   "count": 91,
+   "prevCount": 82,
    "error": "",
    "notes": [
-    "açık veri: 73 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/edirne: 30 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/edirne: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 84 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/edirne: 31 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/edirne: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/edirne: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/edirne: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 96,
+   "seconds": 101,
    "failStreak": 0,
-   "lastOk": "2026-12-01T00:03:01.495Z",
-   "okCount": 82
+   "lastOk": "2026-12-02T08:40:21.934Z",
+   "okCount": 91
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=edirne: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 166,
-   "failStreak": 9,
+   "seconds": 140,
+   "failStreak": 10,
    "lastOk": "2026-11-26T07:03:39.608Z",
    "okCount": 22
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/edirne/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 10,
    "prevCount": 9,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/edirne: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/edirne: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. 3 | Buvons Bistro & Cafe |  |  | 2026-12-01)"
    ],
-   "seconds": 22,
+   "seconds": 24,
    "failStreak": 0,
-   "lastOk": "2026-12-01T00:03:01.495Z",
-   "okCount": 9
+   "lastOk": "2026-12-02T08:40:21.934Z",
+   "okCount": 10
   }
  }
 }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:32:37.099Z",
+ "runAt": "2026-12-02T08:40:28.885Z",
  "mode": "full",
- "total": 261,
+ "total": 282,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 219,
-   "prevCount": 204,
+   "count": 242,
+   "prevCount": 219,
    "error": "",
    "notes": [
-    "açık veri: 201 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/eskisehir: 92 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 222 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 91 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/eskisehir: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/eskisehir: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 133,
+   "seconds": 123,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:32:37.099Z",
-   "okCount": 219
+   "lastOk": "2026-12-02T08:40:28.885Z",
+   "okCount": 242
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 152,
-   "failStreak": 10,
+   "seconds": 117,
+   "failStreak": 11,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/eskisehir/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 173,
+   "seconds": 189,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:32:37.099Z",
+   "lastOk": "2026-12-02T08:40:28.885Z",
    "okCount": 30
   },
   "biletimgo": {
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
+   "count": 10,
    "prevCount": 11,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. ROCKY - The Birth of Legend | 01 Aralık Salı |  |  | 2026-12-01)"
    ],
-   "seconds": 26,
+   "seconds": 24,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:32:37.099Z",
-   "okCount": 11
+   "lastOk": "2026-12-02T08:40:28.885Z",
+   "okCount": 10
   },
   "efkm": {
    "id": "efkm",
@@ -122,9 +123,9 @@
    "notes": [
     "www.efkm.com.tr/etkinlikler: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 14,
+   "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:32:37.099Z",
+   "lastOk": "2026-12-02T08:40:28.885Z",
    "okCount": 14
   }
  }

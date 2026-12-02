@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T00:16:11.256Z",
+ "runAt": "2026-12-02T08:55:59.713Z",
  "mode": "full",
- "total": 68,
+ "total": 56,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 56,
-   "prevCount": 65,
+   "count": 45,
+   "prevCount": 56,
    "error": "",
    "notes": [
-    "açık veri: 50 seans",
-    "biletinial.com/tr-tr/tiyatro/nigde: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 39 seans",
+    "biletinial.com/tr-tr/tiyatro/nigde: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/nigde: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/nigde: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 94,
+   "seconds": 87,
    "failStreak": 0,
-   "lastOk": "2026-12-01T00:16:11.256Z",
-   "okCount": 56
+   "lastOk": "2026-12-02T08:55:59.713Z",
+   "okCount": 45
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 120,
-   "failStreak": 9,
+   "seconds": 141,
+   "failStreak": 10,
    "lastOk": "2026-11-26T07:21:26.103Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   },
@@ -75,8 +75,8 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
-   "prevCount": 15,
+   "count": 14,
+   "prevCount": 11,
    "error": "",
    "notes": [
     "allevents.in/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,10 +88,10 @@
     "allevents.in/nigde/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/nigde/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 183,
+   "seconds": 167,
    "failStreak": 0,
-   "lastOk": "2026-12-01T00:16:11.256Z",
-   "okCount": 11
+   "lastOk": "2026-12-02T08:55:59.713Z",
+   "okCount": 14
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/nigde: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 7,
-   "failStreak": 30,
+   "seconds": 5,
+   "failStreak": 31,
    "lastOk": null,
    "okCount": null
   }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:37:32.055Z",
+ "runAt": "2026-12-02T08:46:54.149Z",
  "mode": "full",
- "total": 5244,
+ "total": 5309,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4494,
-   "prevCount": 4169,
+   "count": 4560,
+   "prevCount": 4494,
    "error": "",
    "notes": [
-    "açık veri: 3396 seans, 259 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/istanbul: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 3451 seans, 261 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/istanbul: 154 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/istanbul: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/istanbul: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/istanbul: 71 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "biletinial.com/tr-tr/egitim/istanbul: 70 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 511,
+   "seconds": 512,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
-   "okCount": 4494
+   "lastOk": "2026-12-02T08:46:54.149Z",
+   "okCount": 4560
   },
   "radar": {
    "id": "radar",
@@ -34,7 +34,7 @@
    "kind": "toplayici",
    "ok": false,
    "status": "dustu",
-   "count": 32,
+   "count": 31,
    "prevCount": 651,
    "error": "",
    "notes": [
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 181,
-   "failStreak": 10,
+   "seconds": 194,
+   "failStreak": 11,
    "lastOk": "2026-11-26T07:09:57.483Z",
    "okCount": 651
   },
@@ -65,9 +65,9 @@
     "açık veri: 60 seans",
     "elenen: geçmiş 1 (ör. BUGECE Black Friday 🎰 | Check The Location |  | Istanbul | 2026-11-27)"
    ],
-   "seconds": 3,
+   "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
+   "lastOk": "2026-12-02T08:46:54.149Z",
    "okCount": 59
   },
   "allevents": {
@@ -76,23 +76,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 423,
-   "prevCount": 427,
+   "count": 379,
+   "prevCount": 423,
    "error": "",
    "notes": [
-    "allevents.in/istanbul: 87 bağlantı, 64 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul: 365 bağlantı, 64 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/istanbul/all: 72 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/concerts: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/parties: 51 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/comedy: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/performances: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/workshops: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/kids: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/istanbul/concerts: 53 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/parties: 53 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/comedy: 37 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/performances: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/workshops: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/kids: 25 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 467,
+   "seconds": 659,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
-   "okCount": 423
+   "lastOk": "2026-12-02T08:46:54.149Z",
+   "okCount": 379
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,17 +100,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 475,
+   "count": 456,
    "prevCount": 475,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 643 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: başka il (adres/mekân) 1 (ör. Mozaik Lambası Atölyesi İstanbul Workshops - Aralık Etkinlikleri | Bağımsız Sanat Vakfı | Hobyar Mahallesi Ankara Caddesi No; 3 - Fatih / İstanbul, İs |  | 2026-12-01); kalite 4 (ör. Aile Dizimi | ONLINE | ONLINE, İstanbul |  | 2026-12-02)"
+    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 637 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 20 (ör. Tezhip Atölyesi İstanbul Workshops - Aralık Etkinlikleri | Fabrikafa Make &amp; Coffee | Aziz Mahmut Hüdayi Mahallesi Gülfem Sokak No: 15 - Üsküdar / |  | 2026-12-01); kalite 4 (ör. Aile Dizimi | ONLINE | ONLINE, İstanbul |  | 2026-12-02)"
    ],
-   "seconds": 730,
+   "seconds": 727,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
-   "okCount": 475
+   "lastOk": "2026-12-02T08:46:54.149Z",
+   "okCount": 456
   },
   "iksv": {
    "id": "iksv",
@@ -124,9 +124,9 @@
    "notes": [
     "açık veri: 16 seans, alanlar: articleId,category,headline,date,date1,enddate,place,alias,thumb,ticket,flag1,activity,zoneName,zoneGroupName,zoneGroupId,zoneId,zone,endDate,time,dateFormatted,endDateFormatted,files,programs,order,tags,tagIds,section,director,description,day,dayString,monthString,month,year,flag2,flag3,flag4,flag5"
    ],
-   "seconds": 45,
+   "seconds": 44,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
+   "lastOk": "2026-12-02T08:46:54.149Z",
    "okCount": 16
   },
   "zorlupsm": {
@@ -141,9 +141,9 @@
    "notes": [
     "www.zorlupsm.com/etkinlikler: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 21,
+   "seconds": 20,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
+   "lastOk": "2026-12-02T08:46:54.149Z",
    "okCount": 34
   },
   "ibbst": {
@@ -160,7 +160,7 @@
    ],
    "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
+   "lastOk": "2026-12-02T08:46:54.149Z",
    "okCount": 10
   },
   "repertuvar": {
@@ -169,16 +169,16 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 21,
+   "count": 30,
    "prevCount": 21,
    "error": "",
    "notes": [
-    "açık veri: 21 seans, 11 gün okundu, 0 mekân adı"
+    "açık veri: 30 seans, 13 gün okundu, 49 mekân adı"
    ],
-   "seconds": 74,
+   "seconds": 69,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
-   "okCount": 21
+   "lastOk": "2026-12-02T08:46:54.149Z",
+   "okCount": 30
   },
   "kulturistanbul": {
    "id": "kulturistanbul",
@@ -186,17 +186,17 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 14,
-   "prevCount": 9,
+   "count": 11,
+   "prevCount": 14,
    "error": "",
    "notes": [
     "kultur.istanbul/etkinlikler/: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 5 (ör. Yetişkin Atölyeleri |  |  |  | 2026-11-28)"
+    "elenen: geçmiş 8 (ör. Yetişkin Atölyeleri |  |  |  | 2026-11-28)"
    ],
-   "seconds": 17,
+   "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:37:32.055Z",
-   "okCount": 14
+   "lastOk": "2026-12-02T08:46:54.149Z",
+   "okCount": 11
   }
  }
 }

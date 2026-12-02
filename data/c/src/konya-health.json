@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:40:46.595Z",
+ "runAt": "2026-12-02T08:50:25.204Z",
  "mode": "full",
- "total": 196,
+ "total": 202,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 187,
-   "prevCount": 177,
+   "count": 195,
+   "prevCount": 187,
    "error": "",
    "notes": [
-    "açık veri: 177 seans, 2 detay sayfası",
+    "açık veri: 184 seans, 2 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/konya: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/konya: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/konya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/konya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/konya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 119,
+   "seconds": 108,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:40:46.595Z",
-   "okCount": 187
+   "lastOk": "2026-12-02T08:50:25.204Z",
+   "okCount": 195
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 161,
-   "failStreak": 10,
+   "seconds": 192,
+   "failStreak": 11,
    "lastOk": "2026-11-26T07:17:18.522Z",
    "okCount": 48
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -80,17 +80,17 @@
    "error": "",
    "notes": [
     "allevents.in/konya: 11 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/konya/all: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/all: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/konya/concerts: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/konya/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/konya/comedy: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/comedy: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/konya/performances: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/konya/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/konya/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 171,
+   "seconds": 191,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:40:46.595Z",
+   "lastOk": "2026-12-02T08:50:25.204Z",
    "okCount": 2
   },
   "biletimgo": {
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 2,
+   "count": 1,
    "prevCount": 2,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/konya: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/konya: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Rumi Sema Ceremony - Aralık Etkinlikleri | Konya İrfan Medeniyeti | Aziziye Mahallesi Aslanlı Kışla Caddesi - Karatay / Konya, K |  | 2026-12-01)"
    ],
    "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:40:46.595Z",
-   "okCount": 2
+   "lastOk": "2026-12-02T08:50:25.204Z",
+   "okCount": 1
   }
  }
 }

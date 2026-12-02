@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-01T14:26:05.800Z",
+ "runAt": "2026-12-02T08:33:17.767Z",
  "mode": "full",
- "total": 190,
+ "total": 186,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 185,
-   "prevCount": 175,
+   "count": 187,
+   "prevCount": 185,
    "error": "",
    "notes": [
-    "açık veri: 161 seans, 5 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/balikesir: 59 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 164 seans, 4 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/balikesir: 61 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/balikesir: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/balikesir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 109,
+   "seconds": 111,
    "failStreak": 0,
-   "lastOk": "2026-12-01T14:26:05.800Z",
-   "okCount": 185
+   "lastOk": "2026-12-02T08:33:17.767Z",
+   "okCount": 187
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 141,
-   "failStreak": 10,
+   "seconds": 120,
+   "failStreak": 11,
    "lastOk": "2026-11-26T06:57:30.736Z",
    "okCount": 149
   },
@@ -64,8 +64,8 @@
    "notes": [
     "açık veri: 0 seans"
    ],
-   "seconds": 2,
-   "failStreak": 31,
+   "seconds": 1,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/balikesir/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/balikesir/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 183,
-   "failStreak": 7,
+   "seconds": 164,
+   "failStreak": 8,
    "lastOk": "2026-11-27T19:50:15.713Z",
    "okCount": 1
   },
@@ -97,16 +97,17 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/balikesir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/balikesir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Erkolar Kapatıldı Party | Balıkesir |  |  |  | 2026-12-01)"
    ],
    "seconds": 12,
-   "failStreak": 0,
+   "failStreak": 1,
    "lastOk": "2026-12-01T14:26:05.800Z",
    "okCount": 1
   }
