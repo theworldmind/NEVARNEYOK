@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T08:33:15.359Z",
+ "runAt": "2026-12-02T20:14:03.648Z",
  "mode": "full",
- "total": 22,
+ "total": 17,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 21,
-   "prevCount": 25,
+   "count": 15,
+   "prevCount": 21,
    "error": "",
    "notes": [
-    "açık veri: 16 seans, 1 detay sayfası",
+    "açık veri: 10 seans, 1 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/bingol: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bingol: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bingol: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bingol: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bingol: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 90,
+   "seconds": 89,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:33:15.359Z",
-   "okCount": 21
+   "lastOk": "2026-12-02T20:14:03.648Z",
+   "okCount": 15
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bingol: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bingol: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 125,
-   "failStreak": 11,
+   "seconds": 110,
+   "failStreak": 12,
    "lastOk": "2026-11-26T06:57:27.320Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 32,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/bingol/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bingol/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 32,
+   "seconds": 155,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/bingol: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 7,
-   "failStreak": 32,
+   "seconds": 8,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   }

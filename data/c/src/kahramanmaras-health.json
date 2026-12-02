@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-02T08:46:58.584Z",
+ "runAt": "2026-12-02T20:26:52.744Z",
  "mode": "full",
- "total": 134,
- "written": true,
+ "total": 27,
+ "written": false,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 25,
    "prevCount": 27,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: kahramanmaras",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/kahramanmaras\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/kahramanmaras (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/kahramanmaras\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/kahramanmaras\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 21 seans",
+    "biletinial.com/tr-tr/tiyatro/kahramanmaras: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/kahramanmaras: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/kahramanmaras: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/kahramanmaras: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 1189,
-   "failStreak": 1,
-   "lastOk": "2026-12-01T14:38:16.577Z",
-   "okCount": 27
+   "seconds": 117,
+   "failStreak": 0,
+   "lastOk": "2026-12-02T20:26:52.744Z",
+   "okCount": 25
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 149,
-   "failStreak": 23,
+   "seconds": 137,
+   "failStreak": 24,
    "lastOk": "2026-11-20T12:05:20.492Z",
    "okCount": null
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 32,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/kahramanmaras/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kahramanmaras/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
+   "seconds": 164,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:46:58.584Z",
+   "lastOk": "2026-12-02T20:26:52.744Z",
    "okCount": 3
   },
   "biletimgo": {
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/kahramanmaras: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 5,
-   "failStreak": 32,
+   "seconds": 7,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   }

@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-02T08:47:12.360Z",
+ "runAt": "2026-12-02T20:27:14.002Z",
  "mode": "full",
  "total": 41,
  "written": true,
@@ -8,23 +8,23 @@
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 42,
-   "prevCount": 41,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 42,
    "error": "",
    "notes": [
-    "açık veri: 37 seans",
-    "biletinial.com/tr-tr/tiyatro/karaman: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/karaman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/karaman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/karaman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: karaman",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/karaman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/karaman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/karaman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/karaman\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 85,
-   "failStreak": 0,
+   "seconds": 601,
+   "failStreak": 1,
    "lastOk": "2026-12-02T08:47:12.360Z",
    "okCount": 42
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 129,
-   "failStreak": 11,
+   "seconds": 158,
+   "failStreak": 12,
    "lastOk": "2026-11-26T07:11:10.075Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/karaman/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/karaman/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 168,
-   "failStreak": 31,
+   "seconds": 161,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/karaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   }

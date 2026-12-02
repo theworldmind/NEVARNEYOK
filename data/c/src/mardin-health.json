@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T08:53:11.048Z",
+ "runAt": "2026-12-02T20:33:15.029Z",
  "mode": "full",
- "total": 41,
+ "total": 32,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 41,
-   "prevCount": 51,
+   "count": 32,
+   "prevCount": 41,
    "error": "",
    "notes": [
-    "açık veri: 37 seans",
+    "açık veri: 27 seans",
     "biletinial.com/tr-tr/tiyatro/mardin: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/mardin: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/mardin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 101,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:53:11.048Z",
-   "okCount": 41
+   "lastOk": "2026-12-02T20:33:15.029Z",
+   "okCount": 32
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 142,
-   "failStreak": 11,
+   "seconds": 120,
+   "failStreak": 12,
    "lastOk": "2026-11-26T07:20:29.488Z",
    "okCount": 7
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 32,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/mardin/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/mardin/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 32,
+   "seconds": 157,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/mardin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 6,
-   "failStreak": 5,
+   "seconds": 8,
+   "failStreak": 6,
    "lastOk": "2026-11-29T06:04:26.669Z",
    "okCount": 1
   }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T08:33:27.819Z",
+ "runAt": "2026-12-02T20:14:09.909Z",
  "mode": "full",
- "total": 26,
+ "total": 24,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,8 +10,8 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 23,
-   "prevCount": 20,
+   "count": 20,
+   "prevCount": 23,
    "error": "",
    "notes": [
     "açık veri: 16 seans",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aksaray: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 88,
+   "seconds": 86,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:33:27.819Z",
-   "okCount": 23
+   "lastOk": "2026-12-02T20:14:09.909Z",
+   "okCount": 20
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 166,
-   "failStreak": 11,
+   "seconds": 154,
+   "failStreak": 12,
    "lastOk": "2026-11-26T06:57:31.079Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 32,
+   "failStreak": 33,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/aksaray/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aksaray/kids: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 179,
+   "seconds": 162,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:33:27.819Z",
+   "lastOk": "2026-12-02T20:14:09.909Z",
    "okCount": 2
   },
   "biletimgo": {
@@ -99,16 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 1,
+   "count": 2,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/aksaray: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 9,
+   "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-02T08:33:27.819Z",
-   "okCount": 1
+   "lastOk": "2026-12-02T20:14:09.909Z",
+   "okCount": 2
   }
  }
 }

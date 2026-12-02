@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T09:00:59.512Z",
+ "runAt": "2026-12-02T20:39:52.014Z",
  "mode": "full",
- "total": 174,
+ "total": 156,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 170,
+   "count": 152,
    "prevCount": 170,
    "error": "",
    "notes": [
-    "açık veri: 123 seans, 13 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/tekirdag: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 106 seans, 13 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/tekirdag: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/tekirdag: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/tekirdag: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 116,
+   "seconds": 128,
    "failStreak": 0,
-   "lastOk": "2026-12-02T09:00:59.512Z",
-   "okCount": 170
+   "lastOk": "2026-12-02T20:39:52.014Z",
+   "okCount": 152
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 797,
-   "failStreak": 11,
+   "seconds": 793,
+   "failStreak": 12,
    "lastOk": "2026-11-26T07:27:08.454Z",
    "okCount": 47
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 31,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/tekirdag/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tekirdag/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 161,
-   "failStreak": 31,
+   "seconds": 177,
+   "failStreak": 32,
    "lastOk": null,
    "okCount": null
   },
@@ -100,14 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 3,
-   "prevCount": 2,
+   "prevCount": 3,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/tekirdag: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 11,
+   "seconds": 14,
    "failStreak": 0,
-   "lastOk": "2026-12-02T09:00:59.512Z",
+   "lastOk": "2026-12-02T20:39:52.014Z",
    "okCount": 3
   }
  }
