@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T20:25:51.339Z",
+ "runAt": "2026-12-03T13:22:12.690Z",
  "mode": "full",
- "total": 44,
+ "total": 43,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 41,
-   "prevCount": 37,
+   "count": 40,
+   "prevCount": 41,
    "error": "",
    "notes": [
-    "açık veri: 35 seans",
+    "açık veri: 34 seans",
     "biletinial.com/tr-tr/tiyatro/isparta: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/isparta: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/isparta (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/isparta\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/isparta\", waiting until \"domcontentloaded\"\n)",
     "biletinial.com/tr-tr/opera-bale/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 89,
+   "seconds": 118,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:25:51.339Z",
-   "okCount": 41
+   "lastOk": "2026-12-03T13:22:12.690Z",
+   "okCount": 40
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 440,
-   "failStreak": 12,
+   "seconds": 441,
+   "failStreak": 13,
    "lastOk": "2026-11-26T07:09:45.545Z",
    "okCount": 18
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 33,
+   "failStreak": 34,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/isparta/workshops: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/isparta/kids: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
+   "seconds": 186,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:25:51.339Z",
+   "lastOk": "2026-12-03T13:22:12.690Z",
    "okCount": 1
   },
   "biletimgo": {
@@ -108,7 +108,7 @@
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:25:51.339Z",
+   "lastOk": "2026-12-03T13:22:12.690Z",
    "okCount": 1
   }
  }

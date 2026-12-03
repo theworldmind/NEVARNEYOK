@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T20:27:31.320Z",
+ "runAt": "2026-12-03T13:22:55.763Z",
  "mode": "full",
- "total": 15,
+ "total": 36,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 14,
-   "prevCount": 19,
+   "count": 36,
+   "prevCount": 14,
    "error": "",
    "notes": [
-    "açık veri: 10 seans",
+    "açık veri: 32 seans",
     "biletinial.com/tr-tr/tiyatro/kastamonu: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kastamonu: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kastamonu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/kastamonu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kastamonu: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 80,
+   "seconds": 81,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:27:31.320Z",
-   "okCount": 14
+   "lastOk": "2026-12-03T13:22:55.763Z",
+   "okCount": 36
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kastamonu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kastamonu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 163,
-   "failStreak": 12,
+   "seconds": 159,
+   "failStreak": 13,
    "lastOk": "2026-11-26T07:14:53.619Z",
    "okCount": 20
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 33,
+   "failStreak": 34,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/kastamonu/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 33,
+   "failStreak": 34,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/kastamonu: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 33,
+   "failStreak": 34,
    "lastOk": null,
    "okCount": null
   }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T20:13:42.102Z",
+ "runAt": "2026-12-03T13:10:57.760Z",
  "mode": "full",
- "total": 4653,
+ "total": 4784,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -10,17 +10,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 1018,
-   "prevCount": 1041,
+   "count": 1036,
+   "prevCount": 1018,
    "error": "",
    "notes": [
-    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 382 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 390 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
    ],
-   "seconds": 101,
+   "seconds": 98,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:13:42.102Z",
-   "okCount": 1018
+   "lastOk": "2026-12-03T13:10:57.760Z",
+   "okCount": 1036
   },
   "akansel": {
    "id": "akansel",
@@ -36,7 +36,7 @@
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:13:42.102Z",
+   "lastOk": "2026-12-03T13:10:57.760Z",
    "okCount": 7
   },
   "dob": {
@@ -45,16 +45,16 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 195,
-   "prevCount": 197,
+   "count": 215,
+   "prevCount": 195,
    "error": "",
    "notes": [
-    "açık veri: 195 seans"
+    "açık veri: 215 seans"
    ],
-   "seconds": 20,
+   "seconds": 31,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:13:42.102Z",
-   "okCount": 195
+   "lastOk": "2026-12-03T13:10:57.760Z",
+   "okCount": 215
   },
   "tiyatrolar": {
    "id": "tiyatrolar",
@@ -62,22 +62,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 41,
+   "count": 43,
    "prevCount": 41,
    "error": "",
    "notes": [
     "tiyatrolar.com.tr/: 222 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "tiyatrolar.com.tr/sahnedekiler/?tip=1: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: geçmiş 373 (ör. Sevgili Arsız Ölüm - Dirmit |  |  |  | 2017-04-09); etkinlik değil 25 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-07)"
+    "elenen: geçmiş 367 (ör. Çatıya Tıklatma |  |  |  | 2026-10-05); etkinlik değil 27 (ör. SOYKA – Benim Hikayem |  |  |  | 2026-12-11)"
    ],
-   "seconds": 210,
+   "seconds": 215,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:13:42.102Z",
-   "okCount": 41
+   "lastOk": "2026-12-03T13:10:57.760Z",
+   "okCount": 43
   },
   "iticket": {
    "id": "iticket",
@@ -98,8 +98,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 270,
-   "failStreak": 15,
+   "seconds": 262,
+   "failStreak": 16,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -109,17 +109,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 6283,
-   "prevCount": 6266,
+   "count": 6307,
+   "prevCount": 6283,
    "error": "",
    "notes": [
-    "açık veri: 3274 seans, 3212 detay sayfası, dizinde 3274 kayıt",
-    "elenen: etkinlik değil 49 (ör. DenizBank VII. IAAF İstanbul Sanat Fuarı - Kombine | Lütfi Kırdar Kongre ve Sergi Sarayı |  | İstanbul | 2026-12-03); kalite 31 (ör. Fırat Devecioğlu ile Psikofelsefe: Kırılganlık, Cesaret ve İlişkiler - Jung Felsefesi  - Online Katılım | Online Etkinlikler |  | İstanbul | 2026-12-04); geçmiş 88 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
+    "açık veri: 3301 seans, 3235 detay sayfası, dizinde 3301 kayıt",
+    "elenen: etkinlik değil 46 (ör. Kadınlar Avrupa Hentbol Şampiyonası 2026 - 1. Gün | Antalya Spor Salonu |  | Antalya | 2026-12-03); kalite 31 (ör. Fırat Devecioğlu ile Psikofelsefe: Kırılganlık, Cesaret ve İlişkiler - Jung Felsefesi  - Online Katılım | Online Etkinlikler |  | İstanbul | 2026-12-04); geçmiş 88 (ör. Olimpik Go Kart | Olimpik Go Kart | BAĞCILAR, İstanbul |  | 2026-10-21)"
    ],
-   "seconds": 3068,
+   "seconds": 3542,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:13:42.102Z",
-   "okCount": 6283
+   "lastOk": "2026-12-03T13:10:57.760Z",
+   "okCount": 6307
   }
  }
 }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T20:38:49.300Z",
+ "runAt": "2026-12-03T13:34:55.891Z",
  "mode": "full",
- "total": 132,
+ "total": 140,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 122,
-   "prevCount": 133,
+   "count": 130,
+   "prevCount": 122,
    "error": "",
    "notes": [
-    "açık veri: 109 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/samsun: 47 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 113 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/samsun: 48 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/samsun: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/samsun: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 106,
+   "seconds": 117,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:38:49.300Z",
-   "okCount": 122
+   "lastOk": "2026-12-03T13:34:55.891Z",
+   "okCount": 130
   },
   "radar": {
    "id": "radar",
@@ -43,12 +43,12 @@
     "www.radarturkiye.com/samsun-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/samsun-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=1&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
-    "www.radarturkiye.com/etkinlikler?genre=2&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "liste açılmadı: https://www.radarturkiye.com/etkinlikler?genre=2&city=samsun (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.radarturkiye.com/etkinlikler?genre=2&city=samsun\", waiting until \"domcontentloaded\"\n)",
     "www.radarturkiye.com/etkinlikler?genre=3&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 202,
-   "failStreak": 12,
+   "seconds": 213,
+   "failStreak": 13,
    "lastOk": "2026-11-26T07:25:16.616Z",
    "okCount": 14
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 35,
+   "failStreak": 36,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/samsun/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/samsun/kids: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 187,
-   "failStreak": 24,
+   "seconds": 170,
+   "failStreak": 25,
    "lastOk": "2026-11-20T12:22:54.268Z",
    "okCount": null
   },
@@ -103,12 +103,12 @@
    "prevCount": 13,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/samsun: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.biletimgo.com/sehir-etkinlikleri/samsun: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. TURKISH DELIGHT PARTY |  |  |  | 2027-11-25); başka il (adres/mekân) 1 (ör. TURKİSH DELİGHT PARTY | Garage (2) – Körfez |  |  | 2027-11-29)"
    ],
    "seconds": 34,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:38:49.300Z",
+   "lastOk": "2026-12-03T13:34:55.891Z",
    "okCount": 13
   }
  }

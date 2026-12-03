@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-02T20:31:52.031Z",
+ "runAt": "2026-12-03T13:22:12.956Z",
  "mode": "full",
- "total": 814,
+ "total": 831,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 666,
-   "prevCount": 640,
+   "count": 692,
+   "prevCount": 666,
    "error": "",
    "notes": [
-    "açık veri: 578 seans, 24 detay sayfası",
+    "açık veri: 603 seans, 24 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/izmir: 152 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/izmir: 59 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/izmir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 206,
+   "seconds": 209,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
-   "okCount": 666
+   "lastOk": "2026-12-03T13:22:12.956Z",
+   "okCount": 692
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 176,
-   "failStreak": 12,
+   "seconds": 151,
+   "failStreak": 13,
    "lastOk": "2026-11-26T07:10:16.461Z",
    "okCount": 296
   },
@@ -58,16 +58,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4,
+   "count": 3,
    "prevCount": 4,
    "error": "",
    "notes": [
-    "açık veri: 4 seans"
+    "açık veri: 3 seans"
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
-   "okCount": 4
+   "lastOk": "2026-12-03T13:22:12.956Z",
+   "okCount": 3
   },
   "allevents": {
    "id": "allevents",
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 78,
+   "count": 88,
    "prevCount": 78,
    "error": "",
    "notes": [
-    "allevents.in/izmir: 39 bağlantı, 28 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/all: 67 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir: 47 bağlantı, 36 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/all: 64 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/concerts: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/parties: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/comedy: 27 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/performances: 46 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/workshops: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/izmir/parties: 25 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/comedy: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/performances: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/workshops: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/kids: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 206,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
-   "okCount": 78
+   "lastOk": "2026-12-03T13:22:12.956Z",
+   "okCount": 88
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -104,11 +104,11 @@
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/izmir: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: etkinlik değil 5 (ör. İnsan Kaynakları Zirvesi |  |  |  | 2026-12-02)"
+    "elenen: geçmiş 4 (ör. Maskeli Parti |  |  |  | 2026-12-02)"
    ],
-   "seconds": 85,
+   "seconds": 84,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
+   "lastOk": "2026-12-03T13:22:12.956Z",
    "okCount": 46
   },
   "repertuvar": {
@@ -117,16 +117,16 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 3,
-   "prevCount": 2,
+   "count": 2,
+   "prevCount": 3,
    "error": "",
    "notes": [
-    "açık veri: 3 seans, 3 gün okundu, 49 mekân adı"
+    "açık veri: 2 seans, 2 gün okundu, 49 mekân adı"
    ],
    "seconds": 76,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
-   "okCount": 3
+   "lastOk": "2026-12-03T13:22:12.956Z",
+   "okCount": 2
   },
   "izmirks": {
    "id": "izmirks",
@@ -134,17 +134,17 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 33,
+   "count": 35,
    "prevCount": 33,
    "error": "",
    "notes": [
-    "açık veri: 44 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
-    "elenen: geçmiş 11 (ör. Efes'ten Mimas'a Giden Yol Ⅰ Meryem Ana'dan Kolophan'a Fotoğraf Sergisi | Ahmed Adnan Saygun Sanat Merkezi Giriş Kat Doğu Galeri |  | İzmir | 2026-11-26)"
+    "açık veri: 47 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
+    "elenen: geçmiş 12 (ör. “YÜZEYİN ÖTESİ | BEYOND THE SURFACE” Resim Sergisi | Ahmed Adnan Saygun Sanat Merkezi Alt Kat Galeri |  | İzmir | 2026-12-02)"
    ],
-   "seconds": 18,
+   "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-02T20:31:52.031Z",
-   "okCount": 33
+   "lastOk": "2026-12-03T13:22:12.956Z",
+   "okCount": 35
   }
  }
 }
