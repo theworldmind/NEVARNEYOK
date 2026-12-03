@@ -96,7 +96,7 @@ jobs:
             ok=0; for i in 1 2 3 4 5 6 7 8; do curl -fsS -o /dev/null --max-time 40 "https://nevarneyok.net.tr$u" && { ok=1; break; }; sleep 20; done
             [ $ok = 1 ] || { echo "::error::Canlı sitede açılmıyor: $u"; exit 1; }
           done
-      - name: Arama motorlarına bildir (IndexNow: Bing, Yandex)
+      - name: "Arama motorlarına bildir (IndexNow, Bing ve Yandex)"
         continue-on-error: true
         timeout-minutes: 3
         run: node scraper/indexnow.mjs _site
