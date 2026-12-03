@@ -333,7 +333,7 @@ document.addEventListener("click", (ev) => { const b = ev.target.closest?.(".til
 /* Türkçe yönelme eki: Ankara'ya, İstanbul'a, İzmir'e, Çorum'a, Muş'a */
 function dat(n) { const w = n.toLocaleLowerCase("tr"), v = [...w].reverse().find((c) => "aeıioöuü".includes(c)) || "a", back = "aıou".includes(v); return ("aeıioöuü".includes(w.slice(-1)) ? "y" : "") + (back ? "a" : "e"); }
 function viewCities() {
-  setTop(null); document.title = "Ne Var Ne Yok · Şehrinin etkinliklerine göz at";
+  setTop(null); document.title = "Ne Var Ne Yok? · Şehrinde bugün ne var: konser, tiyatro, sinema, etkinlik";
   { const sv = CITIES.find((c) => c.id === store.get("nvny-city") && c.live); $(".cback")?.remove();
     if (sv && /[?&]sec=1/.test(location.hash) && !document.querySelector(".intro")) { const b = document.createElement("a"); b.className = "cback"; b.href = `#/${sv.id}`; b.innerHTML = `<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${esc(sv.name)}`; b.addEventListener("click", () => { snd.back?.(); haptic(5); }); document.body.append(b); addEventListener("hashchange", () => b.remove(), { once: true }); } }
   const liveC = CITIES.filter((c) => c.live).sort((a, b) => b.n - a.n);
