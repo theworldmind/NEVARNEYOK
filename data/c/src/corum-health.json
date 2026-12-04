@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-03T23:59:40.263Z",
+ "runAt": "2026-12-04T13:09:07.033Z",
  "mode": "full",
- "total": 78,
+ "total": 31,
  "written": false,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 30,
    "prevCount": 31,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: corum",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/corum\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/corum (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/corum\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/corum\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 24 seans",
+    "biletinial.com/tr-tr/tiyatro/corum: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/corum: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/corum: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/corum: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 814,
-   "failStreak": 1,
-   "lastOk": "2026-12-03T13:16:15.188Z",
-   "okCount": 31
+   "seconds": 101,
+   "failStreak": 0,
+   "lastOk": "2026-12-04T13:09:07.033Z",
+   "okCount": 30
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1072,
-   "failStreak": 13,
+   "seconds": 1020,
+   "failStreak": 14,
    "lastOk": "2026-11-26T07:03:26.778Z",
    "okCount": 44
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/corum/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/corum/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 154,
-   "failStreak": 34,
+   "seconds": 156,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/corum: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   }

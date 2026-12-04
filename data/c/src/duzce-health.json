@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T23:58:56.159Z",
+ "runAt": "2026-12-04T13:08:37.212Z",
  "mode": "full",
- "total": 108,
+ "total": 107,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 81,
-   "prevCount": 84,
+   "count": 79,
+   "prevCount": 81,
    "error": "",
    "notes": [
-    "açık veri: 75 seans",
+    "açık veri: 73 seans",
     "biletinial.com/tr-tr/tiyatro/duzce: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/duzce: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/duzce: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/duzce: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/duzce: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 99,
    "failStreak": 0,
-   "lastOk": "2026-12-03T23:58:56.159Z",
-   "okCount": 81
+   "lastOk": "2026-12-04T13:08:37.212Z",
+   "okCount": 79
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=duzce: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=duzce: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 152,
-   "failStreak": 15,
+   "seconds": 157,
+   "failStreak": 16,
    "lastOk": "2026-11-25T20:31:08.961Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 35,
+   "failStreak": 36,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/duzce/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/duzce/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
-   "failStreak": 30,
+   "seconds": 181,
+   "failStreak": 31,
    "lastOk": "2026-11-18T13:09:02.792Z",
    "okCount": null
   },
@@ -97,17 +97,17 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/duzce: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/duzce: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 6,
-   "failStreak": 11,
-   "lastOk": "2026-11-27T19:56:11.795Z",
+   "seconds": 11,
+   "failStreak": 0,
+   "lastOk": "2026-12-04T13:08:37.212Z",
    "okCount": 1
   }
  }

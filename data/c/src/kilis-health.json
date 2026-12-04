@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-04T00:10:30.121Z",
+ "runAt": "2026-12-04T13:20:45.253Z",
  "mode": "full",
  "total": 7,
  "written": true,
@@ -8,24 +8,24 @@
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 7,
    "prevCount": 7,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: kilis",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/kilis\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/kilis (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/kilis\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/kilis\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 5 seans",
+    "biletinial.com/tr-tr/tiyatro/kilis: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/kilis: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/kilis: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/kilis: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 337,
-   "failStreak": 1,
-   "lastOk": "2026-12-03T13:23:35.017Z",
+   "seconds": 77,
+   "failStreak": 0,
+   "lastOk": "2026-12-04T13:20:45.253Z",
    "okCount": 7
   },
   "radar": {
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 137,
-   "failStreak": 37,
+   "seconds": 167,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 37,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/kilis/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/kilis/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 154,
-   "failStreak": 37,
+   "seconds": 155,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/kilis: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 5,
-   "failStreak": 37,
+   "seconds": 7,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   }
