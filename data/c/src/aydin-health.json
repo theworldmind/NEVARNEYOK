@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T13:10:29.496Z",
+ "runAt": "2026-12-03T23:53:00.556Z",
  "mode": "full",
- "total": 132,
+ "total": 131,
  "written": false,
  "sources": {
   "biletinial": {
@@ -11,21 +11,21 @@
    "ok": true,
    "status": "calisiyor",
    "count": 124,
-   "prevCount": 114,
+   "prevCount": 124,
    "error": "",
    "notes": [
-    "açık veri: 98 seans, 8 detay sayfası",
+    "açık veri: 97 seans, 8 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/aydin: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/aydin: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/aydin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aydin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 112,
+   "seconds": 108,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:29.496Z",
+   "lastOk": "2026-12-03T23:53:00.556Z",
    "okCount": 124
   },
   "radar": {
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 659,
-   "failStreak": 13,
+   "seconds": 653,
+   "failStreak": 14,
    "lastOk": "2026-11-26T06:57:30.435Z",
    "okCount": 38
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -76,11 +76,11 @@
    "ok": true,
    "status": "calisiyor",
    "count": 6,
-   "prevCount": 3,
+   "prevCount": 6,
    "error": "",
    "notes": [
     "allevents.in/aydin: 5 bağlantı, 3 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/all: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/all: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/concerts: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/parties: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/comedy: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,9 +88,9 @@
     "allevents.in/aydin/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 180,
+   "seconds": 165,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:29.496Z",
+   "lastOk": "2026-12-03T23:53:00.556Z",
    "okCount": 6
   },
   "biletimgo": {
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 5,
+   "count": 4,
    "prevCount": 5,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/aydin: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/aydin: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. LA CASA DE PUB PARTY | MOI PUB LIVE | Moi Pub Live | Yeni kent 32. sokak no 14 d:a, Aydın |  | 2026-12-03)"
    ],
-   "seconds": 15,
+   "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:29.496Z",
-   "okCount": 5
+   "lastOk": "2026-12-03T23:53:00.556Z",
+   "okCount": 4
   }
  }
 }

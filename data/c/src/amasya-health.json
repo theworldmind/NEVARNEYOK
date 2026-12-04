@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T13:10:46.073Z",
+ "runAt": "2026-12-03T23:53:07.658Z",
  "mode": "full",
- "total": 50,
+ "total": 45,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 30,
-   "prevCount": 27,
+   "count": 26,
+   "prevCount": 30,
    "error": "",
    "notes": [
-    "açık veri: 25 seans",
+    "açık veri: 21 seans",
     "biletinial.com/tr-tr/tiyatro/amasya: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/amasya: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/amasya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 96,
+   "seconds": 88,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:46.073Z",
-   "okCount": 30
+   "lastOk": "2026-12-03T23:53:07.658Z",
+   "okCount": 26
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 116,
-   "failStreak": 13,
+   "seconds": 144,
+   "failStreak": 14,
    "lastOk": "2026-11-26T06:57:29.491Z",
    "okCount": 5
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/amasya/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/amasya/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 175,
-   "failStreak": 29,
+   "seconds": 185,
+   "failStreak": 30,
    "lastOk": "2026-11-18T13:02:05.936Z",
    "okCount": null
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:46.073Z",
+   "lastOk": "2026-12-03T23:53:07.658Z",
    "okCount": 1
   }
  }

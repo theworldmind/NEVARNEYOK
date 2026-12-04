@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T13:35:46.275Z",
+ "runAt": "2026-12-04T00:22:09.693Z",
  "mode": "full",
- "total": 74,
+ "total": 71,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 56,
-   "prevCount": 53,
+   "count": 55,
+   "prevCount": 56,
    "error": "",
    "notes": [
-    "açık veri: 52 seans",
+    "açık veri: 51 seans",
     "biletinial.com/tr-tr/tiyatro/usak: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/usak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/usak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/usak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/usak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 95,
+   "seconds": 83,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:35:46.275Z",
-   "okCount": 56
+   "lastOk": "2026-12-04T00:22:09.693Z",
+   "okCount": 55
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=usak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=usak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 157,
-   "failStreak": 13,
+   "seconds": 142,
+   "failStreak": 14,
    "lastOk": "2026-11-26T07:29:57.225Z",
    "okCount": 7
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 33,
+   "failStreak": 34,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/usak/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 184,
-   "failStreak": 28,
+   "failStreak": 29,
    "lastOk": "2026-11-18T13:48:36.810Z",
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 5,
-   "prevCount": 6,
+   "count": 4,
+   "prevCount": 5,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/usak: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/usak: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 2 (ör. Sinema Gecesi: Masmumiyet | Laf Lafa Kafe |  |  | 2026-12-03)"
    ],
-   "seconds": 20,
+   "seconds": 18,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:35:46.275Z",
-   "okCount": 5
+   "lastOk": "2026-12-04T00:22:09.693Z",
+   "okCount": 4
   }
  }
 }

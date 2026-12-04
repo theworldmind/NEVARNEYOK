@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-03T13:10:26.842Z",
+ "runAt": "2026-12-03T23:53:06.035Z",
  "mode": "full",
  "total": 613,
  "written": true,
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 581,
-   "prevCount": 520,
+   "count": 580,
+   "prevCount": 581,
    "error": "",
    "notes": [
-    "açık veri: 515 seans, 20 detay sayfası",
+    "açık veri: 513 seans, 20 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/antalya: 152 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/antalya: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/antalya: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 172,
+   "seconds": 166,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:26.842Z",
-   "okCount": 581
+   "lastOk": "2026-12-03T23:53:06.035Z",
+   "okCount": 580
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 175,
-   "failStreak": 13,
+   "seconds": 170,
+   "failStreak": 14,
    "lastOk": "2026-11-26T07:03:15.347Z",
    "okCount": 216
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:26.842Z",
+   "lastOk": "2026-12-03T23:53:06.035Z",
    "okCount": 3
   },
   "allevents": {
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 32,
-   "prevCount": 33,
+   "count": 30,
+   "prevCount": 32,
    "error": "",
    "notes": [
     "allevents.in/antalya: 21 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/all: 44 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/concerts: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/concerts: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/parties: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/performances: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/workshops: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 200,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:26.842Z",
-   "okCount": 32
+   "lastOk": "2026-12-03T23:53:06.035Z",
+   "okCount": 30
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
-   "prevCount": 7,
+   "count": 13,
+   "prevCount": 10,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/antalya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/antalya: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. RAP FEST | Daily Escape Club | Çarşı Mahallesi İskele Caddesi No: 30 - Alanya / Antalya, An |  | 2026-12-03)"
    ],
-   "seconds": 24,
+   "seconds": 29,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:26.842Z",
-   "okCount": 10
+   "lastOk": "2026-12-03T23:53:06.035Z",
+   "okCount": 13
   },
   "antalya-bel": {
    "id": "antalya-bel",
@@ -122,8 +123,8 @@
    "notes": [
     "www.antalya.bel.tr/tr/etkinlikler: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 16,
-   "failStreak": 29,
+   "seconds": 15,
+   "failStreak": 30,
    "lastOk": null,
    "okCount": null
   }

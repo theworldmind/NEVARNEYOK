@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T13:10:30.621Z",
+ "runAt": "2026-12-03T23:57:35.885Z",
  "mode": "full",
- "total": 38,
+ "total": 70,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 28,
-   "prevCount": 39,
+   "count": 61,
+   "prevCount": 28,
    "error": "",
    "notes": [
-    "açık veri: 24 seans",
+    "açık veri: 57 seans",
     "biletinial.com/tr-tr/tiyatro/batman: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/batman: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/batman: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/batman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/batman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 95,
+   "seconds": 96,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:30.621Z",
-   "okCount": 28
+   "lastOk": "2026-12-03T23:57:35.885Z",
+   "okCount": 61
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 126,
-   "failStreak": 13,
+   "seconds": 128,
+   "failStreak": 14,
    "lastOk": "2026-11-26T07:02:55.194Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/batman/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 171,
-   "failStreak": 6,
+   "seconds": 173,
+   "failStreak": 7,
    "lastOk": "2026-11-29T19:02:50.424Z",
    "okCount": 1
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 8,
    "prevCount": 9,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/batman: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/batman: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Emre Nalbantoğlu Batman Konseri |  |  |  | 2026-12-03)"
    ],
-   "seconds": 23,
+   "seconds": 26,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:10:30.621Z",
-   "okCount": 9
+   "lastOk": "2026-12-03T23:57:35.885Z",
+   "okCount": 8
   }
  }
 }

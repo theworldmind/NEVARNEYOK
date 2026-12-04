@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-03T13:16:39.936Z",
+ "runAt": "2026-12-04T00:02:53.185Z",
  "mode": "full",
- "total": 276,
+ "total": 267,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 235,
-   "prevCount": 230,
+   "count": 226,
+   "prevCount": 235,
    "error": "",
    "notes": [
-    "açık veri: 214 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/eskisehir: 96 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/eskisehir: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 212 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 94 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/eskisehir: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/eskisehir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/eskisehir: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 126,
+   "seconds": 136,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:16:39.936Z",
-   "okCount": 235
+   "lastOk": "2026-12-04T00:02:53.185Z",
+   "okCount": 226
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 125,
-   "failStreak": 13,
+   "seconds": 117,
+   "failStreak": 14,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 34,
+   "failStreak": 35,
    "lastOk": null,
    "okCount": null
   },
@@ -86,11 +86,11 @@
     "allevents.in/eskisehir/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/performances: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/eskisehir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 184,
+   "seconds": 190,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:16:39.936Z",
+   "lastOk": "2026-12-04T00:02:53.185Z",
    "okCount": 30
   },
   "biletimgo": {
@@ -103,11 +103,12 @@
    "prevCount": 10,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: başka il (adres/mekân) 1 (ör. Rikhter (Live) @ Kite Ankara | Kite Ankara | Güvenevler Mahallesi Güvenlik Caddesi No: 97 - Çankaya / Ank |  | 2026-12-25)"
    ],
-   "seconds": 22,
+   "seconds": 26,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:16:39.936Z",
+   "lastOk": "2026-12-04T00:02:53.185Z",
    "okCount": 10
   },
   "efkm": {
@@ -122,9 +123,9 @@
    "notes": [
     "www.efkm.com.tr/etkinlikler: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 12,
+   "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-03T13:16:39.936Z",
+   "lastOk": "2026-12-04T00:02:53.185Z",
    "okCount": 14
   }
  }
