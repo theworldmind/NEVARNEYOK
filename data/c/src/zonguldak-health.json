@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-04T13:51:17.638Z",
+ "runAt": "2026-12-04T20:13:52.942Z",
  "mode": "full",
- "total": 86,
+ "total": 81,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 70,
    "prevCount": 74,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: zonguldak",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/zonguldak\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/zonguldak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/zonguldak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/zonguldak\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 53 seans, 5 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/zonguldak: 31 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/zonguldak: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 1079,
-   "failStreak": 1,
-   "lastOk": "2026-12-04T00:25:12.121Z",
-   "okCount": 74
+   "seconds": 98,
+   "failStreak": 0,
+   "lastOk": "2026-12-04T20:13:52.942Z",
+   "okCount": 70
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 112,
-   "failStreak": 15,
+   "seconds": 142,
+   "failStreak": 16,
    "lastOk": "2026-11-26T07:32:12.593Z",
    "okCount": 8
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 35,
+   "failStreak": 36,
    "lastOk": null,
    "okCount": null
   },
@@ -75,7 +75,7 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
+   "count": 9,
    "prevCount": 11,
    "error": "",
    "notes": [
@@ -88,10 +88,10 @@
     "allevents.in/zonguldak/workshops: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/zonguldak/kids: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 165,
+   "seconds": 167,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:51:17.638Z",
-   "okCount": 11
+   "lastOk": "2026-12-04T20:13:52.942Z",
+   "okCount": 9
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,14 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 3,
-   "prevCount": 2,
+   "prevCount": 3,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/zonguldak: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:51:17.638Z",
+   "lastOk": "2026-12-04T20:13:52.942Z",
    "okCount": 3
   }
  }

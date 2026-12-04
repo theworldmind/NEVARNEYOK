@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T13:02:31.070Z",
+ "runAt": "2026-12-04T19:39:14.570Z",
  "mode": "full",
- "total": 129,
+ "total": 123,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 122,
-   "prevCount": 124,
+   "count": 116,
+   "prevCount": 122,
    "error": "",
    "notes": [
-    "açık veri: 95 seans, 8 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/aydin: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 89 seans, 8 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/aydin: 55 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aydin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 123,
+   "seconds": 110,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:31.070Z",
-   "okCount": 122
+   "lastOk": "2026-12-04T19:39:14.570Z",
+   "okCount": 116
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aydin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 656,
-   "failStreak": 15,
+   "seconds": 639,
+   "failStreak": 16,
    "lastOk": "2026-11-26T06:57:30.435Z",
    "okCount": 38
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -75,12 +75,12 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 6,
+   "count": 3,
    "prevCount": 6,
    "error": "",
    "notes": [
-    "allevents.in/aydin: 5 bağlantı, 3 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aydin/all: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aydin/all: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/concerts: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/parties: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/comedy: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,10 +88,10 @@
     "allevents.in/aydin/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aydin/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 176,
+   "seconds": 162,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:31.070Z",
-   "okCount": 6
+   "lastOk": "2026-12-04T19:39:14.570Z",
+   "okCount": 3
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/aydin: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 15,
+   "seconds": 14,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:31.070Z",
+   "lastOk": "2026-12-04T19:39:14.570Z",
    "okCount": 4
   }
  }

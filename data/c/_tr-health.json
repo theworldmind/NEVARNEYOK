@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T13:02:07.470Z",
+ "runAt": "2026-12-04T19:38:36.370Z",
  "mode": "full",
- "total": 4814,
+ "total": 4828,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -10,17 +10,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 1022,
-   "prevCount": 1006,
+   "count": 996,
+   "prevCount": 1022,
    "error": "",
    "notes": [
-    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 393 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 386 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
    ],
-   "seconds": 95,
+   "seconds": 101,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:07.470Z",
-   "okCount": 1022
+   "lastOk": "2026-12-04T19:38:36.370Z",
+   "okCount": 996
   },
   "akansel": {
    "id": "akansel",
@@ -34,9 +34,9 @@
    "notes": [
     "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
    ],
-   "seconds": 7,
+   "seconds": 8,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:07.470Z",
+   "lastOk": "2026-12-04T19:38:36.370Z",
    "okCount": 7
   },
   "dob": {
@@ -45,16 +45,16 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 213,
-   "prevCount": 212,
+   "count": 211,
+   "prevCount": 213,
    "error": "",
    "notes": [
-    "açık veri: 213 seans"
+    "açık veri: 211 seans"
    ],
-   "seconds": 38,
+   "seconds": 25,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:07.470Z",
-   "okCount": 213
+   "lastOk": "2026-12-04T19:38:36.370Z",
+   "okCount": 211
   },
   "tiyatrolar": {
    "id": "tiyatrolar",
@@ -62,22 +62,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 46,
-   "prevCount": 47,
+   "count": 44,
+   "prevCount": 46,
    "error": "",
    "notes": [
-    "tiyatrolar.com.tr/: 220 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 67 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 67 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/: 219 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: geçmiş 379 (ör. Çatıya Tıklatma |  |  |  | 2026-10-05); etkinlik değil 20 (ör. DOSYA NO: KRGZ-2026/27-T1R4N |  |  |  | 2026-12-05)"
+    "elenen: geçmiş 348 (ör. Çok Küçük Bir İhtimalin Hikayesi |  |  |  | 2026-04-27); etkinlik değil 31 (ör. Ufuksuzluk |  |  |  | 2026-12-19)"
    ],
-   "seconds": 216,
+   "seconds": 212,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:07.470Z",
-   "okCount": 46
+   "lastOk": "2026-12-04T19:38:36.370Z",
+   "okCount": 44
   },
   "iticket": {
    "id": "iticket",
@@ -98,8 +98,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 274,
-   "failStreak": 18,
+   "seconds": 267,
+   "failStreak": 19,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -109,17 +109,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 6332,
-   "prevCount": 6236,
+   "count": 6312,
+   "prevCount": 6332,
    "error": "",
    "notes": [
-    "açık veri: 3329 seans, 3256 detay sayfası, dizinde 3329 kayıt",
-    "elenen: etkinlik değil 45 (ör. Ground Zero Festival - Kombine | Paribu Art - Ana Sahne |  | İstanbul | 2026-12-04); kalite 31 (ör. Fırat Devecioğlu ile Psikofelsefe: Kırılganlık, Cesaret ve İlişkiler - Jung Felsefesi  - Online Katılım | Online Etkinlikler |  | İstanbul | 2026-12-04); geçmiş 90 (ör. Kadınlar Avrupa Hentbol Şampiyonası 2026 - Kombine | Antalya Spor Salonu | MURATPAŞA, Antalya |  | 2026-12-03)"
+    "açık veri: 3296 seans, 3223 detay sayfası, dizinde 3296 kayıt",
+    "elenen: etkinlik değil 43 (ör. Yukatel Denizli Basket - Bursaspor Basketbol | PAU Arena Spor Salonu |  | Denizli | 2026-12-05); kalite 29 (ör. Ziya Selçuk ile Öğretmenin Seyir Defteri | Online Etkinlikler |  | İstanbul | 2026-12-06); geçmiş 90 (ör. Kadınlar Avrupa Hentbol Şampiyonası 2026 - Kombine | Antalya Spor Salonu | MURATPAŞA, Antalya |  | 2026-12-03)"
    ],
-   "seconds": 3735,
+   "seconds": 3851,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:02:07.470Z",
-   "okCount": 6332
+   "lastOk": "2026-12-04T19:38:36.370Z",
+   "okCount": 6312
   }
  }
 }

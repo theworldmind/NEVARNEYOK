@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T13:25:35.464Z",
+ "runAt": "2026-12-04T20:00:46.472Z",
  "mode": "full",
- "total": 64,
+ "total": 60,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 59,
-   "prevCount": 60,
+   "count": 54,
+   "prevCount": 59,
    "error": "",
    "notes": [
-    "açık veri: 53 seans",
-    "biletinial.com/tr-tr/tiyatro/kutahya: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 47 seans",
+    "biletinial.com/tr-tr/tiyatro/kutahya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kutahya: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kutahya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/kutahya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 84,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:25:35.464Z",
-   "okCount": 59
+   "lastOk": "2026-12-04T20:00:46.472Z",
+   "okCount": 54
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kutahya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kutahya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 139,
-   "failStreak": 15,
+   "seconds": 130,
+   "failStreak": 16,
    "lastOk": "2026-11-26T07:17:23.387Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/kutahya/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 155,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/kutahya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   }

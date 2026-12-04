@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T13:31:42.523Z",
+ "runAt": "2026-12-04T20:06:05.463Z",
  "mode": "full",
- "total": 60,
+ "total": 54,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 56,
+   "count": 49,
    "prevCount": 56,
    "error": "",
    "notes": [
-    "açık veri: 49 seans",
-    "biletinial.com/tr-tr/tiyatro/rize: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 43 seans",
+    "biletinial.com/tr-tr/tiyatro/rize: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/rize: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/rize: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 87,
+   "seconds": 91,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:31:42.523Z",
-   "okCount": 56
+   "lastOk": "2026-12-04T20:06:05.463Z",
+   "okCount": 49
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 166,
-   "failStreak": 15,
+   "seconds": 115,
+   "failStreak": 16,
    "lastOk": "2026-11-26T07:23:28.552Z",
    "okCount": 42
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/rize/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-04T13:31:42.523Z",
+   "lastOk": "2026-12-04T20:06:05.463Z",
    "okCount": 6
   }
  }
