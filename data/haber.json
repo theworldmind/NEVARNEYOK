@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T12:20:07.038Z",
+ "updated": "2026-12-05T21:08:00.482Z",
  "notes": [
   "trt: 0 aday",
-  "aa: 3 aday",
+  "aa: 4 aday",
   "yeniankara: 0 aday",
   "evrensel: 0 aday",
   "hurriyet: 1 aday",
   "haberturk: 3 aday",
   "sabah: 0 aday",
-  "cumhuriyet: 14 aday",
+  "cumhuriyet: 15 aday",
   "sozcu: 0 aday",
-  "aa-guncel: 0 aday",
+  "aa-guncel: 1 aday",
   "trt-turkiye: 0 aday",
   "trt-gundem: 0 aday",
   "haberturk-gundem: 0 aday",
@@ -35,7 +35,7 @@
   "star: 0 aday",
   "haberler-kultur: 11 aday",
   "haberler-yasam: 1 aday",
-  "haber7-kultur: 1 aday",
+  "haber7-kultur: 0 aday",
   "iha-kultur: 404",
   "aa-yasam: 0 aday",
   "trt-yasam: 0 aday",
@@ -55,7 +55,7 @@
   "yeniasir-1: 0 aday",
   "egedesonsoz: 0 aday",
   "egedesonsoz-1: 0 aday",
-  "egetelgraf: 0 aday",
+  "egetelgraf: 1 aday",
   "egetelgraf-1: 403",
   "izmirtime24: fetch failed",
   "olay: 0 aday",
@@ -64,7 +64,7 @@
   "bursahakimiyet-1: 404",
   "bursadabugun: akış değil",
   "bursadabugun-1: 404",
-  "antalyakorfez: 0 aday",
+  "antalyakorfez: 2 aday",
   "antalyasondakika: 0 aday",
   "akdenizgazetesi: fetch failed",
   "yeniadana: 404",
@@ -78,7 +78,7 @@
   "kayserianadoluhaber: 403",
   "olaygazetesi: fetch failed",
   "samsunhaber: 0 aday",
-  "takagazete: 2 aday",
+  "takagazete: 1 aday",
   "mersinhaber: 0 aday",
   "hataygazetesi: fetch failed",
   "denizlihaber: 403",
@@ -95,8 +95,8 @@
   "edirnehaber: 403",
   "tekirdaghaber: 0 aday",
   "balikesirhaber: akış değil",
-  "manisahaber: akış değil",
-  "aydinses: 0 aday",
+  "manisahaber: 429",
+  "aydinses: 2 aday",
   "ispartahaber: fetch failed",
   "afyonhaber: 0 aday",
   "kutahyahaber: fetch failed",
@@ -104,7 +104,7 @@
   "boluolay: 403",
   "duzcehaber: akış değil",
   "orduolay: 403",
-  "giresunhaber: 404",
+  "giresunhaber: 429",
   "rizehaber: fetch failed",
   "kastamonuhaber: 404",
   "urfanatik: 0 aday",
@@ -326,7 +326,6 @@
    "cat": "festival",
    "venue": "Noel Baba Meydanı",
    "days": [
-    "2026-12-05",
     "2026-12-06"
    ],
    "until": "",
@@ -354,6 +353,23 @@
    "site": "Yeni Asır",
    "url": "https://www.yeniasir.com.tr/izmir/2026/12/03/kulturpark-yilbasi-festivaline-nasil-gidilir-kulturpark-yilbasi-festivaline-giden-eshot-hatlari",
    "seen": "2026-12-03T15:36:17.904Z"
+  },
+  {
+   "id": "demrede-noel-baba-festivali-antalya",
+   "city": "antalya",
+   "title": "Demre’de Noel Baba Festivali",
+   "cat": "festival",
+   "venue": "Noel Baba Meydanı",
+   "days": [
+    "2026-12-06"
+   ],
+   "until": "2026-12-06",
+   "from": "",
+   "t": "",
+   "img": "https://antalyakorfezcom.teimg.com/crop/1280x720/antalyakorfez-com/uploads/2026/12/demrede-noel-baba-festivali-8.jpg",
+   "site": "Antalya Körfez",
+   "url": "https://www.antalyakorfez.com/demrede-noel-baba-festivali-basladi-meydanlarda-renkli-kortej",
+   "seen": "2026-12-05T21:08:00.482Z"
   },
   {
    "id": "yolu-tas-konaktan-gecenler-izmir",
@@ -485,7 +501,6 @@
    "cat": "festival",
    "venue": "Atatürk Kültür Merkezi Aspendos Salonu",
    "days": [
-    "2026-12-05",
     "2026-12-07",
     "2026-12-08",
     "2026-12-10",
@@ -540,7 +555,6 @@
    "cat": "sinema",
    "venue": "Rami Kütüphanesi",
    "days": [
-    "2026-12-05",
     "2026-12-06"
    ],
    "until": "",
@@ -588,30 +602,12 @@
    "seen": "2026-11-30T14:06:35.093Z"
   },
   {
-   "id": "soma-emek-film-gunleri-izmir",
-   "city": "izmir",
-   "title": "Soma Emek Film Günleri",
-   "cat": "sinema",
-   "venue": "Soma Atatürk Kültür Merkezi",
-   "days": [
-    "2026-12-05"
-   ],
-   "until": "",
-   "from": "",
-   "t": "18:00",
-   "free": true,
-   "site": "BirGün",
-   "url": "https://www.birgun.net/haber/soma-emek-film-gunleri-basliyor-749793",
-   "seen": "2026-12-03T02:47:06.523Z"
-  },
-  {
    "id": "bir-baskadir-yeni-yil-istanbul",
    "city": "istanbul",
    "title": "Bir Başkadır Yeni Yıl",
    "cat": "tiyatro",
    "venue": "",
    "days": [
-    "2026-12-05",
     "2026-12-12",
     "2026-12-19",
     "2026-12-26",
@@ -643,23 +639,6 @@
    "seen": "2026-11-25T13:15:31.981Z"
   },
   {
-   "id": "istanbul-photo-awards-istanbul",
-   "city": "istanbul",
-   "title": "İstanbul Photo Awards",
-   "cat": "atolye",
-   "venue": "Ulusal Basın Merkezi",
-   "days": [
-    "2026-12-05"
-   ],
-   "until": "",
-   "from": "",
-   "t": "",
-   "img": "https://foto.haberler.com/haber/2026/11/25/istanbul-photo-awards-sergisi-washington-da-i-20462330_amp.jpg",
-   "site": "Haberler.com",
-   "url": "https://www.haberler.com/guncel/istanbul-photo-awards-sergisi-washington-da-ilk-20462330-haberi/",
-   "seen": "2026-11-25T22:08:21.375Z"
-  },
-  {
    "id": "cocuk-film-festivali-istanbul",
    "city": "istanbul",
    "title": "Çocuk Film Festivali",
@@ -681,7 +660,6 @@
    "cat": "festival",
    "venue": "Kent Müzesi Salonun",
    "days": [
-    "2026-12-05",
     "2026-12-06"
    ],
    "until": "2026-12-06",
@@ -793,7 +771,6 @@
    "cat": "tiyatro",
    "venue": "Haluk Ongan Sahnesi",
    "days": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-08",
     "2026-12-09"
@@ -804,23 +781,6 @@
    "site": "Haberler.com",
    "url": "https://www.haberler.com/kultur-sanat/trabzon-devlet-tiyatrosu-tore-ve-siradan-kasabasi-20486535-haberi/",
    "seen": "2026-12-03T15:36:17.904Z"
-  },
-  {
-   "id": "romeo-ve-juliet-istanbul",
-   "city": "istanbul",
-   "title": "Romeo ve Juliet",
-   "cat": "tiyatro",
-   "venue": "Türk Telekom Opera Salonu",
-   "days": [
-    "2026-12-05"
-   ],
-   "until": "",
-   "from": "",
-   "t": "",
-   "img": "https://media.cumhuriyet.com.tr/Archive/4ca5dffc-e818-45c7-973a-9d6ca1c69f11.jpg",
-   "site": "Cumhuriyet",
-   "url": "https://www.cumhuriyet.com.tr/kultur-sanat/shakespeare-in-olumsuz-eseri-romeo-ve-juliet-sahnelenecek-2553709",
-   "seen": "2026-11-18T12:40:21.322Z"
   },
   {
    "id": "araliktaki-akm-istanbul",
@@ -880,7 +840,6 @@
    "cat": "tiyatro",
    "venue": "Muammer Karaca Tiyatrosu",
    "days": [
-    "2026-12-05",
     "2026-12-08",
     "2026-12-09",
     "2026-12-13",
@@ -937,7 +896,6 @@
    "cat": "tiyatro",
    "venue": "Ankara Kült Sahne",
    "days": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-18",
     "2026-12-19",
