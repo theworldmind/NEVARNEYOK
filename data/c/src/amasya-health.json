@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T19:38:46.452Z",
+ "runAt": "2026-12-05T06:09:12.079Z",
  "mode": "full",
- "total": 44,
+ "total": 43,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 25,
-   "prevCount": 26,
+   "count": 27,
+   "prevCount": 25,
    "error": "",
    "notes": [
-    "açık veri: 19 seans",
+    "açık veri: 21 seans",
     "biletinial.com/tr-tr/tiyatro/amasya: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/amasya: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/amasya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 82,
+   "seconds": 85,
    "failStreak": 0,
-   "lastOk": "2026-12-04T19:38:46.452Z",
-   "okCount": 25
+   "lastOk": "2026-12-05T06:09:12.079Z",
+   "okCount": 27
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 141,
-   "failStreak": 16,
+   "seconds": 108,
+   "failStreak": 17,
    "lastOk": "2026-11-26T06:57:29.491Z",
    "okCount": 5
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 37,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/amasya/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/amasya/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 167,
-   "failStreak": 32,
+   "seconds": 165,
+   "failStreak": 33,
    "lastOk": "2026-11-18T13:02:05.936Z",
    "okCount": null
   },
@@ -97,16 +97,17 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/amasya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/amasya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Sancak Amasya Konseri |  |  |  | 2026-12-04)"
    ],
-   "seconds": 10,
-   "failStreak": 0,
+   "seconds": 11,
+   "failStreak": 1,
    "lastOk": "2026-12-04T19:38:46.452Z",
    "okCount": 1
   }

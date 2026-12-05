@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T20:10:46.669Z",
+ "runAt": "2026-12-05T06:38:39.778Z",
  "mode": "full",
- "total": 10,
+ "total": 11,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
-   "prevCount": 10,
+   "count": 10,
+   "prevCount": 9,
    "error": "",
    "notes": [
-    "açık veri: 7 seans",
+    "açık veri: 8 seans",
     "biletinial.com/tr-tr/tiyatro/tunceli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/tunceli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/tunceli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/tunceli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/tunceli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 88,
+   "seconds": 87,
    "failStreak": 0,
-   "lastOk": "2026-12-04T20:10:46.669Z",
-   "okCount": 9
+   "lastOk": "2026-12-05T06:38:39.778Z",
+   "okCount": 10
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=tunceli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=tunceli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 159,
-   "failStreak": 17,
+   "seconds": 110,
+   "failStreak": 18,
    "lastOk": "2026-11-25T20:56:36.555Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/tunceli/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tunceli/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
-   "failStreak": 2,
+   "seconds": 162,
+   "failStreak": 3,
    "lastOk": "2026-12-04T00:20:39.104Z",
    "okCount": 1
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/tunceli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 6,
-   "failStreak": 36,
+   "seconds": 7,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   }

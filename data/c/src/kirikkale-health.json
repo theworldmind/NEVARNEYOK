@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T19:58:00.840Z",
+ "runAt": "2026-12-05T06:21:44.161Z",
  "mode": "full",
- "total": 1,
+ "total": 0,
  "written": true,
  "sources": {
   "biletinial": {
@@ -24,7 +24,7 @@
     "biletinial.com/tr-tr/egitim/kirikkale: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 87,
-   "failStreak": 41,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kirikkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kirikkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 135,
-   "failStreak": 37,
+   "seconds": 153,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 37,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/kirikkale/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/kirikkale/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 37,
+   "seconds": 157,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -97,16 +97,17 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/kirikkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/kirikkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Kırıkkale - Arınma Gecesi | Kızılırmak Aile Restoranı |  |  | 2026-12-04)"
    ],
-   "seconds": 13,
-   "failStreak": 0,
+   "seconds": 11,
+   "failStreak": 1,
    "lastOk": "2026-12-04T19:58:00.840Z",
    "okCount": 1
   }

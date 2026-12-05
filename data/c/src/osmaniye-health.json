@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-04T20:05:45.900Z",
+ "runAt": "2026-12-05T06:30:47.376Z",
  "mode": "full",
  "total": 26,
  "written": true,
@@ -8,25 +8,25 @@
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 26,
    "prevCount": 27,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: osmaniye",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/osmaniye\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/osmaniye (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/osmaniye\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/osmaniye\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 22 seans",
+    "biletinial.com/tr-tr/tiyatro/osmaniye: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/osmaniye: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/osmaniye: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/osmaniye: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 547,
-   "failStreak": 1,
-   "lastOk": "2026-12-04T13:31:30.289Z",
-   "okCount": 27
+   "seconds": 85,
+   "failStreak": 0,
+   "lastOk": "2026-12-05T06:30:47.376Z",
+   "okCount": 26
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 144,
-   "failStreak": 15,
+   "seconds": 140,
+   "failStreak": 16,
    "lastOk": "2026-11-26T07:22:58.687Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/osmaniye/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/osmaniye/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 154,
-   "failStreak": 36,
+   "seconds": 155,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 36,
+   "failStreak": 37,
    "lastOk": null,
    "okCount": null
   }

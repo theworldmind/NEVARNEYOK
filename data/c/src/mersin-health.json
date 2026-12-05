@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-04T20:03:30.719Z",
+ "runAt": "2026-12-05T06:27:40.983Z",
  "mode": "full",
- "total": 185,
+ "total": 187,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 159,
-   "prevCount": 169,
+   "count": 163,
+   "prevCount": 159,
    "error": "",
    "notes": [
-    "açık veri: 140 seans, 3 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/mersin: 60 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 147 seans, 3 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/mersin: 59 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/mersin: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/mersin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 129,
+   "seconds": 125,
    "failStreak": 0,
-   "lastOk": "2026-12-04T20:03:30.719Z",
-   "okCount": 159
+   "lastOk": "2026-12-05T06:27:40.983Z",
+   "okCount": 163
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 230,
-   "failStreak": 16,
+   "seconds": 231,
+   "failStreak": 17,
    "lastOk": "2026-11-26T07:20:53.709Z",
    "okCount": 52
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 37,
+   "failStreak": 38,
    "lastOk": null,
    "okCount": null
   },
@@ -75,12 +75,12 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 32,
-   "prevCount": 34,
+   "count": 30,
+   "prevCount": 32,
    "error": "",
    "notes": [
-    "allevents.in/mersin: 22 bağlantı, 16 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/mersin/all: 39 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin: 20 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin/all: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/concerts: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/parties: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/comedy: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,10 +88,10 @@
     "allevents.in/mersin/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 175,
    "failStreak": 0,
-   "lastOk": "2026-12-04T20:03:30.719Z",
-   "okCount": 32
+   "lastOk": "2026-12-05T06:27:40.983Z",
+   "okCount": 30
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,15 +100,15 @@
    "ok": true,
    "status": "calisiyor",
    "count": 15,
-   "prevCount": 14,
+   "prevCount": 15,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/mersin: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Dozy Cocktail Behzat Ç. Quiz Night |  |  |  | 2027-11-26); geçmiş 4 (ör. Dozy Cocktail GTA Quiz Night |  |  |  | 2026-12-01)"
    ],
-   "seconds": 41,
+   "seconds": 37,
    "failStreak": 0,
-   "lastOk": "2026-12-04T20:03:30.719Z",
+   "lastOk": "2026-12-05T06:27:40.983Z",
    "okCount": 15
   }
  }
