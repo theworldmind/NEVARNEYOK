@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T06:20:44.768Z",
+ "runAt": "2026-12-05T19:20:25.189Z",
  "mode": "full",
- "total": 9,
+ "total": 5,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
+   "count": 5,
    "prevCount": 10,
    "error": "",
    "notes": [
-    "açık veri: 6 seans",
-    "biletinial.com/tr-tr/tiyatro/igdir: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 3 seans",
+    "biletinial.com/tr-tr/tiyatro/igdir: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/igdir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/igdir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 76,
+   "seconds": 92,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:44.768Z",
-   "okCount": 10
+   "lastOk": "2026-12-05T19:20:25.189Z",
+   "okCount": 5
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 120,
-   "failStreak": 17,
+   "seconds": 175,
+   "failStreak": 18,
    "lastOk": "2026-11-26T07:09:37.835Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/igdir/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/igdir/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 155,
-   "failStreak": 38,
+   "seconds": 156,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/igdir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   }

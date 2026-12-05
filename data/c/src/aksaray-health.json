@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T06:09:16.958Z",
+ "runAt": "2026-12-05T19:08:36.344Z",
  "mode": "full",
- "total": 26,
+ "total": 25,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,8 +10,8 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 23,
-   "prevCount": 22,
+   "count": 22,
+   "prevCount": 23,
    "error": "",
    "notes": [
     "açık veri: 17 seans",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/aksaray: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 82,
+   "seconds": 81,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:09:16.958Z",
-   "okCount": 23
+   "lastOk": "2026-12-05T19:08:36.344Z",
+   "okCount": 22
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=aksaray: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 143,
-   "failStreak": 17,
+   "seconds": 138,
+   "failStreak": 18,
    "lastOk": "2026-11-26T06:57:31.079Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -73,9 +73,9 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 1,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 1,
    "error": "",
    "notes": [
@@ -85,11 +85,11 @@
     "allevents.in/aksaray/parties: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aksaray/comedy: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aksaray/performances: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/aksaray/workshops: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/aksaray/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/aksaray/kids: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 164,
-   "failStreak": 0,
+   "seconds": 161,
+   "failStreak": 1,
    "lastOk": "2026-12-05T06:09:16.958Z",
    "okCount": 1
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:09:16.958Z",
+   "lastOk": "2026-12-05T19:08:36.344Z",
    "okCount": 2
   }
  }

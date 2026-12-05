@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T06:20:57.902Z",
+ "runAt": "2026-12-05T19:20:40.375Z",
  "mode": "full",
- "total": 799,
+ "total": 763,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 670,
-   "prevCount": 655,
+   "count": 627,
+   "prevCount": 670,
    "error": "",
    "notes": [
-    "açık veri: 576 seans, 26 detay sayfası",
+    "açık veri: 531 seans, 26 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/izmir: 152 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/izmir: 55 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/izmir: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/izmir: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/izmir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "biletinial.com/tr-tr/egitim/izmir: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 207,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
-   "okCount": 670
+   "lastOk": "2026-12-05T19:20:40.375Z",
+   "okCount": 627
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 167,
-   "failStreak": 17,
+   "seconds": 169,
+   "failStreak": 18,
    "lastOk": "2026-11-26T07:10:16.461Z",
    "okCount": 296
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
+   "lastOk": "2026-12-05T19:20:40.375Z",
    "okCount": 3
   },
   "allevents": {
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 85,
-   "prevCount": 88,
+   "count": 82,
+   "prevCount": 85,
    "error": "",
    "notes": [
-    "allevents.in/izmir: 44 bağlantı, 32 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/all: 63 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir: 41 bağlantı, 32 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/all: 61 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/concerts: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/parties: 27 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/comedy: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/performances: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/workshops: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/izmir/performances: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/workshops: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/kids: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 213,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
-   "okCount": 85
+   "lastOk": "2026-12-05T19:20:40.375Z",
+   "okCount": 82
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,17 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 38,
-   "prevCount": 41,
+   "count": 42,
+   "prevCount": 38,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/izmir: 36 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 3 (ör. CAMPUS TAKEOVER PARTY | FREED – Buca |  |  | 2026-12-04)"
+    "www.biletimgo.com/sehir-etkinlikleri/izmir: 39 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Parfüm Atölyesi |  |  |  | 2026-12-05)"
    ],
-   "seconds": 69,
+   "seconds": 73,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
-   "okCount": 38
+   "lastOk": "2026-12-05T19:20:40.375Z",
+   "okCount": 42
   },
   "repertuvar": {
    "id": "repertuvar",
@@ -123,9 +123,9 @@
    "notes": [
     "açık veri: 1 seans, 1 gün okundu, 0 mekân adı"
    ],
-   "seconds": 69,
+   "seconds": 72,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
+   "lastOk": "2026-12-05T19:20:40.375Z",
    "okCount": 1
   },
   "izmirks": {
@@ -134,17 +134,17 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 31,
-   "prevCount": 33,
+   "count": 29,
+   "prevCount": 31,
    "error": "",
    "notes": [
-    "açık veri: 44 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
+    "açık veri: 42 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
     "elenen: geçmiş 13 (ör. Yeni Yıl Festivali Sahne Programı | Kültürpark |  | İzmir | 2026-12-04)"
    ],
-   "seconds": 18,
+   "seconds": 22,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:20:57.902Z",
-   "okCount": 31
+   "lastOk": "2026-12-05T19:20:40.375Z",
+   "okCount": 29
   }
  }
 }

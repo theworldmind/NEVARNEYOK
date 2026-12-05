@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T06:38:14.564Z",
+ "runAt": "2026-12-05T19:33:03.714Z",
  "mode": "full",
- "total": 70,
+ "total": 60,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 67,
-   "prevCount": 59,
+   "count": 57,
+   "prevCount": 67,
    "error": "",
    "notes": [
-    "açık veri: 55 seans, 3 detay sayfası",
+    "açık veri: 45 seans, 3 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/tokat: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/tokat: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/tokat: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 92,
+   "seconds": 95,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:38:14.564Z",
-   "okCount": 67
+   "lastOk": "2026-12-05T19:33:03.714Z",
+   "okCount": 57
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 130,
-   "failStreak": 17,
+   "seconds": 115,
+   "failStreak": 18,
    "lastOk": "2026-11-26T07:27:18.559Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/tokat/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
+   "seconds": 165,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:38:14.564Z",
+   "lastOk": "2026-12-05T19:33:03.714Z",
    "okCount": 2
   },
   "biletimgo": {
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 7,
-   "failStreak": 38,
+   "seconds": 6,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   }

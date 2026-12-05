@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T06:27:28.525Z",
+ "runAt": "2026-12-05T19:26:53.131Z",
  "mode": "full",
- "total": 118,
+ "total": 106,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 111,
-   "prevCount": 100,
+   "count": 99,
+   "prevCount": 111,
    "error": "",
    "notes": [
-    "açık veri: 100 seans, 2 detay sayfası",
+    "açık veri: 88 seans, 2 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/manisa: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/manisa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/manisa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 106,
+   "seconds": 112,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:27:28.525Z",
-   "okCount": 111
+   "lastOk": "2026-12-05T19:26:53.131Z",
+   "okCount": 99
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 166,
-   "failStreak": 17,
+   "seconds": 142,
+   "failStreak": 18,
    "lastOk": "2026-11-26T07:19:35.344Z",
    "okCount": 25
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/manisa/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/manisa/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 161,
-   "failStreak": 38,
+   "seconds": 160,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 5,
+   "count": 4,
    "prevCount": 5,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/manisa: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/manisa: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Showroomizah |  |  |  | 2026-12-05)"
    ],
    "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:27:28.525Z",
-   "okCount": 5
+   "lastOk": "2026-12-05T19:26:53.131Z",
+   "okCount": 4
   }
  }
 }

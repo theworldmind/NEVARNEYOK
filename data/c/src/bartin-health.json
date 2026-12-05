@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-05T06:09:46.620Z",
+ "runAt": "2026-12-05T19:08:44.637Z",
  "mode": "full",
- "total": 62,
+ "total": 37,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 33,
    "prevCount": 37,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: bartin",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/bartin\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/bartin (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/bartin\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/bartin\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 29 seans",
+    "biletinial.com/tr-tr/tiyatro/bartin: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/bartin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/bartin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/bartin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/bartin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/bartin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/bartin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 602,
-   "failStreak": 2,
-   "lastOk": "2026-12-04T13:02:17.553Z",
-   "okCount": 37
+   "seconds": 86,
+   "failStreak": 0,
+   "lastOk": "2026-12-05T19:08:44.637Z",
+   "okCount": 33
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bartin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bartin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 147,
-   "failStreak": 17,
+   "seconds": 128,
+   "failStreak": 18,
    "lastOk": "2026-11-26T06:57:30.704Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 38,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/bartin/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bartin/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 154,
-   "failStreak": 38,
+   "seconds": 156,
+   "failStreak": 39,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 3,
-   "prevCount": 4,
+   "count": 4,
+   "prevCount": 3,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/bartin: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/bartin: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 11,
+   "seconds": 15,
    "failStreak": 0,
-   "lastOk": "2026-12-05T06:09:46.620Z",
-   "okCount": 3
+   "lastOk": "2026-12-05T19:08:44.637Z",
+   "okCount": 4
   }
  }
 }
