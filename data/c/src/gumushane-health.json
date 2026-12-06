@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-06T06:02:34.506Z",
+ "runAt": "2026-12-06T19:12:26.521Z",
  "mode": "full",
- "total": 10,
+ "total": 9,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
-   "prevCount": 9,
+   "count": 9,
+   "prevCount": 10,
    "error": "",
    "notes": [
-    "açık veri: 8 seans",
+    "açık veri: 7 seans",
     "biletinial.com/tr-tr/tiyatro/gumushane: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/gumushane: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/gumushane: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 85,
+   "seconds": 82,
    "failStreak": 0,
-   "lastOk": "2026-12-06T06:02:34.506Z",
-   "okCount": 10
+   "lastOk": "2026-12-06T19:12:26.521Z",
+   "okCount": 9
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 144,
-   "failStreak": 40,
+   "seconds": 124,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 40,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/gumushane/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 40,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   },
@@ -103,11 +103,10 @@
    "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. Sancak Gümüşhane Konseri | Gümüşhane |  |  | 2026-12-05)"
+    "www.biletimgo.com/sehir-etkinlikleri/gumushane: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 10,
-   "failStreak": 1,
+   "seconds": 6,
+   "failStreak": 2,
    "lastOk": "2026-12-05T19:15:17.873Z",
    "okCount": 1
   }

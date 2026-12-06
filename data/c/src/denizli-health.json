@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-06T06:01:31.196Z",
+ "runAt": "2026-12-06T19:11:31.732Z",
  "mode": "full",
- "total": 74,
+ "total": 66,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 70,
-   "prevCount": 64,
+   "count": 62,
+   "prevCount": 70,
    "error": "",
    "notes": [
-    "açık veri: 62 seans",
+    "açık veri: 55 seans",
     "biletinial.com/tr-tr/tiyatro/denizli: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/denizli: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/denizli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 93,
+   "seconds": 96,
    "failStreak": 0,
-   "lastOk": "2026-12-06T06:01:31.196Z",
-   "okCount": 70
+   "lastOk": "2026-12-06T19:11:31.732Z",
+   "okCount": 62
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 115,
-   "failStreak": 19,
+   "seconds": 143,
+   "failStreak": 20,
    "lastOk": "2026-11-26T07:03:25.976Z",
    "okCount": 49
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 40,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/denizli/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/denizli/kids: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 161,
+   "seconds": 162,
    "failStreak": 0,
-   "lastOk": "2026-12-06T06:01:31.196Z",
+   "lastOk": "2026-12-06T19:11:31.732Z",
    "okCount": 1
   },
   "biletimgo": {
@@ -100,15 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 3,
-   "prevCount": 4,
+   "prevCount": 3,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/denizli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. Hepyes Nights 001 |  |  |  | 2026-12-05)"
+    "www.biletimgo.com/sehir-etkinlikleri/denizli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 13,
+   "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-06T06:01:31.196Z",
+   "lastOk": "2026-12-06T19:11:31.732Z",
    "okCount": 3
   }
  }

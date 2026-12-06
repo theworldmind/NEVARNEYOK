@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-06T05:55:45.434Z",
+ "runAt": "2026-12-06T19:05:55.091Z",
  "mode": "full",
- "total": 589,
+ "total": 572,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 558,
-   "prevCount": 543,
+   "count": 540,
+   "prevCount": 558,
    "error": "",
    "notes": [
-    "açık veri: 483 seans, 20 detay sayfası",
+    "açık veri: 468 seans, 20 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/antalya: 152 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/antalya: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/antalya: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 169,
+   "seconds": 161,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:45.434Z",
-   "okCount": 558
+   "lastOk": "2026-12-06T19:05:55.091Z",
+   "okCount": 540
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 145,
-   "failStreak": 19,
+   "seconds": 117,
+   "failStreak": 20,
    "lastOk": "2026-11-26T07:03:15.347Z",
    "okCount": 216
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:45.434Z",
+   "lastOk": "2026-12-06T19:05:55.091Z",
    "okCount": 3
   },
   "allevents": {
@@ -76,21 +76,21 @@
    "ok": true,
    "status": "calisiyor",
    "count": 30,
-   "prevCount": 33,
+   "prevCount": 30,
    "error": "",
    "notes": [
-    "allevents.in/antalya: 22 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/all: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/concerts: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya: 21 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/all: 47 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/concerts: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/parties: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/performances: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/workshops: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/antalya/comedy: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/performances: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/workshops: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/kids: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 178,
+   "seconds": 182,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:45.434Z",
+   "lastOk": "2026-12-06T19:05:55.091Z",
    "okCount": 30
   },
   "biletimgo": {
@@ -100,15 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 10,
-   "prevCount": 13,
+   "prevCount": 10,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/antalya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 3 (ör. KIZ NEŞESİ 3 |  |  |  | 2026-12-05)"
+    "www.biletimgo.com/sehir-etkinlikleri/antalya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 30,
+   "seconds": 24,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:45.434Z",
+   "lastOk": "2026-12-06T19:05:55.091Z",
    "okCount": 10
   },
   "antalya-bel": {
@@ -123,8 +122,8 @@
    "notes": [
     "www.antalya.bel.tr/tr/etkinlikler: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 16,
-   "failStreak": 35,
+   "seconds": 14,
+   "failStreak": 36,
    "lastOk": null,
    "okCount": null
   }

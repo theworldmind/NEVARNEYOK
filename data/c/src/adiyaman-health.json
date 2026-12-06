@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-06T05:55:52.257Z",
+ "runAt": "2026-12-06T19:05:54.534Z",
  "mode": "full",
- "total": 40,
+ "total": 37,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 29,
-   "prevCount": 26,
+   "count": 26,
+   "prevCount": 29,
    "error": "",
    "notes": [
-    "açık veri: 17 seans, 1 detay sayfası",
+    "açık veri: 14 seans, 1 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/adiyaman: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/adiyaman: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/adiyaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/adiyaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/adiyaman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 86,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:52.257Z",
-   "okCount": 29
+   "lastOk": "2026-12-06T19:05:54.534Z",
+   "okCount": 26
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=adiyaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=adiyaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 125,
-   "failStreak": 29,
+   "seconds": 139,
+   "failStreak": 30,
    "lastOk": "2026-11-21T11:40:21.489Z",
    "okCount": null
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 40,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   },
@@ -75,7 +75,7 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 18,
+   "count": 17,
    "prevCount": 18,
    "error": "",
    "notes": [
@@ -88,10 +88,10 @@
     "allevents.in/adiyaman/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/adiyaman/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 170,
+   "seconds": 171,
    "failStreak": 0,
-   "lastOk": "2026-12-06T05:55:52.257Z",
-   "okCount": 18
+   "lastOk": "2026-12-06T19:05:54.534Z",
+   "okCount": 17
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/adiyaman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 7,
-   "failStreak": 40,
+   "failStreak": 41,
    "lastOk": null,
    "okCount": null
   }
