@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T19:08:41.837Z",
+ "runAt": "2026-12-06T05:55:41.195Z",
  "mode": "full",
- "total": 369,
+ "total": 375,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 358,
-   "prevCount": 382,
+   "count": 364,
+   "prevCount": 358,
    "error": "",
    "notes": [
-    "açık veri: 327 seans, 3 detay sayfası",
+    "açık veri: 335 seans, 3 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/bursa: 147 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bursa: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bursa: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 174,
+   "seconds": 181,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:41.837Z",
-   "okCount": 358
+   "lastOk": "2026-12-06T05:55:41.195Z",
+   "okCount": 364
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1310,
-   "failStreak": 18,
+   "seconds": 1325,
+   "failStreak": 19,
    "lastOk": "2026-11-26T07:02:34.478Z",
    "okCount": 130
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 39,
+   "failStreak": 40,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 34,
+   "count": 37,
    "prevCount": 34,
    "error": "",
    "notes": [
-    "allevents.in/bursa: 24 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/all: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/concerts: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/parties: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/comedy: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/performances: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/workshops: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/kids: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/bursa: 26 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/all: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/concerts: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/parties: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/comedy: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/performances: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/workshops: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 180,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:41.837Z",
-   "okCount": 34
+   "lastOk": "2026-12-06T05:55:41.195Z",
+   "okCount": 37
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,14 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 2,
-   "prevCount": 3,
+   "prevCount": 2,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/bursa: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 11,
+   "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:41.837Z",
+   "lastOk": "2026-12-06T05:55:41.195Z",
    "okCount": 2
   }
  }

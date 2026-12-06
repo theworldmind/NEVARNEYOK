@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-05T19:08:18.922Z",
+ "runAt": "2026-12-06T05:55:35.099Z",
  "mode": "full",
- "total": 4660,
+ "total": 4518,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -10,17 +10,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 929,
-   "prevCount": 995,
+   "count": 928,
+   "prevCount": 929,
    "error": "",
    "notes": [
     "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 366 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
    ],
-   "seconds": 109,
+   "seconds": 91,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:18.922Z",
-   "okCount": 929
+   "lastOk": "2026-12-06T05:55:35.099Z",
+   "okCount": 928
   },
   "akansel": {
    "id": "akansel",
@@ -34,9 +34,9 @@
    "notes": [
     "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
    ],
-   "seconds": 7,
+   "seconds": 8,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:18.922Z",
+   "lastOk": "2026-12-06T05:55:35.099Z",
    "okCount": 7
   },
   "dob": {
@@ -46,14 +46,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 205,
-   "prevCount": 211,
+   "prevCount": 205,
    "error": "",
    "notes": [
     "açık veri: 205 seans"
    ],
    "seconds": 19,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:18.922Z",
+   "lastOk": "2026-12-06T05:55:35.099Z",
    "okCount": 205
   },
   "tiyatrolar": {
@@ -62,22 +62,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 45,
+   "count": 48,
    "prevCount": 45,
    "error": "",
    "notes": [
-    "tiyatrolar.com.tr/: 220 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/: 214 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 66 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 58 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: etkinlik değil 20 (ör. Aşk Olsun Shakespeare |  |  |  | 2026-12-08); geçmiş 344 (ör. ANNA K. |  |  |  | 2026-11-18)"
+    "elenen: geçmiş 397 (ör. Çok Küçük Bir İhtimalin Hikayesi |  |  |  | 2026-04-27); etkinlik değil 22 (ör. Aşk Olsun Shakespeare |  |  |  | 2026-12-08)"
    ],
-   "seconds": 205,
+   "seconds": 220,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:18.922Z",
-   "okCount": 45
+   "lastOk": "2026-12-06T05:55:35.099Z",
+   "okCount": 48
   },
   "iticket": {
    "id": "iticket",
@@ -98,8 +98,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 253,
-   "failStreak": 21,
+   "seconds": 264,
+   "failStreak": 22,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -109,17 +109,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 6173,
-   "prevCount": 6293,
+   "count": 6074,
+   "prevCount": 6173,
    "error": "",
    "notes": [
-    "açık veri: 3196 seans, 3123 detay sayfası, dizinde 3196 kayıt",
-    "elenen: etkinlik değil 38 (ör. Somaspor - Efor Çay Erbaaspor | Nazım Yavuz Stadyumu |  | Manisa | 2026-12-06); kalite 29 (ör. Ziya Selçuk ile Öğretmenin Seyir Defteri | Online Etkinlikler |  | İstanbul | 2026-12-06); geçmiş 90 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
+    "açık veri: 3161 seans, 3090 detay sayfası, dizinde 3161 kayıt",
+    "elenen: etkinlik değil 38 (ör. Somaspor - Efor Çay Erbaaspor | Nazım Yavuz Stadyumu |  | Manisa | 2026-12-06); kalite 29 (ör. Ziya Selçuk ile Öğretmenin Seyir Defteri | Online Etkinlikler |  | İstanbul | 2026-12-06); geçmiş 102 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
    ],
-   "seconds": 3074,
+   "seconds": 3694,
    "failStreak": 0,
-   "lastOk": "2026-12-05T19:08:18.922Z",
-   "okCount": 6173
+   "lastOk": "2026-12-06T05:55:35.099Z",
+   "okCount": 6074
   }
  }
 }
