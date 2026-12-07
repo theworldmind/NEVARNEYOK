@@ -1,30 +1,30 @@
 {
- "runAt": "2026-12-06T19:24:00.886Z",
+ "runAt": "2026-12-07T06:41:26.680Z",
  "mode": "full",
- "total": 64,
+ "total": 63,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 63,
-   "prevCount": 72,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 63,
    "error": "",
    "notes": [
-    "açık veri: 59 seans",
-    "biletinial.com/tr-tr/tiyatro/malatya: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/malatya: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/malatya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/malatya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: malatya",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/malatya\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/malatya (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/malatya\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/malatya\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 99,
-   "failStreak": 0,
+   "seconds": 919,
+   "failStreak": 1,
    "lastOk": "2026-12-06T19:24:00.886Z",
    "okCount": 63
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 111,
-   "failStreak": 20,
+   "seconds": 148,
+   "failStreak": 21,
    "lastOk": "2026-11-26T07:19:31.374Z",
    "okCount": 11
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 41,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/malatya/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/malatya/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 41,
+   "seconds": 154,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   },
@@ -104,10 +104,10 @@
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/malatya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: etkinlik değil 1 (ör. Dodan Malatya Konseri |  |  |  | 2026-12-06)"
+    "elenen: geçmiş 1 (ör. Dodan Malatya Konseri |  |  |  | 2026-12-06)"
    ],
-   "seconds": 11,
-   "failStreak": 1,
+   "seconds": 8,
+   "failStreak": 2,
    "lastOk": "2026-12-06T06:14:12.024Z",
    "okCount": 1
   }

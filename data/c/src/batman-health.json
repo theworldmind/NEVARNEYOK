@@ -1,30 +1,30 @@
 {
- "runAt": "2026-12-06T19:06:00.796Z",
+ "runAt": "2026-12-07T06:23:28.219Z",
  "mode": "full",
- "total": 58,
+ "total": 55,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 47,
-   "prevCount": 58,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 47,
    "error": "",
    "notes": [
-    "açık veri: 43 seans",
-    "biletinial.com/tr-tr/tiyatro/batman: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/batman: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/batman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/batman: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: batman",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/batman\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/batman (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/batman\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/batman\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 87,
-   "failStreak": 0,
+   "seconds": 654,
+   "failStreak": 1,
    "lastOk": "2026-12-06T19:06:00.796Z",
    "okCount": 47
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=batman: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 152,
-   "failStreak": 20,
+   "seconds": 108,
+   "failStreak": 21,
    "lastOk": "2026-11-26T07:02:55.194Z",
    "okCount": 2
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 41,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/batman/workshops: 0 bağlantı, 9 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/batman/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
-   "failStreak": 13,
+   "seconds": 161,
+   "failStreak": 14,
    "lastOk": "2026-11-29T19:02:50.424Z",
    "okCount": 1
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 8,
-   "prevCount": 7,
+   "count": 7,
+   "prevCount": 8,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/batman: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/batman: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Dj Berra Batmanda! |  |  |  | 2026-12-06)"
    ],
-   "seconds": 19,
+   "seconds": 18,
    "failStreak": 0,
-   "lastOk": "2026-12-06T19:06:00.796Z",
-   "okCount": 8
+   "lastOk": "2026-12-07T06:23:28.219Z",
+   "okCount": 7
   }
  }
 }

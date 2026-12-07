@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-06T19:05:42.471Z",
+ "runAt": "2026-12-07T06:23:17.812Z",
  "mode": "full",
- "total": 355,
+ "total": 347,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 340,
-   "prevCount": 364,
+   "count": 333,
+   "prevCount": 340,
    "error": "",
    "notes": [
-    "açık veri: 310 seans, 3 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/bursa: 141 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/bursa: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 307 seans, 3 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/bursa: 139 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/bursa: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/bursa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bursa: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 174,
+   "seconds": 181,
    "failStreak": 0,
-   "lastOk": "2026-12-06T19:05:42.471Z",
-   "okCount": 340
+   "lastOk": "2026-12-07T06:23:17.812Z",
+   "okCount": 333
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1302,
-   "failStreak": 20,
+   "seconds": 1324,
+   "failStreak": 21,
    "lastOk": "2026-11-26T07:02:34.478Z",
    "okCount": 130
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 41,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 37,
+   "count": 39,
    "prevCount": 37,
    "error": "",
    "notes": [
-    "allevents.in/bursa: 26 bağlantı, 15 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/all: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa: 25 bağlantı, 14 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/all: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/concerts: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/parties: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/comedy: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/performances: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/bursa/parties: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/comedy: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/performances: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/workshops: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/kids: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 182,
+   "seconds": 181,
    "failStreak": 0,
-   "lastOk": "2026-12-06T19:05:42.471Z",
-   "okCount": 37
+   "lastOk": "2026-12-07T06:23:17.812Z",
+   "okCount": 39
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,15 +100,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 1,
-   "prevCount": 2,
+   "prevCount": 1,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/bursa: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: kalite 1 (ör. The Outliers Online Speaking Event | ONLINE | ONLINE, Bursa |  | 2026-12-06)"
+    "www.biletimgo.com/sehir-etkinlikleri/bursa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 12,
+   "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-12-06T19:05:42.471Z",
+   "lastOk": "2026-12-07T06:23:17.812Z",
    "okCount": 1
   }
  }
