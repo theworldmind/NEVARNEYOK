@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-07T06:48:28.701Z",
+ "runAt": "2026-12-08T00:48:40.049Z",
  "mode": "full",
- "total": 102,
+ "total": 88,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 95,
+   "count": 82,
    "prevCount": 95,
    "error": "",
    "notes": [
-    "açık veri: 89 seans",
-    "biletinial.com/tr-tr/tiyatro/trabzon: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 76 seans",
+    "biletinial.com/tr-tr/tiyatro/trabzon: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/trabzon: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/trabzon: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/trabzon: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 89,
    "failStreak": 0,
-   "lastOk": "2026-12-07T06:48:28.701Z",
-   "okCount": 95
+   "lastOk": "2026-12-08T00:48:40.049Z",
+   "okCount": 82
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=trabzon: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=trabzon: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 149,
-   "failStreak": 21,
+   "seconds": 127,
+   "failStreak": 22,
    "lastOk": "2026-11-26T07:27:42.009Z",
    "okCount": 45
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 42,
+   "failStreak": 43,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 8,
    "prevCount": 9,
    "error": "",
    "notes": [
-    "allevents.in/trabzon: 6 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/all: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/concerts: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/parties: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/comedy: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/performances: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/workshops: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/trabzon/kids: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/trabzon: 5 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/all: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/concerts: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/parties: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/comedy: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/performances: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/workshops: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/trabzon/kids: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
+   "seconds": 162,
    "failStreak": 0,
-   "lastOk": "2026-12-07T06:48:28.701Z",
-   "okCount": 9
+   "lastOk": "2026-12-08T00:48:40.049Z",
+   "okCount": 8
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/trabzon: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 8,
+   "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-12-07T06:48:28.701Z",
+   "lastOk": "2026-12-08T00:48:40.049Z",
    "okCount": 1
   }
  }
