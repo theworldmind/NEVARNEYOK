@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07T13:55:34.980Z",
+ "updated": "2026-12-08T02:46:42.473Z",
  "notes": [
   "trt: 1 aday",
   "aa: 3 aday",
   "yeniankara: 0 aday",
   "evrensel: 0 aday",
   "hurriyet: 0 aday",
-  "haberturk: 2 aday",
+  "haberturk: 3 aday",
   "sabah: 1 aday",
-  "cumhuriyet: 14 aday",
+  "cumhuriyet: 13 aday",
   "sozcu: 0 aday",
   "aa-guncel: 0 aday",
   "trt-turkiye: 0 aday",
@@ -24,18 +24,18 @@
   "ntv-sanat: 301",
   "ntv-turkiye: 0 aday",
   "cnnturk-kultur: 2 aday",
-  "cnnturk-turkiye: 0 aday",
+  "cnnturk-turkiye: 1 aday",
   "milliyet-kultur: 404",
   "milliyet-gundem: 0 aday",
   "yenisafak-kultur: 0 aday",
   "t24-kultur: 403",
-  "birgun: 2 aday",
+  "birgun: 1 aday",
   "duvar: 403",
   "karar: 410",
   "star: 0 aday",
-  "haberler-kultur: 5 aday",
+  "haberler-kultur: 3 aday",
   "haberler-yasam: 0 aday",
-  "haber7-kultur: 0 aday",
+  "haber7-kultur: 1 aday",
   "iha-kultur: 404",
   "aa-yasam: 0 aday",
   "trt-yasam: 0 aday",
@@ -79,7 +79,7 @@
   "olaygazetesi: fetch failed",
   "samsunhaber: 0 aday",
   "takagazete: 0 aday",
-  "mersinhaber: 1 aday",
+  "mersinhaber: 0 aday",
   "hataygazetesi: fetch failed",
   "denizlihaber: 403",
   "muglahaber: 1 aday",
@@ -89,13 +89,13 @@
   "vanhaber: fetch failed",
   "malatyahaber: 0 aday",
   "elazighaber: robots kapalı",
-  "sivashaber: akış değil",
+  "sivashaber: işlem 25 sn içinde bitmedi",
   "tokathaber: 0 aday",
-  "canakkaleolay: 5 aday",
+  "canakkaleolay: 0 aday",
   "edirnehaber: 403",
   "tekirdaghaber: 0 aday",
   "balikesirhaber: akış değil",
-  "manisahaber: 429",
+  "manisahaber: akış değil",
   "aydinses: 0 aday",
   "ispartahaber: fetch failed",
   "afyonhaber: 0 aday",
@@ -104,7 +104,7 @@
   "boluolay: 403",
   "duzcehaber: akış değil",
   "orduolay: 403",
-  "giresunhaber: 429",
+  "giresunhaber: 404",
   "rizehaber: fetch failed",
   "kastamonuhaber: 404",
   "urfanatik: 0 aday",
@@ -128,7 +128,6 @@
    "cat": "konser",
    "venue": "Mimar Sinan Üniversitesi İstanbul Devlet Konservatuvarı",
    "days": [
-    "2026-12-07",
     "2026-12-28"
    ],
    "until": "",
@@ -291,15 +290,17 @@
    "cat": "festival",
    "venue": "Selçuklu Kongre Merkezi",
    "days": [
+    "2026-12-15",
+    "2026-12-16",
     "2026-12-17"
    ],
    "until": "2026-12-17",
    "from": "2026-12-07",
-   "t": "",
+   "t": "22:00",
    "img": "https://konyayeniguncom.teimg.com/crop/1280x720/konyayenigun-com/uploads/2026/12/images-3-17.jpg",
-   "site": "Konya Yenigün",
-   "url": "https://www.konyayenigun.com/konyada-18-altin-dokunuslar-festivali-sanatseverlerle-bulusacak",
-   "seen": "2026-12-03T15:36:17.904Z"
+   "site": "Haber7",
+   "url": "https://www.haber7.com/guncel/haber/3682972-18-altin-dokunuslar-festivali-kadim-sehir-konya-temasiyla-kapilarini-acti",
+   "seen": "2026-12-08T02:46:42.473Z"
   },
   {
    "id": "kulturpark-yilbasi-festivali-izmir",
@@ -319,6 +320,23 @@
    "seen": "2026-12-03T15:36:17.904Z"
   },
   {
+   "id": "9-etnospor-kultur-festivali-kocaeli",
+   "city": "kocaeli",
+   "title": "9. Etnospor Kültür Festivali",
+   "cat": "festival",
+   "venue": "Sanat Merkezi",
+   "days": [
+    "2026-12-13"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "img": "https://image.cnnturk.com/i/cnnturk/75/1200x675/6b17165aae3eda199b746802.jpg",
+   "site": "CNN Türk",
+   "url": "https://www.cnnturk.com/video/turkiye/9-etnospor-kultur-festivali-icin-geri-sayim-3503417",
+   "seen": "2026-12-08T02:46:42.473Z"
+  },
+  {
    "id": "yolu-tas-konaktan-gecenler-izmir",
    "city": "izmir",
    "title": "Yolu Taş Konak’tan Geçenler",
@@ -332,24 +350,6 @@
    "site": "Hürriyet",
    "url": "https://www.hurriyet.com.tr/gundem/yolu-tas-konaktan-gecenler-sergisi-43400737",
    "seen": "2026-12-04T04:38:25.786Z"
-  },
-  {
-   "id": "retro-azerbayvan-mahnilari-ankara",
-   "city": "ankara",
-   "title": "Retro Azerbayvan Mahnıları",
-   "cat": "konser",
-   "venue": "Atatürk Sanat Merkezi",
-   "days": [
-    "2026-12-07"
-   ],
-   "until": "",
-   "from": "",
-   "t": "20:00",
-   "free": true,
-   "img": "https://media.cumhuriyet.com.tr/Archive/6985f21d-7927-4378-b228-88c2fc6c8813.jpg",
-   "site": "Cumhuriyet",
-   "url": "https://www.cumhuriyet.com.tr/kultur-sanat/tutav-dan-retro-azerbayvan-mahnilari-konseri-2560707",
-   "seen": "2026-11-30T14:06:35.093Z"
   },
   {
    "id": "istanbul-tiyatro-festivali-istanbul",
@@ -447,7 +447,6 @@
    "cat": "festival",
    "venue": "Atatürk Kültür Merkezi Aspendos Salonu",
    "days": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-10",
     "2026-12-13"
@@ -562,6 +561,28 @@
    "site": "Haberler.com",
    "url": "https://www.haberler.com/kultur-sanat/eskisehir-de-18-anadolu-kaligrafi-ve-tipografi-20434899-haberi/",
    "seen": "2026-11-18T13:17:39.473Z"
+  },
+  {
+   "id": "agri-dagi-efsanesi-agri",
+   "city": "istanbul",
+   "title": "Ağrı Dağı Efsanesi",
+   "cat": "tiyatro",
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "days": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "img": "https://im.haberturk.com/l/2026/12/07/ver1796671228/3933098/jpg/1200x628",
+   "site": "Habertürk",
+   "url": "https://www.haberturk.com/kultur-sanat/agri-dagi-efsanesi-sehir-tiyatrolari-nda-3933098",
+   "seen": "2026-12-08T02:46:42.473Z"
   },
   {
    "id": "mutluluk-garanti--istanbul",
