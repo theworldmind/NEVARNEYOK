@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-08T00:22:52.621Z",
+ "runAt": "2026-12-08T09:55:15.615Z",
  "mode": "full",
- "total": 4425,
+ "total": 4476,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -10,17 +10,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 903,
-   "prevCount": 913,
+   "count": 902,
+   "prevCount": 903,
    "error": "",
    "notes": [
-    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 355 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 357 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
    ],
-   "seconds": 92,
+   "seconds": 82,
    "failStreak": 0,
-   "lastOk": "2026-12-08T00:22:52.621Z",
-   "okCount": 903
+   "lastOk": "2026-12-08T09:55:15.615Z",
+   "okCount": 902
   },
   "akansel": {
    "id": "akansel",
@@ -36,7 +36,7 @@
    ],
    "seconds": 8,
    "failStreak": 0,
-   "lastOk": "2026-12-08T00:22:52.621Z",
+   "lastOk": "2026-12-08T09:55:15.615Z",
    "okCount": 7
   },
   "dob": {
@@ -46,14 +46,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 201,
-   "prevCount": 203,
+   "prevCount": 201,
    "error": "",
    "notes": [
     "açık veri: 201 seans"
    ],
-   "seconds": 19,
+   "seconds": 28,
    "failStreak": 0,
-   "lastOk": "2026-12-08T00:22:52.621Z",
+   "lastOk": "2026-12-08T09:55:15.615Z",
    "okCount": 201
   },
   "tiyatrolar": {
@@ -62,22 +62,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 51,
-   "prevCount": 49,
+   "count": 52,
+   "prevCount": 51,
    "error": "",
    "notes": [
-    "tiyatrolar.com.tr/: 222 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 58 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 66 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 55 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/: 221 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 58 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: geçmiş 404 (ör. Çatıya Tıklatma |  |  |  | 2026-10-05); etkinlik değil 25 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-14)"
+    "elenen: geçmiş 386 (ör. Çatıya Tıklatma |  |  |  | 2026-10-05); etkinlik değil 26 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-14)"
    ],
-   "seconds": 219,
+   "seconds": 214,
    "failStreak": 0,
-   "lastOk": "2026-12-08T00:22:52.621Z",
-   "okCount": 51
+   "lastOk": "2026-12-08T09:55:15.615Z",
+   "okCount": 52
   },
   "iticket": {
    "id": "iticket",
@@ -98,8 +98,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 250,
-   "failStreak": 25,
+   "seconds": 244,
+   "failStreak": 26,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -109,17 +109,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 5926,
-   "prevCount": 5881,
+   "count": 6040,
+   "prevCount": 5926,
    "error": "",
    "notes": [
-    "açık veri: 3120 seans, 3034 detay sayfası, dizinde 3120 kayıt",
-    "elenen: etkinlik değil 32 (ör. 31.Cumhurbaşkanlığı Kadınlar Basketbol Kupası -Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring | Kamil Ocak Spor Salonu |  | Gaziantep | 2026-12-09); kalite 27 (ör. Claude Code Ve Codex İle Proje Bazlı Yapay Zeka Eğitimi | Online Etkinlikler |  | İstanbul | 2026-12-16); geçmiş 127 (ör. The Land of Legends Theme Park | The Land of Legends Theme Park | SERİK, Antalya |  | 2026-12-07)"
+    "açık veri: 3146 seans, 3053 detay sayfası, dizinde 3146 kayıt",
+    "elenen: etkinlik değil 34 (ör. 31.Cumhurbaşkanlığı Kadınlar Basketbol Kupası -Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring | Kamil Ocak Spor Salonu |  | Gaziantep | 2026-12-09); kalite 27 (ör. Claude Code Ve Codex İle Proje Bazlı Yapay Zeka Eğitimi | Online Etkinlikler |  | İstanbul | 2026-12-16); geçmiş 91 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
    ],
-   "seconds": 3566,
+   "seconds": 3151,
    "failStreak": 0,
-   "lastOk": "2026-12-08T00:22:52.621Z",
-   "okCount": 5926
+   "lastOk": "2026-12-08T09:55:15.615Z",
+   "okCount": 6040
   }
  }
 }

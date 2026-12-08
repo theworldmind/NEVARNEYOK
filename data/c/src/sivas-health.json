@@ -1,31 +1,31 @@
 {
- "runAt": "2026-12-08T00:47:20.809Z",
+ "runAt": "2026-12-08T10:19:58.226Z",
  "mode": "full",
- "total": 40,
+ "total": 39,
  "written": false,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 39,
    "prevCount": 39,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: sivas",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/sivas\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/sivas (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/sivas\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 35 seans",
+    "biletinial.com/tr-tr/tiyatro/sivas: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/sivas: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/sivas: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/sivas: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 829,
-   "failStreak": 1,
-   "lastOk": "2026-12-07T06:47:27.736Z",
+   "seconds": 103,
+   "failStreak": 0,
+   "lastOk": "2026-12-08T10:19:58.226Z",
    "okCount": 39
   },
   "radar": {
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 163,
-   "failStreak": 22,
+   "seconds": 122,
+   "failStreak": 23,
    "lastOk": "2026-11-26T07:26:07.845Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 42,
+   "failStreak": 43,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/sivas/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/sivas/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 155,
-   "failStreak": 42,
+   "seconds": 156,
+   "failStreak": 43,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/sivas: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 5,
-   "failStreak": 42,
+   "seconds": 6,
+   "failStreak": 43,
    "lastOk": null,
    "okCount": null
   }
