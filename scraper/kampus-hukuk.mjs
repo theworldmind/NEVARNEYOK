@@ -33,8 +33,10 @@ const EVW = /klini[ğk]|oturum|semin[eé]r|konferans|panel|s[öo]yle[şs]i|sempo
 const NOT = /s[ıi]nav|final|b[üu]t[üu]nleme|vize |mazeret|ders program|ders kay[ıi]t|kay[ıi]t yenile|harç|har[çc] |burs|ihale|sonu[çc]lar[ıi]|yerle[şs]tirme|kontenjan|yatay ge[çc]i[şs]|dikey ge[çc]i[şs]|y[öo]netmeli[kğ]|y[öo]nerge|se[çc]im takvim|vefat|taziye|ba[şs]sa[ğg]l[ıi][ğg][ıi]|tebrik|kutlar[ıi]z|kutlama mesaj|ilan[ıi]?$|kadro|personel|akademik takvim|mezuniyet t[öo]reni|diploma|staj ba[şs]vuru|anket|obs |[öo][ğg]renci i[şs]leri|hizmet al[ıi]m|ziyaret etti|ziyaret ger[çc]ekle|tamamland[ıi]|d[üu]zenlendi|ger[çc]ekle[şs]tirildi|yap[ıi]ld[ıi]|sona erdi|tamamlad[ıi]|kat[ıi]ld[ıi]|ödül|birincili[ğk]|derece elde|ba[şs]ar[ıi]|ile imzaland|protokol imzala|ger[çc]ekle[şs]tirilmi[şs]tir|d[üu]zenledi\b|yap[ıi]lm[ıi][şs]t[ıi]r|sundu\b|se[çc]ildi|[öo]ne [çc][ıi]k|idari izin|lise|aday [öo][ğg]renci|tercih|^(fak[üu]ltemiz (?:[öo][ğg]retim|dekan|ara[şs]t[ıi]rma|[öo][ğg]renci)|dekan[ıi]m[ıi]z|[öo][ğg]rencilerimiz|[öo][ğg]retim [üu]yemiz|akademisyen(?:ler)?imiz)|^(t[üu]m|b[üu]t[üu]n|daha fazla|devam[ıi])\b|^(etkinlikler|sempozyumlar|seminerler|konferanslar|duyurular|haberler|events)$/i;
 // hukukla ilgili mi (fakülte sayfasının kenarındaki üniversite geneli etkinlikleri elemek için; bağlantı adresinde hukuk/law geçiyorsa gerekmez)
 const LAW = /hukuk|tahkim|dava|yarg[ıi]|anayasa|ceza|mahkeme|avukat|baro|h[âa]kim|savc[ıi]|kanun|mevzuat|s[öo]zle[şs]me|uyu[şs]mazl[ıi]k|insan haklar|medeni|bor[çc]lar|icra|iflas|vergi|ki[şs]isel veri|kvkk|arabulucu|noter|adalet|kurgusal|moot|telif|fikri m[üu]lkiyet|rekabet|t[üu]ketici|sosyal g[üu]venlik|aihm|demokrasi|hukuk[çc]u|law|legal|justice|court|rights|arbitration|constitution|ma[ğg]dur|su[çc]|vatanda[şs]l[ıi]k|m[üu]nazara/i;
-const cleanT = (t) => String(t || "").replace(/\s*(devam[ıi]n[ıi] oku|detayl[ıi] bilgi|devam[ıi]|read more|daha fazla)\s*[›»>…]*\s*$/i, "").replace(/\s+/g, " ").trim();
-const isEv = (t) => { t = cleanT(t); return t.length >= 12 && t.length <= 240 && t.split(" ").length >= 3 && EVW.test(t) && !NOT.test(t); };
+const cleanT = (t) => String(t || "").replace(/^\s*\d{1,2}[./ ](?:\d{1,2}|[a-zçğıöşü]+)[./ ]\d{4}\s*[-–|:]?\s*/i, "").replace(/\s*(devam[ıi]n[ıi] oku|detayl[ıi] bilgi|devam[ıi]|read more|daha fazla)\s*[›»>…]*\s*$/i, "").replace(/\s+/g, " ").trim();
+const GEN = /^(?:etkinlik\S*|ge[çc]mi[şs]|g[üu]ncel|t[üu]m|duyuru\S*|haber\S*|konferans\S*|kongre\S*|sempozyum\S*|semin[eé]r\S*|panel\S*|s[öo]yle[şs]i\S*|[çc]al[ıi][şs]tay\S*|ve|ile|[\/,&|·-]|fak[üu]lte\S*|hukuk|events?|news|ak[ıi][şs]|takvim\S*)$/i;
+const isEv = (t) => { t = cleanT(t); if (/[<>=;{}]|url\(|%[0-9a-f]{2}|rel=|class=|menu-item/i.test(t)) return false; const W = t.split(" ");
+  return t.length >= 12 && t.length <= 200 && W.length >= 3 && W.length <= 22 && W.filter((w) => !GEN.test(w)).length >= 2 && EVW.test(t) && !NOT.test(t); };
 const TUR = [[/kurgusal duru[şs]ma|moot/i, "Kurgusal duruşma"], [/sempozyum|symposium/i, "Sempozyum"], [/kongre/i, "Kongre"], [/konferans|conference|lecture/i, "Konferans"], [/panel/i, "Panel"], [/s[öo]yle[şs]i|sohbet|talk/i, "Söyleşi"], [/[çc]al[ıi][şs]tay|workshop|at[öo]lye/i, "Çalıştay"], [/yuvarlak masa|tart[ıi][şs]ma/i, "Yuvarlak masa"], [/semin[eé]r|webinar|seminar/i, "Seminer"], [/a[çc][ıi]k ders|e[ğg]itim|sertifika/i, "Eğitim"], [/m[üu]nazara|yar[ıi][şs]ma/i, "Yarışma"], [/kariyer|tan[ıi]t[ıi]m g[üu]n/i, "Kariyer"], [/film|g[öo]sterim/i, "Gösterim"], [/anma/i, "Anma"], [/[şs]enlik|festival/i, "Şenlik"]];
 const turOf = (t) => (TUR.find(([r]) => r.test(t)) || [0, "Etkinlik"])[1];
 
@@ -82,7 +84,8 @@ function items(html, base, facHost) {
     let t = strip(m[4]).replace(/\s+/g, " ").trim(); const tt = (m[1] + m[3]).match(/title=["']([^"']{12,240})["']/i);
     if ((!t || t.length < 12) && tt) t = dec(tt[1]);
     // "Devamı", "Detay" gibi bağlantılarda başlık hemen önceki metindir
-    if (!t || t.length < 12 || /^(devam[ıi]|devam[ıi]n[ıi] oku|detay|detaylar|ayr[ıi]nt[ıi]|incele|oku|more|read more|t[ıi]klay[ıi]n[ıi]z)\b/i.test(t)) { const ctx = strip(html.slice(Math.max(0, m.index - 700), m.index)).split("\n").map((x) => x.trim()).filter((x) => x.length >= 12); t = ctx.slice(-2).join(" ").slice(-220); }
+    if (!t || t.length < 12 || /^(devam[ıi]|devam[ıi]n[ıi] oku|detay|detaylar|ayr[ıi]nt[ıi]|incele|oku|more|read more|t[ıi]klay[ıi]n[ıi]z)\b/i.test(t)) { let a0 = Math.max(0, m.index - 700); const g = html.indexOf(">", a0); if (g > 0 && g < m.index) a0 = g + 1;
+      const ctx = strip(html.slice(a0, m.index)).split("\n").map((x) => x.trim()).filter((x) => x.length >= 12 && !/[<>=;{}]|url\(|%[0-9a-f]{2}/i.test(x)); t = (ctx.slice(-1)[0] || "").slice(-200); }
     if (!isEv(t)) continue;
     if (/\.(pdf|docx?|xlsx?|jpe?g|png)(\?|$)/i.test(u) && !/afi[şs]|poster/i.test(u + t)) continue;
     let host; try { host = new URL(u).host; } catch { continue; }
@@ -166,14 +169,14 @@ async function hbv(f, id) {
       const A = [...(Array.isArray(L) ? L : []), ...(Array.isArray(j.posts?.emphasized) ? j.posts.emphasized : [])];
       if (A[0] && kind === "events") log("  hbv alanlar: " + Object.keys(A[0]).join(","));
       for (const x of A) {
-        const title = cleanT(dec(x.title || "").replace(/^\s*["“]?|\s+$/g, "")), html = (() => { const out = []; const walk = (o) => { if (typeof o === "string") out.push(o); else if (o && typeof o === "object") for (const v of Object.values(o)) walk(v); }; try { walk(JSON.parse(x.content || "{}")); } catch { out.push(String(x.content || "")); } return out.join("\n"); })();
+        const title = cleanT(dec(x.title || "").replace(/^[\s"“”']+|[\s"“”']+$/g, "").replace(/["“”]/g, "").replace(/\s+(?:paneline|seminerine|konferans[ıi]na|s[öo]yle[şs]isine|sempozyumuna|etkinli[ğg]ine)\s+t[üu]m ilgilileri davet ediyoruz\.?$/i, (m) => " " + m.trim().split(/\s+/)[0].replace(/(ne|ine|[ıi]na|sine|una|[ğg]ine)$/i, "")).replace(/ panel$/i, " Paneli")), html = (() => { const out = []; const walk = (o) => { if (typeof o === "string") out.push(o); else if (o && typeof o === "object") for (const v of Object.values(o)) walk(v); }; try { walk(JSON.parse(x.content || "{}")); } catch { out.push(String(x.content || "")); } return out.join("\n"); })();
         const text = strip(html + "\n" + (x.shortContent || ""));
         const ds = String(x.startDate || x.eventDate || x.beginDate || x.eventStartDate || "");
         let d = /^\d{4}-\d\d-\d\d/.test(ds) ? ds.slice(0, 10) : "", s = /T(\d\d:\d\d)/.test(ds) ? ds.match(/T(\d\d:\d\d)/)[1] : "";
         if (!d) { const D = datesIn(title + "\n" + text, +todayS.slice(0, 4)).filter((y) => y.s >= LO && y.s <= HI); const b = D.find((y) => timeNear(title + "\n" + text, y.i)) || D[0];
           if (b) { d = b.s; s = timeNear(title + "\n" + text, b.i); } else if (kind === "events" && /^\d{4}-\d\d-\d\d/.test(x.date || "")) { d = x.date.slice(0, 10); s = /T(\d\d:\d\d)/.test(x.date) && x.date.slice(11, 16) !== "00:00" ? x.date.slice(11, 16) : ""; } }
         if (!d || d < LO || d > HI || !isEv(title)) continue;
-        const pm = (title + "\n" + text).match(PLACE); const img = x.coverImage ? abs(x.coverImage, "https://www.hbv.edu.tr/") : "";
+        const loc = cleanT(dec(typeof x.location === "string" ? x.location : x.location?.name || "")); const pm = loc ? [0, loc] : (title + "\n" + text).match(PLACE); const img = x.coverImage ? abs(x.coverImage, "https://www.hbv.edu.tr/") : "";
         E.push({ u: `https://www.hbv.edu.tr/hukuk/${kind === "events" ? "etkinlikler" : "duyurular"}/${x.slug || ""}`.replace(/\/$/, ""), ok: 1, t: title.slice(0, 200), d, s, yer: pm ? pm[1].trim().slice(0, 100) : "", onl: ONLINE.test(title + " " + text.slice(0, 2000)) && !pm ? 1 : 0, img, tur: turOf(title) });
       }
     } catch (e) { log(`  hbv ${kind}: ${e.message}`); }
