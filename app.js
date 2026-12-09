@@ -144,7 +144,7 @@ function descOf(e) {
 function poster(e, { badge = true, lazy = true } = {}) {
   const st = e.status === "tukendi" ? "Tükendi" : e.status === "iptal" ? "İptal edildi" : e.status === "ertelendi" ? "Ertelendi" : "";
   const img = e.img ? `<img class="p" src="${esc(e.img)}" alt="${esc(e.title)} afişi" referrerpolicy="no-referrer" ${lazy ? 'loading="lazy"' : ""} decoding="async" onload="this.parentNode.classList.add('ok')" onerror="this.parentNode.classList.add('no')"><span class="cr">Görsel: ${esc(e.imgBy || "kaynak site")}</span>` : "";
-  return `<div class="ph${e.img ? "" : " no"}" data-c="${esc(e.cat || "")}">${img}<div class="tp" lang="tr"><small>${esc(CATS[e.cat] || "Etkinlik")}</small><b>${esc(e.title)}</b><span class="tpw"><small>${esc(dShort(e.d))}${e.t ? " · " + esc(e.t) : ""}</small><small>${esc(e.venue || "")}</small><i class="tl2">nevarneyok</i></span></div>${badge && st ? `<span class="bd${e.status === "tukendi" ? "" : " x"}">${st}</span>` : ""}</div>`;
+  return `<div class="ph${e.img ? "" : " no"}" data-c="${esc(e.cat || "")}">${img}<div class="tp" lang="tr"><small>${esc(e.kp ? e.tur : CATS[e.cat] || "Etkinlik")}</small><b>${esc(e.title)}</b><span class="tpw"><small>${esc(dShort(e.d))}${e.t ? " · " + esc(e.t) : ""}</small><small>${esc(e.venue || "")}</small><i class="tl2">nevarneyok</i></span></div>${badge && st ? `<span class="bd${e.status === "tukendi" ? "" : " x"}">${st}</span>` : ""}</div>`;
 }
 /* FİYAT KARŞILAŞTIRMASI (kullanıcı isteği, 15.11.2026: "olabildiğince iyi fiyat karşılaştırması"): aynı etkinliği satan siteler alt alta;
    en düşük yeşil "En düşük" etiketiyle, diğerlerinde fark (₺ ve %), fiyat çubuğu, sitenin kendi fiyat kategorileri; yalnızca doğrulanmış (≤36 sa) fiyatlar. */
@@ -179,7 +179,7 @@ function pcmpHTML(e) {
    "Bilet al" yalnızca etkinliğin kendi satış sayfasına giden bağlantıda yazar. Sitenin ana sayfasına giden bağlantı "Siteye git", haber "Haberi oku",
    biletleri tükenmiş etkinlik "Tükendi". */
 const homeUrl = (u) => { try { const x = new URL(u); return (x.pathname === "/" || x.pathname === "") && !x.search; } catch { return false; } };
-const buyLbl = (e, t) => t?.src === "haber" ? "Haberi oku" : e.status === "tukendi" ? "Tükendi" : homeUrl(t?.url) || /google\.com\/search/.test(t?.url || "") ? "Siteye git" : "Bilet al";
+const buyLbl = (e, t) => t?.src === "kampus" ? "Duyuruyu aç" : t?.src === "haber" ? "Haberi oku" : e.status === "tukendi" ? "Tükendi" : homeUrl(t?.url) || /google\.com\/search/.test(t?.url || "") ? "Siteye git" : "Bilet al";
 // "…'a kadar" süren etkinlik (haber keşfi, `until`): "30 Kasım'a kadar" (Türkçe ek, ayın son harfine göre)
 const kadarTxt = (d) => { const [, m, g] = d.split("-").map(Number), ay = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"][m - 1]; return `${g} ${ay}'${/[aıou][^aeıioöuü]*$/.test(ay) ? "a" : "e"} kadar`; };
 function card(e, city) {
@@ -404,12 +404,14 @@ function viewCity(city) {
   <div class="fsq" id="fsq"></div><div class="sdq" id="sdq"></div><div id="tdy"></div>${yilHome(city)}
   <button type="button" class="pz" id="pz">${prefs() ? `<span class="dot"></span>Senin için kişiselleştirildi<em>Düzenle</em>` : `${I.spark}Kişiselleştir<em>İlgi alanlarını seç, sana uygun etkinlikler öne çıksın</em>`}</button></section>
   <div class="qk2"><button type="button" id="tnt">${cgIcon("haftaiciaksam")}Bu akşam ne yapsak?</button><button type="button" id="nrb"><span class="cgi" style="background:#0a84ff"><svg viewBox="0 0 24 24"><path d="M19.5 4.5 4.5 11l6.5 2 2 6.5z" fill="#fff"/></svg></span>Yakınımda</button></div>
+  <a class="kpent" href="#/${city}/kampus"><span class="kpi">${KPIC}</span><span><b>Kampüs · Hukuk</b><small>Hukuk fakültelerinin seminer, konferans ve panelleri</small></span><i>›</i></a>
   ${stories(featured, (e) => `#/${city}/e/${encodeURIComponent(e.slug)}`)}
   <div class="qk"><a href="${k("t=bugun")}">Bugün</a><a href="${k("t=yarin")}">Yarın</a><a href="${k("t=haftasonu")}">Hafta sonu</a><a href="#/${city}/sinema">Sinema</a>${Object.keys(CATS).filter((c) => c !== "sinema" && weekL.some((e) => e.cat === c)).map((c) => `<a href="${k("k=" + c)}">${esc(CATS[c])}</a>`).join("")}</div>
   ${notifAsk(city)}
   ${prefs() ? rail("Senin için", "İlgi alanlarına göre bu hafta", uniq([...weekL.filter((e) => e.img)].sort((a, b) => pscore(b) - pscore(a)), 16), city, k("sira=sen&t=hafta")) : ""}
   ${rail("Bu akşam", `${dLong(today)} · ${tonight.length} etkinlik`, uniq(tonight.filter((e) => e.img).sort((a, b) => (a.t || "").localeCompare(b.t || "")), 16), city, k("t=bugun"))}
   <section class="rail" id="fsr1"></section>
+  <div id="kpr1"></div>
   <div id="mid"></div>
   <div id="kac"></div>
   <div id="later"></div>${footer()}`;
@@ -417,7 +419,7 @@ function viewCity(city) {
   const later = () => `${order.map((c) => rail(CATS[c], "Bu hafta", byCat(c), city, k("k=" + c))).join("")}
   ${rail("Festival", "Yaklaşan", pick(E.filter((e) => e.cat === "festival" && e.img), 12), city, k("k=festival"))}
   ${rail("Yeni eklenenler", "Son 3 günde", uniq(E.filter((e) => e.isNew && e.img).sort((a, b) => (b.firstSeen || "").localeCompare(a.firstSeen || "")), 16), city, k("yeni=1"))}`;
-  cityFest(city, $("#fsr1")).catch(() => $("#fsr1")?.remove()); sindStrip(city).catch(() => {});
+  cityFest(city, $("#fsr1")).catch(() => $("#fsr1")?.remove()); sindStrip(city).catch(() => {}); setTimeout(() => kampRail(city, $("#kpr1")).catch(() => $("#kpr1")?.remove()), 900);
   { const lt = $("#later"), idle = window.requestIdleCallback || ((f) => setTimeout(f, 120));
     // (11:08 akıcılık) ilk ekranda görünmeyen raflar açılıştan sonra, tarayıcı boşaldıkça teker teker eklenir (açılışta tek büyük iş olmasın)
     const md = $("#mid"), mids = [() => filmRail(city), () => rail("Hafta sonu", wkend.length + " etkinlik", pick(wkend.filter((e) => e.img), 16), city, k("t=haftasonu")),
@@ -679,7 +681,8 @@ function openPrefs(city, after) {
 
 /* ---------- Etkinlik sayfası ---------- */
 function viewEvent(city, slug) {
-  setTop(city); const e = DATA.bySlug.get(slug);
+  setTop(city); const e = DATA.bySlug.get(slug) || kpGet(slug);
+  if (!e && /^k-/.test(slug) && !KAMPV) { const h0 = location.hash; V.innerHTML = `<div class="sk" style="height:60vh;border-radius:20px;margin:20px"></div>`; kampJ().then((K) => { KAMPV = K; if (location.hash === h0) viewEvent(city, slug); }); return; }
   if (!e) { // geçmiş etkinlik takipteyse: afiş, bilgiler ve değerlendirme (19.11.2026, kullanıcı: "gittikleri etkinlik hakkında değerlendirme")
     const q = new URLSearchParams(location.hash.split("?")[1] || ""), f = Object.values(follows()).find((x) => x.slug === slug) || (q.get("b") && /^\d{4}-\d\d-\d\d$/.test(q.get("g") || "") ? { title: q.get("b"), d: q.get("g"), t: q.get("s") || "", venue: q.get("m") || "", cat: q.get("k") || "", img: /^https:\/\//.test(q.get("i") || "") ? q.get("i") : "" } : null);
     if (f) { document.title = `${f.title} · Ne Var Ne Yok`; V.innerHTML = `<article class="dt">${f.img ? `<div class="bk"><img decoding="async" src="${esc(f.img)}" alt="" referrerpolicy="no-referrer"></div>` : ""}<div class="in"><div class="dg"><div class="dp">${poster({ ...f, slug }, { badge: false, lazy: false })}</div><div>
@@ -687,18 +690,18 @@ function viewEvent(city, slug) {
       <section class="sec dgk" id="dgk" data-tur="etkinlik" data-il="${esc(city)}" data-slug="${esc(slug)}" data-baslik="${esc(f.title)}" data-mekan="${esc(f.venue || "")}" data-gun="${esc(f.d)}" data-saat="${esc(f.t || "")}"></section></div></div></div></article>${footer()}`; dgkWire(); return; }
     V.innerHTML = `<div class="empty"><p>Bu etkinlik artık listede değil (tarihi geçmiş ya da kaldırılmış olabilir).</p><p style="margin-top:16px"><a class="more" style="display:inline-flex;align-items:center" href="#/${city}">Şehir sayfasına dön</a></p></div>${footer()}`; return; }
   document.title = `${e.title} · ${dShort(e.d)} · Ne Var Ne Yok`;
-  const v = vOf(e.venue), st = e.status === "tukendi" ? "Biletler tükendi" : e.status === "iptal" ? "Bu etkinlik iptal edildi" : e.status === "ertelendi" ? "Bu etkinlik ertelendi" : "";
+  const v = e.kp ? e.kpv : vOf(e.venue), st = e.status === "tukendi" ? "Biletler tükendi" : e.status === "iptal" ? "Bu etkinlik iptal edildi" : e.status === "ertelendi" ? "Bu etkinlik ertelendi" : "";
   const T = tixOf(e), best = T.find((x) => x.price), news = (e.tickets || []).find((x) => x.src === "haber");
-  const tix = pcmpHTML(e);
+  const tix = e.kp ? "" : pcmpHTML(e);
   const checked = T.map((x) => x.checked).filter(Boolean).sort().pop();
-  const same = uniq(DATA.events.filter((x) => x.venue === e.venue && x !== e && live(x)), 12);
-  const sim = pick(DATA.events.filter((x) => x.cat === e.cat && x !== e && x.venue !== e.venue && live(x) && x.d <= addD(e.d, 7) && x.d >= addD(e.d, -3)), 12);
+  const same = e.kp ? (KAMPV?.E || []).filter((x) => x.fak === e.fak && x !== e).slice(0, 12) : uniq(DATA.events.filter((x) => x.venue === e.venue && x !== e && live(x)), 12);
+  const sim = e.kp ? [] : pick(DATA.events.filter((x) => x.cat === e.cat && x !== e && x.venue !== e.venue && live(x) && x.d <= addD(e.d, 7) && x.d >= addD(e.d, -3)), 12);
   // Haritalar uygulamaya yönlendirme yok (kullanıcı, 18.11.2026: "her şey bizim yerimizden"): konum bilinen mekân kendi haritamızda açılır, bilinmeyen haritamızda aranır
   const hereU = v?.lat ? `#/${city}/harita?yer=${v.lat},${v.lng}&ad=${encodeURIComponent(e.venue || "")}&alt=${encodeURIComponent(v.addr || v.ilce || "")}` : `#/${city}/harita?ara=${encodeURIComponent(e.venue || "")}`;
   V.innerHTML = `<article class="dt">${e.img ? `<div class="bk"><img decoding="async" src="${esc(e.img)}" alt="" referrerpolicy="no-referrer"></div>` : ""}<div class="in">
   <a class="back" href="javascript:history.length>1?history.back():location.assign('#/${city}')">${I.back}Geri</a>
   <div class="dg"><div class="dp">${poster(e, { badge: false, lazy: false })}</div><div>
-    <div class="tags"><span>${esc(CATS[e.cat] || "Etkinlik")}</span>${e.genre && e.genre !== CATS[e.cat] ? `<span>${esc(e.genre)}</span>` : ""}${e.age ? `<span>${esc(String(e.age))}</span>` : ""}</div>
+    <div class="tags">${e.kp ? `<a class="kptg" href="#/${city}/kampus"><span class="kpi">${KPIC}</span>Kampüs · Hukuk</a><span>${esc(e.tur)}</span><span>${esc(e.fk)}</span>${e.onl ? "<span>Çevrim içi</span>" : ""}` : `<span>${esc(CATS[e.cat] || "Etkinlik")}</span>`}${e.kp ? "" : ""}${e.genre && e.genre !== CATS[e.cat] ? `<span>${esc(e.genre)}</span>` : ""}${e.age ? `<span>${esc(String(e.age))}</span>` : ""}</div>
     <h1>${esc(e.title)}</h1>
     <div class="meta"><div>${I.cal}<span>${e.until && e.until > e.d ? kadarTxt(e.until) : dLong(e.d)}${e.t ? " · " + esc(e.t) : ""}${e.dur ? `<small>Süre ${esc(e.dur)}${e.door ? " · kapı " + esc(e.door) : ""}</small>` : e.door ? `<small>Kapı ${esc(e.door)}</small>` : ""}</span></div>
     <div>${I.pin}<span>${esc(e.venue || "")}${v?.addr ? `<small>${esc(v.addr)}</small>` : ""}${v?.lat && mesafeOn() ? `<small class="dst" id="dst"></small>` : ""}</span></div>
@@ -706,17 +709,18 @@ function viewEvent(city, slug) {
     ${st ? `<div class="stb">${st}.${e.stNews ? " Haberlere göre: " + e.stNews.slice(0, 2).map((x) => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc((DATA.buzz.names || {})[x[0]] || x[0])} haberi ↗</a>`).join(" ") + " · Bilet sitesinden de kontrol edin." : ""}</div>` : ""}
     ${T.length && live(e) ? `<div class="buyw">${e.img ? `<img class="aur" src="${esc(e.img)}" alt="" aria-hidden="true" referrerpolicy="no-referrer" decoding="async">` : ""}<a class="buy" href="${esc((best || T[0]).url)}" target="_blank" rel="noopener" data-buy="${esc((best || T[0]).site)}">${buyLbl(e, best || T[0])} · ${esc((best || T[0]).site.replace(/ haberi$/, ""))}${best ? ` · ${TL(best.price)}` : ""}</a></div>` : ""}
     ${!T.length && news && live(e) ? `<p class="flh">Bu etkinliğin satış sayfasını henüz bulamadık; her taramada yeniden aranır. Kayıt ya da ücretsizse girişi düzenleyen kurum yapar.</p>` : ""}
-    ${T.length ? `${tix}<p class="chk">${checked ? `Fiyatlar satış sitelerinde ${ago(checked)} kontrol edildi. ` : ""}Hizmet bedeli ve son fiyat siteye göre değişebilir; satın alma ve iade bileti satan sitenin kurallarına tabidir.</p>` : ""}
+    ${T.length && !e.kp ? `${tix}<p class="chk">${checked ? `Fiyatlar satış sitelerinde ${ago(checked)} kontrol edildi. ` : ""}Hizmet bedeli ve son fiyat siteye göre değişebilir; satın alma ve iade bileti satan sitenin kurallarına tabidir.</p>` : ""}
     <div class="shr"><button type="button" id="flw" class="flw${isF(e) ? " on" : ""}">${isF(e) ? I.bellOn + "Takip ediliyor" : I.bell + "Takip et"}</button><button type="button" id="cal">${I.cal}${isF(e) ? "Takvimde" : "Takvime ekle"}</button><button type="button" id="grp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 19.5c.6-3.3 3-5 6-5s5.4 1.7 6 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.5 4.9a3.2 3.2 0 0 1 0 6.2M17.2 14.7c2 .6 3.4 2.2 3.8 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Grup kur</button><button type="button" id="bld" aria-label="Yanlışlık bildir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4.5h11.5l-2.2 4 2.2 4H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Bildir</button><button type="button" id="inv" class="invb"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Davet et</button><button type="button" id="shr">${I.share}Paylaş</button></div>
     ${aName(e) ? `<button type="button" class="afl${afol()[NV.akey(e.title)] ? " on" : ""}" id="afl">${cgIcon("standup")}<span><b>${esc(aName(e))}</b><small>${afol()[NV.akey(e.title)] ? "Yeni tarihleri takipte ✓" : "Yeni tarihlerini takip et · her ilde"}</small></span></button>` : ""}<div id="oth"></div>
     ${live(e) ? `<p class="flh">Takip edersen fiyatı düştüğünde, iptal, erteleme, saat, tarih ya da yer değişikliğinde ve etkinlikten bir gün önce haber veririz.</p>` : ""}
     <section class="sec"><h3>Bu etkinlik hakkında</h3>${infoBlock(e, city)}<a class="wrong" href="${wrongMail(e, city)}">Bir yanlış mı var? Bize yaz →</a></section>
     <div id="wxb"></div>
     <section class="sec"><h3>Konum</h3><div class="mapc">${v?.lat ? `<div class="map" id="map"></div>` : ""}<div class="ad">${I.pin}<span><b>${esc(e.venue || "")}</b><small>${esc(v?.addr || (v?.ilce ? v.ilce + ", " : "") + (CITIES.find((c) => c.id === city)?.name || ""))}</small></span><button type="button" id="vfl" class="vfl${vfol()[vkey(city, e.venue)] ? " on" : ""}">${vfol()[vkey(city, e.venue)] ? I.bellOn + "Mekân takipte" : I.pin + "Mekânı takip et"}</button></div><div class="bt">${v?.lat ? `<button type="button" class="p" id="rte">${I.dir}Yol tarifi</button>` : `<a class="p" href="${hereU}">${I.dir}Yol tarifi</a>`}<a href="${hereU}">${I.pin}Haritada aç</a></div></div></section>
-    <a class="kva" href="#/${city}/gecmis?q=${encodeURIComponent(e.venue || "")}">🕰️ ${esc(e.venue || "Bu mekân")}: burada neler oldu <span>›</span></a>
+    ${e.kp ? "" : `<a class="kva" href="#/${city}/gecmis?q=${encodeURIComponent(e.venue || "")}">🕰️ ${esc(e.venue || "Bu mekân")}: burada neler oldu <span>›</span></a>`}
     <section class="sec dgk" id="dgk" data-tur="etkinlik" data-il="${esc(city)}" data-slug="${esc(e.slug)}" data-baslik="${esc(e.title)}" data-mekan="${esc(e.venue || "")}" data-gun="${esc(e.until && e.until > e.d ? e.until : e.d)}" data-saat="${esc(e.t || "")}"></section>
   </div></div></div></article>
-  ${same.length ? rail("Aynı mekânda", e.venue, same, city, `#/${city}/kesfet?m=${encodeURIComponent(e.venue)}`) : ""}
+  ${same.length && e.kp ? `<section class="rail"><div class="rh"><div><h3>${esc(e.fk)}</h3><small>Bu fakültede yaklaşan</small></div><a href="#/${city}/kampus?f=${encodeURIComponent(e.fak)}&tr=1">Tümü →</a></div><div class="rs">${same.map((x) => card(x, x.il)).join("")}</div></section>` : ""}
+  ${same.length && !e.kp ? rail("Aynı mekânda", e.venue, same, city, `#/${city}/kesfet?m=${encodeURIComponent(e.venue)}`) : ""}
   ${sim.length ? rail("Bunlar da ilgini çekebilir", CATS[e.cat] || "", sim, city, `#/${city}/kesfet?k=${e.cat}`) : ""}
   ${footer()}`;
   $("#shr").addEventListener("click", () => shareEv(e, city));
@@ -1191,6 +1195,7 @@ function route() {
     else if (P[1] === "festival") viewFest(city, decodeURIComponent(P[2] || ""), Q);
     else if (P[1] === "ffilm") viewFFilm(city, decodeURIComponent(P[2] || ""), decodeURIComponent(P[3] || ""));
     else if (P[1] === "gecmis") viewGecmis(city, Q);
+    else if (P[1] === "kampus") viewKampus(city, Q);
     else if (P[1] === "takip") viewPlan(city, Q.g ? 3 : Q.d ? 2 : !!Q.m);
     else if (P[1] === "ayarlar") viewAyarlar(city, P[2]);
     else if (P[1] === "yilim") viewYil(city);
@@ -2384,6 +2389,7 @@ function filmsFor(f) {
 /* Etkinlik hakkında bilgi (kullanıcı, 16.11.2026: "o etkinlikle ilgili bilgi de istiyoruz, nedir yani"): hukuk kuralı gereği tanıtım metni kopyalanmaz;
    bilgi olgulardan kurulur ve Apple'ın bilgi listeleri gibi gösterilir: ne, ne zaman, ne kadar sürer, kimler için, kim düzenliyor, başka tarihleri, nerede satışta. */
 function infoBlock(e, city) {
+  if (e.kp) return kpInfo(e);
   if (e.manual && e.desc) return `<p>${esc(e.desc)}</p>`;
   const org = e.org && !SALES.test(e.org.trim()) ? e.org : "", v = vOf(e.venue), cat = CATS[e.cat] || "Etkinlik", g = e.genre && e.genre !== cat ? e.genre : "";
   const others = DATA.events.filter((x) => x !== e && live(x) && NV.key(x.title) === NV.key(e.title)).sort((a, b) => a.d.localeCompare(b.d) || (a.t || "").localeCompare(b.t || ""));
@@ -2507,7 +2513,7 @@ const elOf = (html) => { const d = document.createElement("div"); d.innerHTML = 
    son aramalar ("Temizle"ye kadar), harita en son kaldığı yerde açılır. Hepsi yalnızca bu telefonda saklanır. */
 const HM0 = { when: "tumu", cats: [], from: "", bud: 0, tk: false };
 const HM = (() => { try { return { ...HM0, ...JSON.parse(store.get("nvny-harita") || "{}") }; } catch { return { ...HM0 }; } })();
-const hmSave = () => store.set("nvny-harita", JSON.stringify(HM));
+const hmSave = () => { if (!window.__KM) store.set("nvny-harita", JSON.stringify(HM)); }; // kampüs haritasındaki seçimler ana haritanın ayarlarını bozmaz
 const jsGet = (k, d) => { try { return JSON.parse(store.get(k) || "null") ?? d; } catch { return d; } }; const jsSet = (k, v) => store.set(k, JSON.stringify(v));
 const favs = () => jsGet("nvny-yerler", []), favSave = (L) => store.set("nvny-yerler", JSON.stringify(L));
 const recents = () => jsGet("nvny-hson", []), recAdd = (r) => { const L = recents().filter((x) => x.k !== r.k || x.l !== r.l); L.unshift(r); store.set("nvny-hson", JSON.stringify(L.slice(0, 8))); };
@@ -2672,3 +2678,78 @@ boot().then(() => { offlineBoot(); shortcutBoot(); route(); appUp(); splashOut()
 (() => { const low = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4 || matchMedia("(prefers-reduced-transparency: reduce)").matches; if (!low) return;
   const H = document.documentElement; H.classList.add("lowfx"); let t = 0;
   addEventListener("scroll", () => { if (!H.classList.contains("scr")) H.classList.add("scr"); clearTimeout(t); t = setTimeout(() => H.classList.remove("scr"), 160); }, { passive: true }); })();
+
+/* ---------- KAMPÜS · HUKUK (kullanıcı isteği, 09.12.2026: "şu an sadece hukuk fakülteleri; kendi harita kısmı olsun, normal haritamızla aynı
+   ama etkinlik olarak o üniversitelerin etkinlikleri; ilk şeyimiz HUKUK"). Veri: data/kampus/hukuk.json (scraper/kampus-hukuk.mjs, günde iki kez).
+   Etkinlikler ana listelere karışmaz; kendi sayfası (#/<il>/kampus), Bugün'de rafı ve haritası (#/<il>/harita?k=1) vardır; etkinlik sayfası ortak. */
+let KAMP = null;
+const KPIC = `<svg viewBox="0 0 24 24"><path d="M12 3.2v16.6M7 20.5h10M4.2 7.2h15.6M12 5.2l-7.8 2M12 5.2l7.8 2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><path d="M4.2 7.4 1.9 13a2.4 2.4 0 0 0 4.6 0zM19.8 7.4 17.5 13a2.4 2.4 0 0 0 4.6 0z" fill="#fff"/></svg>`;
+CG.kampus = ["#0a84ff", KPIC.replace(/^<svg[^>]*>|<\/svg>$/g, "")];
+const kampJ = () => KAMP ||= jget("data/kampus/hukuk.json").then((j) => {
+  if (!j?.e) throw new Error("kampus"); const F = j.fak || {}, { d: today } = nowIST();
+  const E = j.e.filter((x) => x.d >= today).map((x) => { const f = F[x.fak] || {}, onl = !!x.onl && !x.yer;
+    const e = { slug: x.slug, title: x.title, d: x.d, t: x.t || "", cat: "kampus", kp: 1, tur: x.tur || "Etkinlik", fak: x.fak, fk: f.kisa || "", uni: f.ad || "", il: x.il, onl,
+      venue: onl ? "Çevrim içi" : [f.kisa, x.yer].filter(Boolean).join(" · "), kyer: x.yer || "", img: x.img || "", imgBy: hostOf(x.url), status: "", score: 0,
+      tickets: [{ src: "kampus", site: (f.kisa || "Fakülte") + " duyurusu", url: x.url }], kpv: !onl && f.lat ? { lat: f.lat, lng: f.lng, addr: (f.ad || "") + " Hukuk Fakültesi" } : null, kurl: f.site || "" };
+    e.q = fold([e.title, f.ad, f.kisa, x.yer, e.tur, x.il].join(" ")); return e; });
+  return (KAMPV = { F, E, by: new Map(E.map((e) => [e.slug, e])) });
+}).catch(() => { KAMP = null; return null; });
+let KAMPV = null; // açılışta inmez; kampüs sayfası, rafı, haritası ya da k- etkinliği açılınca
+const kpGet = (slug) => KAMPV?.by.get(slug) || null;
+const kTurs = (L) => { const c = {}; for (const e of L) c[e.tur] = (c[e.tur] || 0) + 1; return Object.entries(c).sort((a, b) => b[1] - a[1]); };
+function kpInfo(e) {
+  const row = (k, v) => v ? `<div><dt>${k}</dt><dd>${v}</dd></div>` : "";
+  return `<p class="ilead">${esc(e.tur)} · ${esc(e.uni)} Hukuk Fakültesi.</p><dl class="kv">
+    ${row("Tür", esc(e.tur))}${row("Tarih", esc(dLong(e.d) + (e.t ? " · " + e.t : "")))}${row("Yer", esc(e.onl ? "Çevrim içi" : e.kyer || e.fk))}
+    ${row("Düzenleyen", esc(e.uni + " Hukuk Fakültesi"))}${row("Kaynak", `<a href="${esc(e.tickets[0].url)}" target="_blank" rel="noopener">Fakültenin duyurusu ↗</a>`)}</dl>
+    <p class="flh">Bilgiler fakültenin kendi duyurusundan alınır. Katılım (kayıt gerekiyor mu, herkese açık mı) için duyuruya bak.</p>`;
+}
+function kpRow(e, tr) {
+  return `<a class="kpr" href="#/${e.il}/e/${encodeURIComponent(e.slug)}"><span class="kpt"><b>${esc(e.t || "—")}</b>${e.t ? "" : "<small>saat duyuruda</small>"}</span>
+    <span class="kpm"><b>${esc(e.title)}</b><small>${esc(e.onl ? e.fk + " · Çevrim içi" : e.venue)}${tr ? " · " + esc(CNAME()[e.il] || e.il) : ""}</small><i>${esc(e.tur)}</i></span>
+    <span class="kpp">${e.img ? `<img src="${esc(e.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : `<span class="kpn" aria-hidden="true">${KPIC}</span>`}</span></a>`;
+}
+function viewKampus(city, Q = {}) {
+  setTop(city); document.title = "Kampüs · Hukuk · Ne Var Ne Yok";
+  const cn = CITIES.find((c) => c.id === city)?.name || "";
+  V.innerHTML = `<section class="kps"><a class="back" href="javascript:history.length>1?history.back():location.assign('#/${city}')">${I.back}Geri</a>
+    <div class="kph"><span class="kpi">${KPIC}</span><div><small>KAMPÜS</small><h1>HUKUK</h1><p>Hukuk fakültelerinin seminer, konferans, panel ve söyleşileri</p></div></div>
+    <div id="kpb"><div class="sk" style="height:46px;border-radius:23px;margin:18px 0"></div><div class="sk" style="height:300px;border-radius:20px"></div></div></section>${footer()}`;
+  kampJ().then((K) => {
+    const el = $("#kpb"); if (!el?.isConnected) return;
+    if (!K) { el.innerHTML = `<div class="empty"><p>Kampüs etkinlikleri şu an yüklenemedi.</p><p style="margin-top:14px"><button type="button" class="more" id="kpre">Tekrar dene</button></p></div>`; $("#kpre").onclick = () => viewKampus(city, Q); return; }
+    const mine = K.E.filter((e) => e.il === city);
+    const S = { tr: Q.tr === "1" || !mine.length, fak: Q.f || "", tur: Q.t || "" };
+    const draw = () => {
+      const base = S.tr ? K.E : mine, L0 = base.filter((e) => !S.fak || e.fak === S.fak), L = L0.filter((e) => !S.tur || e.tur === S.tur);
+      const facs = {}; for (const e of base) facs[e.fak] = (facs[e.fak] || 0) + 1;
+      const FL = Object.entries(facs).sort((a, b) => b[1] - a[1]), { d: today } = nowIST();
+      const days = new Map(); for (const e of L) (days.get(e.d) || days.set(e.d, []).get(e.d)).push(e);
+      const allF = Object.entries(K.F).filter(([, f]) => S.tr || f.il === city).sort((a, b) => (b[1].n || 0) - (a[1].n || 0) || a[1].kisa.localeCompare(b[1].kisa, "tr"));
+      el.innerHTML = `<div class="seg kpsg" style="--n:2;--i:${S.tr ? 1 : 0}"><span class="thumb" aria-hidden="true"></span><button type="button" data-sc="0" class="${S.tr ? "" : "on"}">${esc(cn)}${mine.length ? ` <small>${mine.length}</small>` : ""}</button><button type="button" data-sc="1" class="${S.tr ? "on" : ""}">Türkiye <small>${K.E.length}</small></button></div>
+        <a class="kpmap" href="#/${city}/harita?k=1"><span class="cgi" style="background:#0a84ff"><svg viewBox="0 0 24 24"><path d="M9 4.5 3.5 6.6v12.9L9 17.4l6 2.1 5.5-2.1V4.5L15 6.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 4.5v12.9M15 6.6v12.9" stroke="#fff" stroke-width="1.8"/></svg></span><span><b>Haritada gör</b><small>Fakülteler ve etkinlikleri, yol tarifiyle</small></span><i>›</i></a>
+        ${FL.length > 1 ? `<div class="kpc" role="tablist"><button type="button" data-fk="" class="${S.fak ? "" : "on"}">Bütün fakülteler</button>${FL.map(([id, n]) => `<button type="button" data-fk="${esc(id)}" class="${S.fak === id ? "on" : ""}">${esc(K.F[id]?.kisa || id)} <small>${n}</small></button>`).join("")}</div>` : ""}
+        ${kTurs(L0).length > 1 ? `<div class="kpc kpc2"><button type="button" data-tr="" class="${S.tur ? "" : "on"}">Hepsi</button>${kTurs(L0).map(([t, n]) => `<button type="button" data-tr="${esc(t)}" class="${S.tur === t ? "on" : ""}">${esc(t)} <small>${n}</small></button>`).join("")}</div>` : ""}
+        <p class="kpn2">${L.length ? `<b>${L.length}</b> yaklaşan etkinlik · ${new Set(L.map((e) => e.fak)).size} fakülte` : ""}</p>
+        ${L.length ? [...days].map(([d, A]) => `<h3 class="kpd">${d === today ? "Bugün · " : d === addD(today, 1) ? "Yarın · " : ""}${esc(dLong(d))}</h3><div class="kpl">${A.map((e) => kpRow(e, S.tr)).join("")}</div>`).join("")
+          : `<div class="kpe"><span class="kpi">${KPIC}</span><b>${S.tr ? "Şu an yaklaşan etkinlik bulunamadı" : `${esc(cn)}'da yaklaşan hukuk etkinliği yok`}</b><small>Fakültelerin siteleri günde iki kez taranıyor; yeni duyuru gelince burada olur.</small>${S.tr ? "" : `<button type="button" class="more" data-sc="1">Türkiye'ye bak</button>`}</div>`}
+        <section class="kpf"><h3>Takip ettiğimiz fakülteler</h3><p>${S.tr ? `Türkiye'de ${allF.length} hukuk fakültesinin sitesi` : `${esc(cn)}'daki ${allF.length} hukuk fakültesinin sitesi`} günde iki kez taranır.</p>
+          <div class="kpfl">${allF.map(([id, f]) => `<div><span><b>${esc(f.kisa)}</b><small>${esc(f.ad)}${S.tr ? " · " + esc(CNAME()[f.il] || f.il) : ""}</small></span>${f.n ? `<em>${f.n}</em>` : ""}${f.site ? `<a href="${esc(f.site)}" target="_blank" rel="noopener" aria-label="${esc(f.kisa)} sitesi">↗</a>` : ""}</div>`).join("")}</div>
+          <p class="kpq">Kulübünün ya da fakültenin bir etkinliği eksik mi? <a href="mailto:${esc(window.NVNY_SITE?.contact || "")}?subject=${encodeURIComponent("Kampüs etkinliği")}">Bize yaz</a>, ekleyelim.</p></section>`;
+      $$("[data-sc]", el).forEach((b) => b.addEventListener("click", () => { S.tr = b.dataset.sc === "1"; S.fak = ""; S.tur = ""; snd.sel?.(); haptic(5); draw(); }));
+      $$("[data-fk]", el).forEach((b) => b.addEventListener("click", () => { S.fak = b.dataset.fk; S.tur = ""; snd.sel?.(); haptic(5); draw(); }));
+      $$("[data-tr]", el).forEach((b) => b.addEventListener("click", () => { S.tur = b.dataset.tr; snd.sel?.(); haptic(5); draw(); }));
+      $(".kpc .on", el)?.scrollIntoView({ block: "nearest", inline: "center" });
+    };
+    draw();
+  });
+}
+// Bugün sayfasındaki raf: bu ilin yaklaşan hukuk etkinlikleri (yoksa raf çıkmaz)
+async function kampRail(city, el) { const K = await kampJ(); if (!el?.isConnected) return; const L = K ? K.E.filter((e) => e.il === city).slice(0, 14) : [];
+  if (!L.length) { el.remove(); return; }
+  el.outerHTML = `<section class="rail kprl"><div class="rh"><div><h3>Kampüs · Hukuk</h3><small>Hukuk fakültelerinde yaklaşan ${L.length < 14 ? L.length + " etkinlik" : "etkinlikler"}</small></div><a href="#/${city}/kampus">Tümü →</a></div><div class="rs">${L.map((e) => card(e, e.il)).join("")}</div></section>`; }
+// Harita: aynı motor, kampüs dizini (biçim idx/harita.json ile aynı)
+const kIdx = () => kampJ().then((K) => { if (!K) return null; const v = [], vi = new Map();
+  for (const [id, f] of Object.entries(K.F)) if (f.lat) { vi.set(id, v.length); v.push([f.lat, f.lng, f.il, f.kisa, ""]); }
+  const e = K.E.map((x) => { const i = x.onl ? -1 : vi.get(x.fak) ?? -1; return [i, x.slug, x.title, x.d, x.t, "kampus", x.img, x.il, i < 0 ? x.venue : "", "", 0, 0, 0]; });
+  return e.length ? { v, e } : null; });

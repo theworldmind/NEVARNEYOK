@@ -348,9 +348,12 @@ function routeSheet(e, v, city) {
 /* ---------- Ayarlar (kullanıcı isteği, 15.11.2026 23:46: "ayarlar kısmı olsun; sesi, bildirimleri açıp kapatabilsin") ----------
    iPhone Ayarlar gibi gruplu kartlar. Her şey yalnızca bu telefonda saklanır. Üst çubuktaki dişliden açılır: #/<il>/ayarlar */
 function viewHarita(city, Q = {}) {
-  turAt("harita"); setTop(city); document.title = `Harita · Ne Var Ne Yok`;
+  /* Kampüs · Hukuk haritası (09.12.2026): aynı harita, etkinlikler hukuk fakültelerinden; ana haritanın filtreleri ve kamerası korunur */
+  const KM = !!Q.k; if (KM && !window.__KM) { window.__HMB = JSON.parse(JSON.stringify(HM)); Object.assign(HM, { cats: [], bud: 0, tk: false, when: "tumu", from: "", q: "" }); delete HM.cam; window.__KM = 1; }
+  else if (!KM && window.__KM) { window.__KM = 0; for (const k of Object.keys(HM)) delete HM[k]; Object.assign(HM, window.__HMB || HM0); window.__HMB = null; }
+  turAt("harita"); setTop(city); document.title = KM ? "Kampüs · Hukuk haritası · Ne Var Ne Yok" : `Harita · Ne Var Ne Yok`;
   V.innerHTML = `<div class="hmap${mTheme() === "acik" ? " lt" : ""}" id="hmw"><div class="map" id="hm"></div>
-    <div class="hm-top"><form class="hm-q" id="hmq" role="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="hmi" type="search" placeholder="Etkinlik, mekân, il ya da yer ara" autocomplete="off" enterkeyhint="search"><button type="button" class="hm-x" id="hmx" aria-label="Temizle" hidden>✕</button><button type="button" class="hm-f" id="hmf" aria-label="Filtreler">${ICO.flt}<i id="hmfn"></i></button></form>
+    <div class="hm-top"><form class="hm-q" id="hmq" role="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>${KM ? `<a class="hm-kp" href="#/${city}/kampus" aria-label="Kampüs listesi"><span class="kpi">${KPIC}</span>Hukuk</a>` : ""}<input id="hmi" type="search" placeholder="${KM ? "Fakülte, etkinlik ya da yer ara" : "Etkinlik, mekân, il ya da yer ara"}" autocomplete="off" enterkeyhint="search"><button type="button" class="hm-x" id="hmx" aria-label="Temizle" hidden>✕</button><button type="button" class="hm-f" id="hmf" aria-label="Filtreler">${ICO.flt}<i id="hmfn"></i></button></form>
     <div class="hm-r" id="hmr" hidden></div><div class="hm-t" id="hmt"></div></div>
     <div class="hm-ctl"><button type="button" id="hm3" aria-label="3B görünüm">${ICO.d3}</button><button type="button" id="hmth" aria-label="Harita görünümü: koyu, açık, uydu">${thIc(mTheme())}</button><button type="button" id="hmme" class="bl" aria-label="Etrafımda ne var">${ICO.me}</button></div>
     <button type="button" class="hm-cmp" id="hmc" aria-label="Kuzeye çevir" hidden>${ICO.cmp}</button>
@@ -482,9 +485,9 @@ function viewHarita(city, Q = {}) {
     for (const g of VG) if (g.lv && lvM.length < 60) lvM.push(new maplibregl.Marker({ element: elOf('<i class="lvp"></i>'), className: "lvm" }).setLngLat([g.v[1], g.v[0]]).addTo(map)); };
   // haritayı kur; en son kaldığı yer (aynı il seçiliyse) yoksa seçili il
   const cam = HM.cam && HM.cam.city === city ? HM.cam : null;
-  Promise.all([mlgl(), hIdx(), mStyle(mTheme())]).then(([, ix, style]) => { if (!alive()) return; IX = ix || { v: [], e: [] };
+  Promise.all([mlgl(), KM ? kIdx() : hIdx(), mStyle(mTheme())]).then(([, ix, style]) => { if (!alive()) return; IX = ix || { v: [], e: [] };
     // dizin inmediyse sessizce yeniden dene (1,5 / 4 / 10 / 20 sn, bağlantı gelince ve uygulamaya dönünce); gelince harita yerinde dolar
-    if (!ix) { let n = 0, busy = false; const retry = () => { if (busy || !alive() || IX.e.length) return; busy = true; hIdx().then((j) => { busy = false; if (j && alive()) { IX = j; setData(); } else if (alive()) setTimeout(retry, [1500, 4000, 10000, 20000, 30000][Math.min(n++, 4)]); }); };
+    if (!ix) { let n = 0, busy = false; const retry = () => { if (busy || !alive() || IX.e.length) return; busy = true; (KM ? kIdx() : hIdx()).then((j) => { busy = false; if (j && alive()) { IX = j; setData(); } else if (alive()) setTimeout(retry, [1500, 4000, 10000, 20000, 30000][Math.min(n++, 4)]); }); };
       setTimeout(retry, 1500); addEventListener("online", retry); document.addEventListener("visibilitychange", () => { if (!document.hidden) retry(); }); retryIx = retry; }
     map = new maplibregl.Map({ container: el, style, center: cam ? cam.c : [(ILLL[city] || [39.93, 32.86])[1], (ILLL[city] || [39.93, 32.86])[0]], zoom: cam ? cam.z : 10.5, pitch: cam?.p || 0, bearing: cam?.b || 0,
       minZoom: 4.6, maxZoom: 18.5, maxPitch: 70, maxBounds: [[19, 32], [51, 46]], attributionControl: { compact: true }, dragRotate: true, pitchWithRotate: true, fadeDuration: 180 });
@@ -609,8 +612,8 @@ function viewHarita(city, Q = {}) {
     const sh = sheet(`<div class="pn hmfp" role="dialog" aria-label="Harita filtreleri"><div class="hd"><button type="button" class="hf-rz" id="hf0">Sıfırla</button><span class="rth"><b>Filtreler</b></span><button type="button" class="ibtn" data-close aria-label="Kapat">✕</button></div>
       <div class="bd2"><h4>Saat</h4><div class="hf-c hf-time"><div class="hf-th"><b class="hf-tl" id="hfl"></b><div class="hm-seg" id="hfseg" role="tablist"><i></i><button type="button" data-ta="1">Tüm gün</button><button type="button" data-ta="0">Saat seç</button></div></div>${trHTML()}</div>
       <h4>Ne zaman</h4><div class="hf-w">${HMW.map(([k, l]) => `<button type="button" data-w="${k}">${l}</button>`).join("")}</div>
-      <h4>Bütçe</h4><div class="hf-w">${HMB.map(([k, l]) => `<button type="button" data-b="${k}">${l}</button>`).join("")}</div><p class="hf-n">Yalnızca fiyatı satış sitesinde son 36 saatte doğrulanmış etkinlikler.</p>
-      <h4>Kategori</h4><div class="hf-k">${cats.map((k) => `<button type="button" data-k="${k}">${cgIcon(k)}<span>${esc(CATS[k])}</span><small data-kn="${k}"></small></button>`).join("")}</div>
+      ${KM ? "" : `<h4>Bütçe</h4><div class="hf-w">${HMB.map(([k, l]) => `<button type="button" data-b="${k}">${l}</button>`).join("")}</div><p class="hf-n">Yalnızca fiyatı satış sitesinde son 36 saatte doğrulanmış etkinlikler.</p>`}
+      ${KM ? "" : `<h4>Kategori</h4><div class="hf-k">${cats.map((k) => `<button type="button" data-k="${k}">${cgIcon(k)}<span>${esc(CATS[k])}</span><small data-kn="${k}"></small></button>`).join("")}</div>`}
       <h4>Diğer</h4><div class="grp lst hf-c"><label class="tg2"><span>Tükenenleri gizle</span><input type="checkbox" id="hft"></label></div>
       <button type="button" class="ok hf-go" id="hfg"></button></div></div>`, "mn hmfs");
     const lab = $("#hfl", sh), seg = $("#hfseg", sh), go = $("#hfg", sh); let cnt = 0;

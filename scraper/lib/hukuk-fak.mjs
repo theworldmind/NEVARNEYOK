@@ -2,7 +2,7 @@
 // SEED: keşifte (probe.yml hukuk=true) bulunan etkinlik/duyuru sayfası; her çalışmada fakülte sitesinden yeniden de keşfedilir.
 export const FAK = [
   ["Ankara Üniversitesi", "Ankara", "ankara.edu.tr"], ["Hacettepe Üniversitesi", "Ankara", "hacettepe.edu.tr"],
-  ["Ankara Hacı Bayram Veli Üniversitesi", "Ankara", "hbv.edu.tr"], ["Gazi Üniversitesi", "Ankara", "gazi.edu.tr"],
+  ["Ankara Hacı Bayram Veli Üniversitesi", "Ankara", "hbv.edu.tr"], 
   ["Ankara Yıldırım Beyazıt Üniversitesi", "Ankara", "aybu.edu.tr"], ["Ankara Sosyal Bilimler Üniversitesi", "Ankara", "asbu.edu.tr"],
   ["İhsan Doğramacı Bilkent Üniversitesi", "Ankara", "bilkent.edu.tr", "https://law.bilkent.edu.tr/"],
   ["TOBB Ekonomi ve Teknoloji Üniversitesi", "Ankara", "etu.edu.tr"], ["Çankaya Üniversitesi", "Ankara", "cankaya.edu.tr"],
@@ -83,7 +83,7 @@ export const FAK = [
 export const SEED = {
 "Ankara Hacı Bayram Veli Üniversitesi": "https://hukuk.hbv.edu.tr/",
 "İhsan Doğramacı Bilkent Üniversitesi": "https://hukuk.bilkent.edu.tr/category/etkinlikler-tr/",
-"Gazi Üniversitesi": "https://www.gazi.edu.tr/view/page/243044?title=kurum-disi-etkinlikler",
+"_Gazi": "https://www.gazi.edu.tr/view/page/243044?title=kurum-disi-etkinlikler",
 "Hacettepe Üniversitesi": "https://hukukfakultesi.hacettepe.edu.tr/",
 "Ankara Sosyal Bilimler Üniversitesi": "https://www.asbu.edu.tr/etkinlikler",
 "Ufuk Üniversitesi": "https://www.ufuk.edu.tr/hukuk-fakultesi/fakulte-duyurulari",
@@ -186,4 +186,7 @@ export const SEED = {
 "Boğaziçi Üniversitesi": "https://hukuk.bogazici.edu.tr/",
 "İstanbul Bilgi Üniversitesi": "https://www.bilgi.edu.tr/tr/akademik/hukuk-fakultesi/",
 "TOBB Ekonomi ve Teknoloji Üniversitesi": "https://www.etu.edu.tr/tr/hukuk-fakultesi"
+,
+"Anadolu Üniversitesi":"https://www.anadolu.edu.tr/etkinlikler",
+"Ondokuz Mayıs Üniversitesi":"https://hukuk.omu.edu.tr/tr/etkinlikler"
 };

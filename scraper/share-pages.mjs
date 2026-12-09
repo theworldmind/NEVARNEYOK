@@ -105,6 +105,19 @@ for (const [id, c] of Object.entries(cities)) {
     await mkdir(dir, { recursive: true }); await writeFile(join(dir, "index.html"), html); n++;
   }
 }
+/* Kampüs · Hukuk etkinlikleri (09.12.2026): paylaşım ve davet bağlantıları da çalışsın (e/<kod>, d/<kod>); harita dizinine girmez (kendi haritası var) */
+{ const K = await readJSON(join(ROOT, "data/kampus/hukuk.json"), null); let nk = 0;
+  for (const x of (K?.e || []).filter((x) => x.d >= today)) { const f = K.fak?.[x.fak] || {}, id = x.il, code = NVK.scode(id, x.slug);
+    const when = `${dLong(x.d)}${x.t ? " · " + x.t : ""}`, place = [x.onl && !x.yer ? "Çevrim içi" : x.yer, (f.ad || "") + " Hukuk Fakültesi", cities[id]?.name].filter(Boolean).join(", ");
+    const app = `/#/${id}/e/${encodeURIComponent(x.slug)}`, img = x.img || `${BASE}/icons/og.png`, desc = `${when} · ${place}. Ayrıntılar ve yol tarifi Ne Var Ne Yok'ta 🔍`;
+    const maps = f.lat && !x.onl ? `/#/${id}/harita?yer=${f.lat},${f.lng}&ad=${encodeURIComponent((f.kisa || "") + "")}&rota=1` : `/#/${id}/kampus`;
+    const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>${esc(x.title)} · ${esc(when)}</title><meta name="description" content="${esc(desc)}">${ogMeta(x.title, desc, `${BASE}/e/${code}`, img, x.title)}
+<script>location.replace(${JSON.stringify(app)})</script><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0a0a10;color:#fff;font:600 16px system-ui,sans-serif;text-align:center}a{color:#c4b5fd}</style>
+</head><body><p><b>${esc(x.title)}</b><br>${esc(when)} · ${esc(place)}<br><br><a href="${esc(app)}">Ne Var Ne Yok'ta aç →</a></p></body></html>`;
+    for (const [dir0, body] of [[join(ROOT, "e", code), html], [join(ROOT, "d", code), invitePage({ title: x.title, desc, url: `${BASE}/d/${code}`, og: img, img: x.img || "", by: "", when, place, tix: "", maps, app, d: x.d, t: x.t || "", ended: false, note: "" })]]) { await mkdir(dir0, { recursive: true }); await writeFile(join(dir0, "index.html"), body); }
+    nk++; }
+  log(`Kampüs · Hukuk: ${nk} paylaşım/davet sayfası`); }
 /* Sinema seansları da haritada (kullanıcı, 16.11 11:20): her gün her salonda oynayan her film bir satır; saatleri x[14], film no x[13] (bağlantı film sayfasına) */
 let nf = 0;
 for (const [id] of Object.entries(cities)) {
