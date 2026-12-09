@@ -11,6 +11,10 @@ on:
         description: "Sinema zincirlerinin halk günü/indirim/fiyat sayfalarını incele (sinema-kesif.mjs)"
         type: boolean
         default: false
+      hukuk:
+        description: "Hukuk fakültelerinin etkinlik sayfalarını incele (hukuk-kesif.mjs)"
+        type: boolean
+        default: false
       denetim:
         description: "Kapsam denetimini de çalıştır (yalnızca günlüğe yazar, depoya kaydetmez)"
         type: boolean
@@ -46,6 +50,10 @@ jobs:
         working-directory: scraper
         env: { URLS: "${{ github.event.inputs.urls }}", RENDER: "1" }
         run: node sinema-kesif.mjs
+      - name: Hukuk fakülteleri (keşif)
+        if: github.event.inputs.hukuk == 'true'
+        working-directory: scraper
+        run: node hukuk-kesif.mjs
       - name: Kapsam denetimi (deneme)
         if: github.event.inputs.denetim == 'true'
         working-directory: scraper
