@@ -498,7 +498,7 @@ function viewHarita(city, Q = {}) {
     map.on("zoom", () => { wrap.classList.toggle("z9", map.getZoom() >= 8.5); favZoom(); const z = map.getZoom(), m = z < 9.4 ? "far" : z >= 14 ? "near" : "mid"; if (m !== lastLod) near(); });
     map.on("rotate", cmp); map.on("pitch", cmp); cmp();
     longPress();
-  }).catch(() => { el.innerHTML = `<div class="hm-err"><b>Harita şu an açılamadı</b><small>İnternet bağlantını kontrol edip tekrar dene.</small><button type="button" class="ok" id="hmre">Tekrar dene</button></div>`; const H = location.hash, re = () => { clearTimeout(T); removeEventListener("online", re); if (location.hash === H && $("#hmre")) viewHarita(city); }, T = setTimeout(re, 5000); addEventListener("online", re); $("#hmre")?.addEventListener("click", re); });
+  }).catch(() => { el.innerHTML = `<div class="hm-err"><b>Harita şu an açılamadı</b><small>İnternet bağlantını kontrol edip tekrar dene.</small><button type="button" class="ok" id="hmre">Tekrar dene</button></div>`; const H = location.hash, re = () => { clearTimeout(T); removeEventListener("online", re); if (location.hash === H && $("#hmre")) viewHarita(city, Q); }, T = setTimeout(re, 5000); addEventListener("online", re); $("#hmre")?.addEventListener("click", re); });
   // pusula (döndürünce ya da eğince görünür; dokununca kuzeye ve düze döner) ve 3B
   const cmp = () => { if (!map) return; const b = map.getBearing(), p = map.getPitch(), c = $("#hmc"); c.hidden = Math.abs(b) < 1 && p < 1; c.querySelector("svg").style.transform = `rotate(${-b}deg)`; $("#hm3").innerHTML = p > 10 ? ICO.d2 : ICO.d3; $("#hm3").classList.toggle("on", p > 10); };
   $("#hmc").addEventListener("click", () => { if (!map) return; snd.sel?.(); haptic(5); map.easeTo({ bearing: 0, pitch: 0, duration: 600 }); });

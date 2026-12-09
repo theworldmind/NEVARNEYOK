@@ -43,6 +43,8 @@ var NV = (function () {
         if (dist < best) { best = dist; e = x; }
       }
       if (e && best > 45) e = null;
+      // Kampüs · Hukuk etkinlikleri il dosyasında değil (data/kampus/hukuk.json): "listede yok" denmez, hatırlatmalar takip kaydından gider
+      if (!e && /^k-/.test(f.slug || "")) e = { title: f.title, d: f.d, t: f.t, venue: f.venue, slug: f.slug, status: f.status || "", tickets: [] };
       var url = "/#/" + (f.city || city || "ankara") + "/e/" + encodeURIComponent(e ? e.slug || f.slug : f.slug), n = Object.assign({}, f);
       if (!e) {
         // etkinlikten bir gün sonra: tatlı bir "nasıldı?" (bir kez), sonra listeden çıkar
