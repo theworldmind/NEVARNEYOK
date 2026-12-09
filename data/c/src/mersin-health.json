@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-08T22:34:06.928Z",
+ "runAt": "2026-12-09T10:07:37.986Z",
  "mode": "full",
- "total": 162,
+ "total": 188,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 143,
-   "prevCount": 156,
+   "count": 169,
+   "prevCount": 143,
    "error": "",
    "notes": [
-    "açık veri: 127 seans, 3 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/mersin: 59 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 149 seans, 3 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/mersin: 61 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/mersin: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/mersin: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 127,
+   "seconds": 143,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:34:06.928Z",
-   "okCount": 143
+   "lastOk": "2026-12-09T10:07:37.986Z",
+   "okCount": 169
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=mersin: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 225,
-   "failStreak": 24,
+   "seconds": 270,
+   "failStreak": 25,
    "lastOk": "2026-11-26T07:20:53.709Z",
    "okCount": 52
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 45,
+   "failStreak": 46,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 33,
-   "prevCount": 31,
+   "count": 34,
+   "prevCount": 33,
    "error": "",
    "notes": [
     "allevents.in/mersin: 21 bağlantı, 15 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/mersin/all: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin/all: 33 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/concerts: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/mersin/parties: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/mersin/comedy: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin/parties: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin/comedy: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/performances: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/mersin/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/mersin/workshops: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/mersin/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 184,
+   "seconds": 178,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:34:06.928Z",
-   "okCount": 33
+   "lastOk": "2026-12-09T10:07:37.986Z",
+   "okCount": 34
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,7 +100,7 @@
    "ok": true,
    "status": "calisiyor",
    "count": 12,
-   "prevCount": 14,
+   "prevCount": 12,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/mersin: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -108,7 +108,7 @@
    ],
    "seconds": 35,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:34:06.928Z",
+   "lastOk": "2026-12-09T10:07:37.986Z",
    "okCount": 12
   }
  }

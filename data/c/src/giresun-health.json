@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-08T22:30:02.357Z",
+ "runAt": "2026-12-09T09:55:02.608Z",
  "mode": "full",
- "total": 40,
+ "total": 66,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 38,
-   "prevCount": 46,
+   "count": 64,
+   "prevCount": 38,
    "error": "",
    "notes": [
-    "açık veri: 33 seans",
+    "açık veri: 59 seans",
     "biletinial.com/tr-tr/tiyatro/giresun: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/giresun: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/giresun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/giresun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/giresun: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 93,
+   "seconds": 81,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:30:02.357Z",
-   "okCount": 38
+   "lastOk": "2026-12-09T09:55:02.608Z",
+   "okCount": 64
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=giresun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=giresun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 112,
-   "failStreak": 24,
+   "seconds": 151,
+   "failStreak": 25,
    "lastOk": "2026-11-26T07:08:47.529Z",
    "okCount": 29
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 45,
+   "failStreak": 46,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/giresun/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/giresun/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 157,
-   "failStreak": 45,
+   "seconds": 155,
+   "failStreak": 46,
    "lastOk": null,
    "okCount": null
   },
@@ -107,7 +107,7 @@
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:30:02.357Z",
+   "lastOk": "2026-12-09T09:55:02.608Z",
    "okCount": 2
   }
  }

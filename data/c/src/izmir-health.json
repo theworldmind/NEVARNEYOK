@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-08T22:27:05.670Z",
+ "runAt": "2026-12-09T10:00:43.598Z",
  "mode": "full",
- "total": 891,
+ "total": 904,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 853,
-   "prevCount": 811,
+   "count": 863,
+   "prevCount": 853,
    "error": "",
    "notes": [
-    "açık veri: 609 seans, 32 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/izmir: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 610 seans, 35 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/izmir: 149 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/izmir: 53 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/izmir: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 206,
+   "seconds": 212,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:05.670Z",
-   "okCount": 853
+   "lastOk": "2026-12-09T10:00:43.598Z",
+   "okCount": 863
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 146,
-   "failStreak": 24,
+   "seconds": 157,
+   "failStreak": 25,
    "lastOk": "2026-11-26T07:10:16.461Z",
    "okCount": 296
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:05.670Z",
+   "lastOk": "2026-12-09T10:00:43.598Z",
    "okCount": 3
   },
   "allevents": {
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 76,
-   "prevCount": 77,
+   "count": 53,
+   "prevCount": 76,
    "error": "",
    "notes": [
-    "allevents.in/izmir: 36 bağlantı, 32 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/all: 62 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/all: 67 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/concerts: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/parties: 33 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/parties: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/izmir/comedy: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/performances: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/workshops: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/izmir/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/izmir/performances: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/workshops: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/kids: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 211,
+   "seconds": 235,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:05.670Z",
-   "okCount": 76
+   "lastOk": "2026-12-09T10:00:43.598Z",
+   "okCount": 53
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,15 +100,15 @@
    "ok": true,
    "status": "calisiyor",
    "count": 48,
-   "prevCount": 49,
+   "prevCount": 48,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/izmir: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 4 (ör. BENTO PASTA WORKSHOP | Sweet Art Academy | Aksoy Mahallesi 1756. Sokak No: 13 D: E - Karşıyaka / İzmir, |  | 2026-12-08)"
+    "elenen: geçmiş 3 (ör. BENTO PASTA WORKSHOP | Sweet Art Academy | Aksoy Mahallesi 1756. Sokak No: 13 D: E - Karşıyaka / İzmir, |  | 2026-12-08)"
    ],
-   "seconds": 86,
+   "seconds": 85,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:05.670Z",
+   "lastOk": "2026-12-09T10:00:43.598Z",
    "okCount": 48
   },
   "repertuvar": {
@@ -123,8 +123,8 @@
    "notes": [
     "açık veri: 0 seans, 0 gün okundu, 0 mekân adı"
    ],
-   "seconds": 68,
-   "failStreak": 5,
+   "seconds": 73,
+   "failStreak": 6,
    "lastOk": "2026-12-06T06:07:36.169Z",
    "okCount": 1
   },
@@ -134,17 +134,17 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 31,
+   "count": 34,
    "prevCount": 31,
    "error": "",
    "notes": [
-    "açık veri: 45 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
-    "elenen: geçmiş 14 (ör. Yeni Yıl Festivali Sahne Programı | Kültürpark |  | İzmir | 2026-12-04)"
+    "açık veri: 47 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
+    "elenen: geçmiş 13 (ör. Yeni Yıl Festivali Sahne Programı | Kültürpark |  | İzmir | 2026-12-04)"
    ],
-   "seconds": 21,
+   "seconds": 19,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:05.670Z",
-   "okCount": 31
+   "lastOk": "2026-12-09T10:00:43.598Z",
+   "okCount": 34
   }
  }
 }

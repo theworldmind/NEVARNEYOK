@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-08T22:27:23.107Z",
+ "runAt": "2026-12-09T10:00:37.479Z",
  "mode": "full",
- "total": 4955,
+ "total": 4999,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4358,
-   "prevCount": 4443,
+   "count": 4409,
+   "prevCount": 4358,
    "error": "",
    "notes": [
-    "açık veri: 3273 seans, 256 detay sayfası",
+    "açık veri: 3270 seans, 256 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/istanbul: 154 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/istanbul: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/istanbul: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/istanbul: 83 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "biletinial.com/tr-tr/egitim/istanbul: 81 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 535,
+   "seconds": 529,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
-   "okCount": 4358
+   "lastOk": "2026-12-09T10:00:37.479Z",
+   "okCount": 4409
   },
   "radar": {
    "id": "radar",
@@ -34,7 +34,7 @@
    "kind": "toplayici",
    "ok": false,
    "status": "dustu",
-   "count": 23,
+   "count": 25,
    "prevCount": 651,
    "error": "",
    "notes": [
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 135,
-   "failStreak": 24,
+   "seconds": 140,
+   "failStreak": 25,
    "lastOk": "2026-11-26T07:09:57.483Z",
    "okCount": 651
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 60
   },
   "allevents": {
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 416,
-   "prevCount": 374,
+   "count": 362,
+   "prevCount": 416,
    "error": "",
    "notes": [
-    "allevents.in/istanbul: 93 bağlantı, 71 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/all: 68 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/concerts: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/parties: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/comedy: 51 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/performances: 55 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/workshops: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/kids: 27 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "liste açılmadı: https://allevents.in/istanbul (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://allevents.in/istanbul\", waiting until \"domcontentloaded\"\n)",
+    "allevents.in/istanbul/all: 73 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/concerts: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/parties: 51 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/comedy: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/performances: 56 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/workshops: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/kids: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 454,
+   "seconds": 492,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
-   "okCount": 416
+   "lastOk": "2026-12-09T10:00:37.479Z",
+   "okCount": 362
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,17 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 460,
-   "prevCount": 467,
+   "count": 468,
+   "prevCount": 460,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 547 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: etkinlik değil 10 (ör. Kadıköy Açık Mikrofon Stand-up Gecesi - Boğaziçi Komedi Kulübü | Dunia Kadıköy | Caferağa Mahallesi Kadife Sokak No: 19 - Kadıköy / İstanbul, |  | 2026-12-10); kalite 2 (ör. Online Zirve Hukuk Semineri - 2026 | Online / Zoom | Katılım İçin Link İletilecektir., İstanbul |  | 2026-12-14); geçmiş 1 (ör. AISU &amp; AYDEED FAN PARTY | Bigudi Club | Bekar Sokak No: 23 - Taksim - Beyoğlu / İstanbul, İstanbul |  | 2026-12-08)"
+    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 546 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 10 (ör. Kadıköy Stand-up Gecesi - Boğaziçi Komedi Kulübü | FLU Kadıköy | Caferağa Mahallesi Kadife Sokak No: 35 - Kadıköy / İstanbul, |  | 2026-12-09); kalite 2 (ör. Online Zirve Hukuk Semineri - 2026 | Online / Zoom | Katılım İçin Link İletilecektir., İstanbul |  | 2026-12-14)"
    ],
-   "seconds": 856,
+   "seconds": 727,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
-   "okCount": 460
+   "lastOk": "2026-12-09T10:00:37.479Z",
+   "okCount": 468
   },
   "iksv": {
    "id": "iksv",
@@ -123,9 +123,9 @@
    "notes": [
     "açık veri: 16 seans, alanlar: articleId,category,headline,date,date1,enddate,place,alias,thumb,ticket,flag1,activity,zoneName,zoneGroupName,zoneGroupId,zoneId,zone,endDate,time,dateFormatted,endDateFormatted,files,programs,order,tags,tagIds,section,director,description,day,dayString,monthString,month,year,flag2,flag3,flag4,flag5"
    ],
-   "seconds": 43,
+   "seconds": 44,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 16
   },
   "zorlupsm": {
@@ -140,9 +140,9 @@
    "notes": [
     "www.zorlupsm.com/etkinlikler: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 23,
+   "seconds": 21,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 34
   },
   "ibbst": {
@@ -159,7 +159,7 @@
    ],
    "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 9
   },
   "repertuvar": {
@@ -169,14 +169,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 9,
-   "prevCount": 11,
+   "prevCount": 9,
    "error": "",
    "notes": [
-    "açık veri: 9 seans, 10 gün okundu, 50 mekân adı"
+    "açık veri: 9 seans, 10 gün okundu, 0 mekân adı"
    ],
-   "seconds": 90,
+   "seconds": 69,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 9
   },
   "kulturistanbul": {
@@ -189,12 +189,12 @@
    "prevCount": 11,
    "error": "",
    "notes": [
-    "kultur.istanbul/etkinlikler/: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 7 (ör. Terasta Caz |  |  |  | 2026-12-02)"
+    "kultur.istanbul/etkinlikler/: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 6 (ör. Terasta Caz |  |  |  | 2026-12-02)"
    ],
-   "seconds": 17,
+   "seconds": 19,
    "failStreak": 0,
-   "lastOk": "2026-12-08T22:27:23.107Z",
+   "lastOk": "2026-12-09T10:00:37.479Z",
    "okCount": 11
   }
  }
