@@ -1,6 +1,8 @@
 /* NE VAR NE YOK · harita ve yol tarifi (25.11.2026, hız: app.js'ten ayrıldı; yalnızca harita ya da yol tarifi açılınca yüklenir).
    app.js'in genel değişkenlerini ve yardımcılarını kullanır (aynı genel kapsam). Sürümü build-pages.mjs günceller (app.js içindeki harita.js?v=). */
 "use strict";
+/* süre sınırlı istek (09.12.2026, kullanıcı: aramada "Aranıyor…" takılı kaldı): dış hizmet cevap vermezse 7 sn sonra bırakılır */
+const nvTF = (u, o = {}, ms = 7000) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms); return fetch(u, { ...o, signal: c.signal }).finally(() => clearTimeout(t)); };
 const RMOD = { left: "sola", right: "sağa", "slight left": "hafif sola", "slight right": "hafif sağa", "sharp left": "keskin sola", "sharp right": "keskin sağa", straight: "düz", uturn: "geri" };
 const RROT = { left: -90, right: 90, "slight left": -45, "slight right": 45, "sharp left": -135, "sharp right": 135, straight: 0, uturn: 180 };
 const cap1 = (x) => x.charAt(0).toLocaleUpperCase("tr") + x.slice(1);
@@ -360,14 +362,14 @@ function viewHarita(city, Q = {}) {
   const lt = () => mTheme() === "acik";
   /* adı bilinen yerler: yakınlaşınca görünür, dokununca adı hazır yer kartı açılır; yalnızca bakılan bölgenin küçük dosyası iner */
   const YVC = new Map(), YVT = ["kafe", "yemek", "bar", "park", "muze", "sahne", "avm", "gezi", "spor", "sinema", "yer", "kutuphane"], YVL = ["Kafe", "Restoran", "Mekân", "Park", "Müze", "Sahne", "AVM", "Gezilecek yer", "Spor", "Sinema", "Yer", "Kütüphane"], YVR = ["#ff9f0a", "#ff6b4a", "#bf5af2", "#30d158", "#64d2ff", "#ff375f", "#5e5ce6", "#ffd60a", "#32ade6", "#ff2d55", "#98989f", "#5ac8fa"];
-  const yvCell = (la, lo) => `${Math.floor(la * 10)}_${Math.floor(lo * 10)}`, yvGet = (c) => { if (!YVC.has(c)) YVC.set(c, fetch(`/yv/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : []).catch(() => [])); return YVC.get(c); };
+  const yvCell = (la, lo) => `${Math.floor(la * 10)}_${Math.floor(lo * 10)}`, yvGet = (c) => { if (!YVC.has(c)) YVC.set(c, nvTF(`/yv/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : []).catch(() => (YVC.delete(c), []))); return YVC.get(c); };
   const yvAround = async (ll, r) => { const S = new Set(); for (const a of [-r, 0, r]) for (const o of [-r, 0, r]) S.add(yvCell(ll[0] + a, ll[1] + o)); let hk = 0; return (await Promise.all([...S].map(yvGet))).flat().map((x) => { const n = hukName(x[0], x[1], x[2]); return n === x[0] ? x : [n, 39.9347, 32.8282, x[3]]; }).filter((x) => x[0] !== HUKN || !hk++); };
-  const YVE = new Map(), yvEk = (c) => { if (!YVE.has(c)) YVE.set(c, fetch(`/yv/ek/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : []).catch(() => [])); return YVE.get(c); };
+  const YVE = new Map(), yvEk = (c) => { if (!YVE.has(c)) YVE.set(c, nvTF(`/yv/ek/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : []).catch(() => (YVE.delete(c), []))); return YVE.get(c); };
   /* kullanıcıların önerip yöneticinin onayladığı yerler (25.11.2026): aramada bizim veriyle birlikte */
-  const YVK = new Map(), yvKul = (c) => { if (!YVK.has(c)) YVK.set(c, fetch(`${PVW}/api/yerler?h=${c}`).then((r) => r.ok ? r.json() : { L: [] }).then((j) => (j.L || []).map((x) => [x[0], x[1], x[2], 10])).catch(() => [])); return YVK.get(c); };
+  const YVK = new Map(), yvKul = (c) => { if (!YVK.has(c)) YVK.set(c, nvTF(`${PVW}/api/yerler?h=${c}`).then((r) => r.ok ? r.json() : { L: [] }).then((j) => (j.L || []).map((x) => [x[0], x[1], x[2], 10])).catch(() => (YVK.delete(c), []))); return YVK.get(c); };
   const yvAll = window.NVYV = async (ll, r) => { const S = new Set(); for (const a of [-r, 0, r]) for (const o of [-r, 0, r]) S.add(yvCell(ll[0] + a, ll[1] + o)); return (await Promise.all([...S].flatMap((c) => [yvGet(c), yvEk(c), yvKul(c)]))).flat().map((x) => { const n = hukName(x[0], x[1], x[2]); return n === x[0] ? x : [n, 39.9347, 32.8282, x[3]]; }); };
   /* sokak ve kapı numarası araması (25.11.2026): OpenStreetMap'teki adresler ve sokak adları, yalnızca aranan bölgenin küçük dosyası iner (yv/adr/<hücre>.json) */
-  const ADRC = new Map(), adrGet = (c) => { if (!ADRC.has(c)) ADRC.set(c, fetch(`/yv/adr/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : null).catch(() => null)); return ADRC.get(c); };
+  const ADRC = new Map(), adrGet = (c) => { if (!ADRC.has(c)) ADRC.set(c, nvTF(`/yv/adr/${c}.json`).then((r) => r.ok && /json/.test(r.headers.get("content-type") || "") ? r.json() : null).catch(() => (ADRC.delete(c), null))); return ADRC.get(c); };
   const ABR = [[/\b(sk|sok|skk)\b/g, "sokak"], [/\b(cd|cad|cadd)\b/g, "cadde"], [/\b(blv|bul|bulv)\b/g, "bulvar"], [/\b(mah|mh)\b/g, "mahalle"]];
   const canon = (t) => ABR.reduce((z, [r, v]) => z.replace(r, v), fold(t).replace(/sokagi/g, "sokak").replace(/caddesi/g, "cadde").replace(/bulvari/g, "bulvar").replace(/mahallesi/g, "mahalle")).replace(/\s+/g, " ").trim();
   const adrFind = async (raw, ll, ll2) => { const q = canon(raw), num = (q.match(/(?:^|\s)(?:no\s*)?(\d{1,4}[a-z]?)(?=\s|$)/) || [])[1] || "";
@@ -559,7 +561,7 @@ function viewHarita(city, Q = {}) {
      ad + tür/adres + uzaklık, büyük "Yol tarifi" (konumun biliniyorsa tahmini süreyle), Kaydet, Yakındaki etkinlikler.
      Adresi olmayan nokta için adres Photon'dan (anahtarsız) sorulur; gönderilen yalnızca noktanın koordinatıdır. */
   const routeTo = (ll, n) => routeSheet({ title: n, venue: n }, { lat: ll[0], lng: ll[1] }, city);
-  const revGeo = (ll) => fetch(`https://photon.komoot.io/reverse?lat=${ll[0]}&lon=${ll[1]}&limit=1`).then((r) => r.ok ? r.json() : null).then((j) => { const p = j?.features?.[0]?.properties; if (!p) return null;
+  const revGeo = (ll) => nvTF(`https://photon.komoot.io/reverse?lat=${ll[0]}&lon=${ll[1]}&limit=1`).then((r) => r.ok ? r.json() : null).then((j) => { const p = j?.features?.[0]?.properties; if (!p) return null;
     const st2 = [p.street, p.housenumber].filter(Boolean).join(" "); return { n: p.name || st2 || p.district || p.locality || "", s: [p.name ? st2 : "", p.district || p.locality, p.city || p.county, p.state].filter((x, i, a) => x && a.indexOf(x) === i).join(" · ") }; }).catch(() => null);
   // Önizle = sokak modu (25.11.2026, kullanıcı: "video değil, Google Haritalar'daki sokak modu gibi"): Panoramax sokak fotoğrafı ya da yaya yüksekliğinde 3B model (sokak.js)
   const skOpen = (ll, n) => { const uy = mTheme() === "uydu", go = () => loadJS("/sokak.js?v=2", 15000).then(() => window.NVSK.open({ lat: ll[0], lng: ll[1], name: n, map, maplibregl: window.maplibregl, three: () => adaJ().then(() => window.NVA.three()), tick: () => { tick(); }, onClose: uy ? () => mStyle("uydu").then((u) => map.setStyle(u, { diff: false })) : null })).catch(() => toast("Sokak görünümü açılamadı, tekrar dene"));
@@ -679,7 +681,7 @@ function viewHarita(city, Q = {}) {
   const GEN = new Set(["yurdu", "yurt", "yurtlari", "ogrenci", "erkek", "kiz", "ozel", "devlet", "okulu", "okul", "lisesi", "universitesi", "fakultesi", "hastanesi", "camii", "cami", "parki", "park", "merkezi", "sitesi", "apartmani", "mahallesi", "mah", "caddesi", "cad", "sokak", "sokagi", "sk", "binasi", "kampusu", "ve", "ile", "subesi", "magazasi", "restoran", "kafe", "cafe", "otel", "oteli", "salonu", "spor", "kurs", "kursu", "dershanesi", "anaokulu", "ilkokulu", "ortaokulu"]);
   const pNorm = (f, src) => { if (src === "n") { const ad = f.address || {}; return { n: hukName(f.name || f.display_name.split(",")[0], f.lat, f.lon), s: ["Yer", ad.suburb || ad.neighbourhood || ad.quarter, ad.town || ad.city_district || ad.county, ad.province || ad.state].filter(Boolean).join(" · "), ll: [+f.lat, +f.lon] }; }
     const p = f.properties || {}; return { n: p.name || p.street || "", s: [(p.type === "house" && POIK[p.osm_value]) || (p.type === "house" && p.name ? "Mekân" : "") || PTY[p.type] || "Yer", p.district || p.locality, p.city !== p.name ? p.city : "", p.state].filter(Boolean).join(" · "), ll: [f.geometry.coordinates[1], f.geometry.coordinates[0]], tp: p.type }; };
-  const photon = (q, ll, n = 10, box = "25.6,35.8,44.9,42.2") => fetch(`https://photon.komoot.io/api/?limit=${n}&bbox=${box}&lat=${ll[0]}&lon=${ll[1]}&location_bias_scale=0.25&q=${encodeURIComponent(q)}`).then((r) => r.ok ? r.json() : null).then((j) => (j?.features || []).map(hukF).filter((f) => (f.properties?.countrycode || "").toUpperCase() === "TR").map((f) => pNorm(f))).catch(() => []);
+  const photon = (q, ll, n = 10, box = "25.6,35.8,44.9,42.2") => nvTF(`https://photon.komoot.io/api/?limit=${n}&bbox=${box}&lat=${ll[0]}&lon=${ll[1]}&location_bias_scale=0.25&q=${encodeURIComponent(q)}`).then((r) => r.ok ? r.json() : null).then((j) => (j?.features || []).map(hukF).filter((f) => (f.properties?.countrycode || "").toUpperCase() === "TR").map((f) => pNorm(f))).catch(() => []);
   const placeSearch = (raw) => { const my = ++pq; if (raw.length < 3) return; { const f0 = fold(raw); if (/hukuk/.test(f0) && /haci ?bayram|a?hbv|besevler/.test(f0)) raw = "gazi hukuk"; }
     const c0 = map ? map.getCenter() : null; let ll = c0 ? [c0.lat, c0.lng] : ILLL[city] || [39.93, 32.86], cityHit = null;
     const W = raw.split(/\s+/).filter((w) => { const f = fold(w.replace(/['’].*$/, "")).trim(); const c = CITIES.find((c) => fold(c.name) === f); if (c && !cityHit) { cityHit = c; return false; } return true; });
@@ -693,8 +695,10 @@ function viewHarita(city, Q = {}) {
     // bizim yer verimiz de haritanın ve ilin çevresinde), hiçbir anlamlı sözcüğü tutmayan sonuç gösterilmez; tam tutan yoksa en çok sözcüğü tutan yakın yerler gelir.
     const cc = cityHit && ILLL[cityHit.id] ? ILLL[cityHit.id] : ILLL[city] || ll, bx = (c, d) => `${(c[1] - d * 1.3).toFixed(3)},${(c[0] - d).toFixed(3)},${(c[1] + d * 1.3).toFixed(3)},${(c[0] + d).toFixed(3)}`, BOX = bx(cityHit ? cc : ll, cityHit ? .75 : .6);
     const wsig = (w) => !GEN.has(w) && w.length > 2; const lastW = [...sig].reverse().find(wsig) || "";
-    setTimeout(async () => { if (my !== pq) return;
+    setTimeout(async () => { if (my !== pq) return; try {
       const locP = Promise.all([...new Set([ll, cc].map((c) => c.map((v) => v.toFixed(1)).join(",")))].map((k) => yvAll(k.split(",").map(Number), .1).catch(() => []))).then((A) => A.flat().filter((y) => y && y[0]).map((y) => ({ n: hukName(y[0], y[1], y[2]), s: "Mekân", ll: [y[1], y[2]], loc: 1 })));
+      // kendi yer verimizde tam tutan varsa dış aramayı beklemeden hemen göster (09.12.2026)
+      locP.then((A) => { if (my !== pq || res.hidden || !$("#hm0", res)) return; const F1 = A.filter((x) => full(x.n)).sort((u, v) => km(ll, u.ll) - km(ll, v.ll)).slice(0, 6); if (F1.length) { F1.forEach((z) => { z.s = `Mekân · ${km(ll, z.ll) < 1 ? Math.round(km(ll, z.ll) * 1000) + " m" : km(ll, z.ll).toFixed(1).replace(".", ",") + " km"}`; }); draw(F1, true, q); } }).catch(() => {});
       const [L0, L1, A0, LC0, AD] = await Promise.all([photon(q, ll, 12, BOX), core && core !== q ? photon(core, ll, 8, BOX) : [], key.length && key.length < sig.length ? photon(key.join(" "), ll, 4, BOX) : [], locP, adrFind(q, ll, cc).catch(() => [])]); if (my !== pq || res.hidden) return; const LC = [...AD, ...LC0];
       let P0 = [...L0, ...L1]; if (!P0.some((x) => full(x.n)) && !LC.some((x) => full(nm(x)))) { const T = await photon(q, cc, 8); if (my !== pq || res.hidden) return; P0 = [...P0, ...T.filter((x) => full(x.n))]; }
       const hit = (n) => { const f = fold(n); return sig.filter((w) => wsig(w) && f.includes(w)).length; };
@@ -712,7 +716,7 @@ function viewHarita(city, Q = {}) {
       pickAt = area[0]?.ll || (cityHit && ILLL[cityHit.id]) || ll;
       draw([...L.filter((x) => full(nm(x))), ...area, ...L.filter((x) => !full(nm(x)))].slice(0, 8), exact, q);
       if (!exact && autoDeep) $("[data-qd]", res)?.click(); autoDeep = false;
-    }, 300);
+    } catch (e) { if (my === pq && !res.hidden) draw([], false, q); try { window.nvHata?.(e); } catch {} } }, 300);
     const draw = (R, exact, q) => { const box = $("#hmpl", res); if (!box) return; $("#hm0", res)?.remove();
       // tam eşleşme yoksa en üstte: "haritaya ekle" (iğneyi kendin tam yerine koyarsın, hep haritada kalır)
       const ADD = (exact ? "" : `<button type="button" class="hm-add" data-qa>${favIc(q)}<span><b>“${esc(q)}”i haritaya ekle</b><small>İğneyi tam yerine koy, hep haritada kalsın</small></span><svg class="chv" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`);
@@ -724,7 +728,7 @@ function viewHarita(city, Q = {}) {
       $("[data-qd]", box)?.addEventListener("click", yok, { once: true });
       $("[data-qd]", box)?.addEventListener("click", (ev) => { const bt = ev.currentTarget; bt.querySelector("small").textContent = "Aranıyor…"; haptic(4);
         const c = map ? map.getCenter() : { lat: 39.93, lng: 32.86 };
-        fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&countrycodes=tr&accept-language=tr&limit=8&viewbox=${c.lng - .7},${c.lat + .5},${c.lng + .7},${c.lat - .5}&q=${encodeURIComponent(raw)}`).then((r) => r.ok ? r.json() : []).then((j) => {
+        nvTF(`https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&countrycodes=tr&accept-language=tr&limit=8&viewbox=${c.lng - .7},${c.lat + .5},${c.lng + .7},${c.lat - .5}&q=${encodeURIComponent(raw)}`).then((r) => r.ok ? r.json() : []).then((j) => {
           const N2 = (j || []).map((f) => pNorm(f, "n")).filter((x) => x.n && !R.some((y) => km(y.ll, x.ll) < .05));
           if (!N2.length) { bt.querySelector("b").textContent = "OpenStreetMap'te başka sonuç yok"; bt.querySelector("small").textContent = "En üstten “haritaya ekle” ile kendin işaretleyebilirsin"; bt.disabled = true; return; }
           const A = [...N2, ...R], ex = A.some((x) => full(x.n)); draw([...A.filter((x) => full(x.n)), ...A.filter((x) => !full(x.n))].slice(0, 10), ex, q); snd.sel?.(); }).catch(() => { bt.querySelector("small").textContent = "Şu an aranamadı, tekrar dene"; }); });
