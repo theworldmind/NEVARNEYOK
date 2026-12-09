@@ -1,7 +1,7 @@
 // Hukuk fakülteleri keşfi (09.12.2026, kullanıcı: "kaç üniversiteyi yapabiliriz; temel isteğim tüm hukuk fakülteleri").
 // Her üniversite için hukuk fakültesinin sitesini bulur, etkinlik/duyuru sayfasını arar, tarihleri sayar.
 // Yalnızca günlüğe ve out/hukuk-kesif.json'a yazar; depoya bir şey kaydetmez. robots.txt'e uyulur (fetchText), bot koruması aşılmaz.
-import { fetchText } from "./lib/net.mjs";
+import { fetchText, getPage, closeBrowser } from "./lib/net.mjs";
 import { mkdir, writeFile } from "node:fs/promises";
 
 // [üniversite, il, alan adı, (isteğe bağlı) fakülte sitesi]
@@ -96,28 +96,37 @@ function dates(t) {
   return out.filter((d) => !isNaN(d));
 }
 const abs = (h, base) => { try { return new URL(h.replace(/&amp;/g, "&"), base).href; } catch { return null; } };
+const RENDER = !!process.env.RENDER, TAKVIM = /akademik.?takvim|academic.?calendar|akademiktakvim/i;
 const EV = /etkinlik|event|takvim|calendar|seminer|konferans|söyleşi|soylesi|sempozyum/i, NEWS = /duyuru|haber|announcement|news/i;
 
 async function one([ad, il, dom, site]) {
-  const cands = site ? [site] : [`https://hukuk.${dom}/`, `https://law.${dom}/`, `https://www.${dom}/hukuk`, `https://${dom}/hukuk`];
+  const cands = site ? [site] : [`https://hukuk.${dom}/`, `https://www.hukuk.${dom}/`, `https://law.${dom}/`, `https://www.${dom}/hukuk`, `https://${dom}/hukuk`, `https://www.${dom}/tr/hukuk`, `https://www.${dom}/hukuk-fakultesi`, `https://hukukfakultesi.${dom}/`];
   let home = null, robots = false;
+  const okH = (r) => r && r.status === 200 && /hukuk fak|faculty of law|law school|hukuk/i.test(txt(r.text || r.html || "").slice(0, 20000));
   for (const u of cands) {
     const r = await fetchText(u, { timeout: 15000, retries: 0 });
     if (r.robots) robots = true;
-    if (r.status === 200 && r.text.length > 2000 && /hukuk|law/i.test(r.text)) { home = r; break; }
+    if (okH(r) && r.text.length > 2000) { home = r; break; }
+    if (r.status === 200 && r.text.length < 6000 && RENDER) { const g = await getPage(u, { render: true, scrolls: 1, waitMs: 2000, timeout: 30000 }).catch(() => null); if (g && okH(g)) { home = { status: 200, text: g.html || g.text, url: g.url || u }; break; } }
   }
+  // fakülte sitesi bulunamazsa üniversitenin ana sayfasından "hukuk" bağlantısı
+  if (!home) { const r = await fetchText(`https://www.${dom}/`, { timeout: 15000, retries: 0 }); if (r.robots) robots = true;
+    const l = r.status === 200 ? [...r.text.matchAll(/<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,160}?)<\/a>/gi)].map((m) => [abs(m[1], r.url), txt(m[2])]).find(([u, t]) => u && /hukuk/i.test(t + " " + u)) : null;
+    if (l) { const r2 = await fetchText(l[0], { timeout: 15000, retries: 0 }); if (okH(r2)) home = r2; } }
   if (!home) return { ad, il, dom, durum: robots ? "robots-kapali" : "fakulte-sitesi-yok" };
   const hrefs = [...home.text.matchAll(/<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]{0,200}?)<\/a>/gi)].map((m) => [abs(m[1], home.url), txt(m[2]).trim()]).filter((x) => x[0] && x[0].startsWith("http"));
-  const evL = [...new Set(hrefs.filter(([u, t]) => EV.test(u) || EV.test(t)).map((x) => x[0]))].slice(0, 3);
-  const nwL = [...new Set(hrefs.filter(([u, t]) => NEWS.test(u) || NEWS.test(t)).map((x) => x[0]))].slice(0, 2);
+  const evL = [...new Set(hrefs.filter(([u, t]) => (EV.test(u) || EV.test(t)) && !TAKVIM.test(u + " " + t)).map((x) => x[0]))].slice(0, 3);
+  const nwL = [...new Set(hrefs.filter(([u, t]) => (NEWS.test(u) || NEWS.test(t)) && !TAKVIM.test(u + " " + t)).map((x) => x[0]))].slice(0, 2);
+  // üniversitenin genel etkinlik sayfası (hukuk etkinlikleri orada da duyurulur)
+  const genL = [`https://www.${dom}/etkinlikler`, `https://www.${dom}/tr/etkinlikler`, `https://www.${dom}/etkinlik`];
   const res = { ad, il, dom, site: home.url, durum: "etkinlik-sayfasi-yok", sayfa: null, gelecek: 0, son60: 0, ornek: [] };
-  for (const u of [...evL, ...nwL, home.url]) {
+  for (const u of [...evL, ...nwL, home.url, ...genL]) {
     const r = u === home.url ? home : await fetchText(u, { timeout: 15000, retries: 0 });
     if (r.status !== 200) continue;
-    const t = txt(r.text), D = dates(t);
+    const t = txt(r.text), D = dates(t); if (genL.includes(u) && !/hukuk/i.test(t)) continue;
     const fut = D.filter((d) => d >= today && d - today < 200 * 864e5).length, rec = D.filter((d) => d < today && today - d < 60 * 864e5).length;
     if (fut + rec > res.gelecek + res.son60) {
-      Object.assign(res, { sayfa: r.url, gelecek: fut, son60: rec, tur: EV.test(u) ? "etkinlik" : u === home.url ? "ana-sayfa" : "duyuru",
+      Object.assign(res, { sayfa: r.url, gelecek: fut, son60: rec, tur: genL.includes(u) ? "universite-geneli" : EV.test(u) ? "etkinlik" : u === home.url ? "ana-sayfa" : "duyuru",
         jsonld: /"@type"\s*:\s*"(Event|EducationEvent)"/.test(r.text), ics: /\.ics\b|webcal:/i.test(r.text), rss: /application\/rss\+xml/i.test(r.text),
         ornek: [...t.matchAll(/(?:seminer|konferans|söyleşi|panel|sempozyum|çalıştay|calistay|yuvarlak masa|etkinli[ğk])[^.]{0,90}/gi)].map((m) => m[0].trim()).slice(0, 3) });
     }
@@ -134,4 +143,5 @@ await Promise.all(Array.from({ length: 8 }, async () => { while (Q.length) { con
 const say = {}; for (const r of out) say[r.durum] = (say[r.durum] || 0) + 1;
 console.log("\nÖZET:", JSON.stringify(say), "toplam", out.length);
 for (const k of Object.keys(say)) console.log(`\n## ${k} (${say[k]})\n` + out.filter((r) => r.durum === k).map((r) => `${r.ad} · ${r.il}`).join("\n"));
-await mkdir("out", { recursive: true }); await writeFile("out/hukuk-kesif.json", JSON.stringify(out, null, 1));
+await closeBrowser(); await mkdir("out", { recursive: true }); await writeFile("out/hukuk-kesif.json", JSON.stringify(out, null, 1));
+process.exit(0);

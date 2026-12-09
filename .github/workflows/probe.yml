@@ -53,6 +53,7 @@ jobs:
       - name: Hukuk fakülteleri (keşif)
         if: github.event.inputs.hukuk == 'true'
         working-directory: scraper
+        env: { RENDER: "1" }
         run: node hukuk-kesif.mjs
       - name: Kapsam denetimi (deneme)
         if: github.event.inputs.denetim == 'true'
