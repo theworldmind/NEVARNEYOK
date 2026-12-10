@@ -18,7 +18,7 @@ const T0 = Date.now(), BUDGET = (+process.env.DK || 40) * 60e3;
 const TZ = "Europe/Istanbul";
 const todayS = new Intl.DateTimeFormat("sv-SE", { timeZone: TZ }).format(new Date());
 const addD = (s, n) => { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
-const LO = addD(todayS, -45), HI = addD(todayS, 200);
+const LO = addD(todayS, -45), HI = addD(todayS, 150);
 
 /* ---------- metin yardımcıları ---------- */
 const ENT = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">", rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", ndash: "–", mdash: "—", hellip: "…", ccedil: "ç", Ccedil: "Ç", ouml: "ö", Ouml: "Ö", uuml: "ü", Uuml: "Ü" };
@@ -35,8 +35,8 @@ const NOT = /s[ıi]nav|final|b[üu]t[üu]nleme|vize |mazeret|ders program|ders k
 const LAW = /hukuk|tahkim|dava|yarg[ıi]|anayasa|ceza|mahkeme|avukat|baro|h[âa]kim|savc[ıi]|kanun|mevzuat|s[öo]zle[şs]me|uyu[şs]mazl[ıi]k|insan haklar|medeni|bor[çc]lar|icra|iflas|vergi|ki[şs]isel veri|kvkk|arabulucu|noter|adalet|kurgusal|moot|telif|fikri m[üu]lkiyet|rekabet|t[üu]ketici|sosyal g[üu]venlik|aihm|demokrasi|hukuk[çc]u|law|legal|justice|court|rights|arbitration|constitution|ma[ğg]dur|su[çc]|vatanda[şs]l[ıi]k|m[üu]nazara/i;
 const cleanT = (t) => String(t || "").replace(/^\s*\d{1,2}[./ ](?:\d{1,2}|[a-zçğıöşü]+)[./ ]\d{4}\s*[-–|:]?\s*/i, "").replace(/\s*(devam[ıi]n[ıi] oku|detayl[ıi] bilgi|devam[ıi]|read more|daha fazla)\s*[›»>…]*\s*$/i, "").replace(/\s+/g, " ").trim();
 const GEN = /^(?:etkinlik\S*|ge[çc]mi[şs]|g[üu]ncel|t[üu]m|duyuru\S*|haber\S*|konferans\S*|kongre\S*|sempozyum\S*|semin[eé]r\S*|panel\S*|s[öo]yle[şs]i\S*|[çc]al[ıi][şs]tay\S*|ve|ile|[\/,&|·-]|fak[üu]lte\S*|hukuk|events?|news|ak[ıi][şs]|takvim\S*)$/i;
-const isEv = (t) => { t = cleanT(t); if (/[<>=;{}]|url\(|%[0-9a-f]{2}|rel=|class=|menu-item/i.test(t)) return false; const W = t.split(" ");
-  return t.length >= 12 && t.length <= 200 && W.length >= 3 && W.length <= 22 && W.filter((w) => !GEN.test(w)).length >= 2 && EVW.test(t) && !NOT.test(t); };
+const isEv = (t) => { t = cleanT(t); const tl = low(t); if (/category archives|program bilgileri|k[üu]lt[üu]r merkezi$|mesaj[ıi]|idari izin|ders(?:i)? kapsam/.test(tl)) return false; if (/[<>=;{}]|url\(|%[0-9a-f]{2}|rel=|class=|menu-item/i.test(t)) return false; const W = t.split(" ");
+  return t.length >= 12 && t.length <= 200 && W.length >= 3 && W.length <= 22 && W.filter((w) => !GEN.test(w)).length >= 2 && EVW.test(tl) && !NOT.test(tl); };
 const TUR = [[/kurgusal duru[şs]ma|moot/i, "Kurgusal duruşma"], [/sempozyum|symposium/i, "Sempozyum"], [/kongre/i, "Kongre"], [/konferans|conference|lecture/i, "Konferans"], [/panel/i, "Panel"], [/s[öo]yle[şs]i|sohbet|talk/i, "Söyleşi"], [/[çc]al[ıi][şs]tay|workshop|at[öo]lye/i, "Çalıştay"], [/yuvarlak masa|tart[ıi][şs]ma/i, "Yuvarlak masa"], [/semin[eé]r|webinar|seminar/i, "Seminer"], [/a[çc][ıi]k ders|e[ğg]itim|sertifika/i, "Eğitim"], [/m[üu]nazara|yar[ıi][şs]ma/i, "Yarışma"], [/kariyer|tan[ıi]t[ıi]m g[üu]n/i, "Kariyer"], [/film|g[öo]sterim/i, "Gösterim"], [/anma/i, "Anma"], [/[şs]enlik|festival/i, "Şenlik"]];
 const turOf = (t) => (TUR.find(([r]) => r.test(t)) || [0, "Etkinlik"])[1];
 
