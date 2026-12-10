@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-09T09:48:50.831Z",
+ "runAt": "2026-12-10T01:21:11.471Z",
  "mode": "full",
- "total": 364,
+ "total": 361,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 354,
-   "prevCount": 353,
+   "count": 353,
+   "prevCount": 354,
    "error": "",
    "notes": [
-    "açık veri: 320 seans, 3 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/bursa: 144 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/bursa: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 324 seans, 2 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/bursa: 142 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/bursa: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/bursa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bursa: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 188,
+   "seconds": 183,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:50.831Z",
-   "okCount": 354
+   "lastOk": "2026-12-10T01:21:11.471Z",
+   "okCount": 353
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bursa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 1298,
-   "failStreak": 25,
+   "seconds": 1307,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:02:34.478Z",
    "okCount": 130
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 30,
-   "prevCount": 29,
+   "count": 26,
+   "prevCount": 30,
    "error": "",
    "notes": [
-    "allevents.in/bursa: 19 bağlantı, 13 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/all: 37 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa: 17 bağlantı, 11 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/all: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/concerts: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/comedy: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/bursa/performances: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/bursa/performances: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/bursa/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 179,
+   "seconds": 199,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:50.831Z",
-   "okCount": 30
+   "lastOk": "2026-12-10T01:21:11.471Z",
+   "okCount": 26
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 2,
+   "count": 1,
    "prevCount": 2,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/bursa: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/bursa: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. HER TELDEN: Ortak Zemin | Bursa Uludağ Üniversitesi Mete Cengiz Kültür Merkezi | Görükle Uludağ Üniversitesi Mete Cengiz Kültür Merkezi, Burs |  | 2026-12-09)"
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:50.831Z",
-   "okCount": 2
+   "lastOk": "2026-12-10T01:21:11.471Z",
+   "okCount": 1
   }
  }
 }

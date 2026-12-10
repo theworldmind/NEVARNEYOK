@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-09T09:54:48.725Z",
+ "runAt": "2026-12-10T01:27:09.578Z",
  "mode": "full",
- "total": 55,
+ "total": 61,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 50,
-   "prevCount": 49,
+   "count": 55,
+   "prevCount": 50,
    "error": "",
    "notes": [
-    "açık veri: 41 seans",
-    "biletinial.com/tr-tr/tiyatro/denizli: 25 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 49 seans",
+    "biletinial.com/tr-tr/tiyatro/denizli: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/denizli: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/denizli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 105,
+   "seconds": 97,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:54:48.725Z",
-   "okCount": 50
+   "lastOk": "2026-12-10T01:27:09.578Z",
+   "okCount": 55
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=denizli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 117,
-   "failStreak": 25,
+   "seconds": 157,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:03:25.976Z",
    "okCount": 49
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -88,9 +88,9 @@
     "allevents.in/denizli/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/denizli/kids: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
+   "seconds": 161,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:54:48.725Z",
+   "lastOk": "2026-12-10T01:27:09.578Z",
    "okCount": 1
   },
   "biletimgo": {
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4,
+   "count": 3,
    "prevCount": 4,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/denizli: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/denizli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Wednesday Edition |  |  |  | 2026-12-09)"
    ],
    "seconds": 15,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:54:48.725Z",
-   "okCount": 4
+   "lastOk": "2026-12-10T01:27:09.578Z",
+   "okCount": 3
   }
  }
 }

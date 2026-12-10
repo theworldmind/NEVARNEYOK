@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-09T09:54:45.611Z",
+ "runAt": "2026-12-10T01:27:20.920Z",
  "mode": "full",
- "total": 65,
+ "total": 63,
  "written": false,
  "sources": {
   "biletinial": {
@@ -23,9 +23,9 @@
     "biletinial.com/tr-tr/festival/canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/canakkale: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 99,
+   "seconds": 98,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:54:45.611Z",
+   "lastOk": "2026-12-10T01:27:20.920Z",
    "okCount": 56
   },
   "radar": {
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 127,
-   "failStreak": 25,
+   "seconds": 202,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:03:17.161Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/canakkale/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/canakkale/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 160,
-   "failStreak": 46,
+   "seconds": 164,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -99,17 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 8,
+   "count": 6,
    "prevCount": 8,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/canakkale: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: etkinlik değil 7 (ör. COWBOY NİGHT |  |  |  | 2027-11-25); geçmiş 1 (ör. Jersey Party - Çanakkale | GAİA Çanakkale |  |  | 2026-12-03)"
+    "www.biletimgo.com/sehir-etkinlikleri/canakkale: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 7 (ör. COWBOY NİGHT |  |  |  | 2027-11-25); geçmiş 2 (ör. Jersey Party - Çanakkale | GAİA Çanakkale |  |  | 2026-12-03)"
    ],
-   "seconds": 30,
+   "seconds": 32,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:54:45.611Z",
-   "okCount": 8
+   "lastOk": "2026-12-10T01:27:20.920Z",
+   "okCount": 6
   }
  }
 }

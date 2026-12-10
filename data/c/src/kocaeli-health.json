@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-09T10:02:29.534Z",
+ "runAt": "2026-12-10T01:34:57.832Z",
  "mode": "full",
- "total": 231,
+ "total": 229,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 220,
-   "prevCount": 211,
+   "count": 218,
+   "prevCount": 220,
    "error": "",
    "notes": [
-    "açık veri: 201 seans, 2 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/kocaeli: 66 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/kocaeli: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 203 seans, 2 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/kocaeli: 71 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/kocaeli: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/kocaeli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kocaeli: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 121,
+   "seconds": 120,
    "failStreak": 0,
-   "lastOk": "2026-12-09T10:02:29.534Z",
-   "okCount": 220
+   "lastOk": "2026-12-10T01:34:57.832Z",
+   "okCount": 218
   },
   "radar": {
    "id": "radar",
@@ -48,7 +48,7 @@
     "www.radarturkiye.com/etkinlikler?genre=4&city=kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
    "seconds": 141,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:17:02.485Z",
    "okCount": 154
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 45,
+   "failStreak": 46,
    "lastOk": null,
    "okCount": null
   },
@@ -73,23 +73,23 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 10,
+   "ok": false,
+   "status": "dustu",
+   "count": 3,
    "prevCount": 10,
    "error": "",
    "notes": [
-    "allevents.in/kocaeli: 6 bağlantı, 4 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/kocaeli/all: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/kocaeli/concerts: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/all: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/concerts: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kocaeli/parties: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kocaeli/comedy: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/kocaeli/performances: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/performances: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kocaeli/workshops: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/kocaeli/kids: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 166,
-   "failStreak": 0,
+   "seconds": 164,
+   "failStreak": 1,
    "lastOk": "2026-12-09T10:02:29.534Z",
    "okCount": 10
   },
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/kocaeli: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 20,
+   "seconds": 18,
    "failStreak": 0,
-   "lastOk": "2026-12-09T10:02:29.534Z",
+   "lastOk": "2026-12-10T01:34:57.832Z",
    "okCount": 7
   }
  }

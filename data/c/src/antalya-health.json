@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-09T09:48:47.953Z",
+ "runAt": "2026-12-10T01:21:36.093Z",
  "mode": "full",
- "total": 553,
+ "total": 566,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 521,
-   "prevCount": 518,
+   "count": 533,
+   "prevCount": 521,
    "error": "",
    "notes": [
-    "açık veri: 447 seans, 19 detay sayfası",
+    "açık veri: 448 seans, 20 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/antalya: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/antalya: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/antalya: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 160,
+   "seconds": 155,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:47.953Z",
-   "okCount": 521
+   "lastOk": "2026-12-10T01:21:36.093Z",
+   "okCount": 533
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 124,
-   "failStreak": 25,
+   "seconds": 143,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:03:15.347Z",
    "okCount": 216
   },
@@ -66,7 +66,7 @@
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:47.953Z",
+   "lastOk": "2026-12-10T01:21:36.093Z",
    "okCount": 3
   },
   "allevents": {
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 31,
-   "prevCount": 33,
+   "count": 34,
+   "prevCount": 31,
    "error": "",
    "notes": [
-    "allevents.in/antalya: 24 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/all: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya: 21 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/all: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/concerts: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/parties: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/parties: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/comedy: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/performances: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/workshops: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/kids: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 177,
+   "seconds": 180,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:47.953Z",
-   "okCount": 31
+   "lastOk": "2026-12-10T01:21:36.093Z",
+   "okCount": 34
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 8,
    "prevCount": 9,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/antalya: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/antalya: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Fake Düğün Parti 2 ( Alanya Ara Pub ) |  |  |  | 2026-12-09)"
    ],
-   "seconds": 23,
+   "seconds": 21,
    "failStreak": 0,
-   "lastOk": "2026-12-09T09:48:47.953Z",
-   "okCount": 9
+   "lastOk": "2026-12-10T01:21:36.093Z",
+   "okCount": 8
   },
   "antalya-bel": {
    "id": "antalya-bel",
@@ -122,8 +123,8 @@
    "notes": [
     "www.antalya.bel.tr/tr/etkinlikler: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 12,
-   "failStreak": 41,
+   "seconds": 14,
+   "failStreak": 42,
    "lastOk": null,
    "okCount": null
   }
