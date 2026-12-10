@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:21:50.782Z",
+ "runAt": "2026-12-10T13:07:53.952Z",
  "mode": "full",
- "total": 4461,
+ "total": 4478,
  "written": true,
  "sources": {
   "sanatcepte": {
@@ -11,15 +11,15 @@
    "ok": true,
    "status": "calisiyor",
    "count": 849,
-   "prevCount": 870,
+   "prevCount": 849,
    "error": "",
    "notes": [
-    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 350 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 351 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
    ],
-   "seconds": 91,
+   "seconds": 81,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:21:50.782Z",
+   "lastOk": "2026-12-10T13:07:53.952Z",
    "okCount": 849
   },
   "akansel": {
@@ -34,9 +34,9 @@
    "notes": [
     "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
    ],
-   "seconds": 10,
+   "seconds": 8,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:21:50.782Z",
+   "lastOk": "2026-12-10T13:07:53.952Z",
    "okCount": 7
   },
   "dob": {
@@ -51,8 +51,8 @@
    "notes": [
     "açık veri okunamadı: apimain.operabale.gov.tr/v1/web/temsil/program/listele?sehir → robots.txt izin vermiyor"
    ],
-   "seconds": 1,
-   "failStreak": 1,
+   "seconds": 2,
+   "failStreak": 2,
    "lastOk": "2026-12-09T09:48:42.360Z",
    "okCount": 197
   },
@@ -62,22 +62,22 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 53,
-   "prevCount": 52,
+   "count": 56,
+   "prevCount": 53,
    "error": "",
    "notes": [
-    "tiyatrolar.com.tr/: 219 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 67 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/: 221 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 66 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "site haritası: 2000 adres",
-    "elenen: geçmiş 376 (ör. Tebdil |  |  |  | 2024-04-23); etkinlik değil 22 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-14)"
+    "elenen: geçmiş 362 (ör. Tebdil |  |  |  | 2024-04-23); etkinlik değil 21 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-14)"
    ],
-   "seconds": 211,
+   "seconds": 207,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:21:50.782Z",
-   "okCount": 53
+   "lastOk": "2026-12-10T13:07:53.952Z",
+   "okCount": 56
   },
   "iticket": {
    "id": "iticket",
@@ -98,8 +98,8 @@
     "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 244,
-   "failStreak": 29,
+   "seconds": 249,
+   "failStreak": 30,
    "lastOk": "2026-11-25T07:06:29.502Z",
    "okCount": null
   },
@@ -109,17 +109,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 6081,
-   "prevCount": 6069,
+   "count": 6116,
+   "prevCount": 6081,
    "error": "",
    "notes": [
-    "açık veri: 3169 seans, 3078 detay sayfası, dizinde 3169 kayıt",
-    "elenen: etkinlik değil 31 (ör. Pizza Bulls Bordo Bandırma - Fenerbahçe Tarfin | Bandırma 17 Eylül Üniversitesi |  | Balıkesir | 2026-12-12); kalite 27 (ör. Claude Code Ve Codex İle Proje Bazlı Yapay Zeka Eğitimi | Online Etkinlikler |  | İstanbul | 2026-12-16); geçmiş 107 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
+    "açık veri: 3187 seans, 3086 detay sayfası, dizinde 3187 kayıt",
+    "elenen: etkinlik değil 31 (ör. Pizza Bulls Bordo Bandırma - Fenerbahçe Tarfin | Bandırma 17 Eylül Üniversitesi |  | Balıkesir | 2026-12-12); kalite 27 (ör. Claude Code Ve Codex İle Proje Bazlı Yapay Zeka Eğitimi | Online Etkinlikler |  | İstanbul | 2026-12-16); geçmiş 92 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
    ],
-   "seconds": 3625,
+   "seconds": 3633,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:21:50.782Z",
-   "okCount": 6081
+   "lastOk": "2026-12-10T13:07:53.952Z",
+   "okCount": 6116
   }
  }
 }

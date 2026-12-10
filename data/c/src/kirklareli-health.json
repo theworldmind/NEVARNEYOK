@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:34:43.628Z",
+ "runAt": "2026-12-10T13:21:18.146Z",
  "mode": "full",
- "total": 21,
+ "total": 38,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 18,
-   "prevCount": 25,
+   "count": 35,
+   "prevCount": 18,
    "error": "",
    "notes": [
-    "açık veri: 13 seans",
+    "açık veri: 30 seans",
     "biletinial.com/tr-tr/tiyatro/kirklareli: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kirklareli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kirklareli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 96,
+   "seconds": 86,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:34:43.628Z",
-   "okCount": 18
+   "lastOk": "2026-12-10T13:21:18.146Z",
+   "okCount": 35
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 896,
-   "failStreak": 26,
+   "seconds": 901,
+   "failStreak": 27,
    "lastOk": "2026-11-26T07:15:58.276Z",
    "okCount": 37
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 47,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/kirklareli/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/kirklareli/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 47,
+   "seconds": 155,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   },
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/kirklareli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 12,
+   "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:34:43.628Z",
+   "lastOk": "2026-12-10T13:21:18.146Z",
    "okCount": 3
   }
  }

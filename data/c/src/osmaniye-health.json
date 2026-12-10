@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:40:30.980Z",
+ "runAt": "2026-12-10T13:27:49.022Z",
  "mode": "full",
- "total": 15,
+ "total": 25,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 15,
-   "prevCount": 17,
+   "count": 25,
+   "prevCount": 15,
    "error": "",
    "notes": [
-    "açık veri: 11 seans",
+    "açık veri: 21 seans",
     "biletinial.com/tr-tr/tiyatro/osmaniye: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/osmaniye: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/osmaniye: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 83,
+   "seconds": 92,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:40:30.980Z",
-   "okCount": 15
+   "lastOk": "2026-12-10T13:27:49.022Z",
+   "okCount": 25
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 152,
-   "failStreak": 25,
+   "seconds": 138,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:22:58.687Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/osmaniye/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/osmaniye: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 6,
-   "failStreak": 46,
+   "seconds": 7,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:45:27.325Z",
+ "runAt": "2026-12-10T13:32:54.437Z",
  "mode": "full",
- "total": 21,
+ "total": 44,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 21,
-   "prevCount": 26,
+   "count": 44,
+   "prevCount": 21,
    "error": "",
    "notes": [
-    "açık veri: 12 seans, 2 detay sayfası",
+    "açık veri: 34 seans, 2 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/sirnak: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/sirnak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/sirnak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 87,
+   "seconds": 95,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:45:27.325Z",
-   "okCount": 21
+   "lastOk": "2026-12-10T13:32:54.437Z",
+   "okCount": 44
   },
   "radar": {
    "id": "radar",
@@ -48,7 +48,7 @@
     "www.radarturkiye.com/etkinlikler?genre=4&city=sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
    "seconds": 155,
-   "failStreak": 25,
+   "failStreak": 26,
    "lastOk": "2026-11-26T07:26:40.818Z",
    "okCount": 6
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 46,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/sirnak/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/sirnak/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 155,
-   "failStreak": 46,
+   "seconds": 157,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 6,
-   "failStreak": 46,
+   "seconds": 7,
+   "failStreak": 47,
    "lastOk": null,
    "okCount": null
   }

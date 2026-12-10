@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:27:48.872Z",
+ "runAt": "2026-12-10T13:14:09.920Z",
  "mode": "full",
- "total": 291,
+ "total": 285,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 259,
-   "prevCount": 254,
+   "count": 253,
+   "prevCount": 259,
    "error": "",
    "notes": [
-    "açık veri: 239 seans",
-    "biletinial.com/tr-tr/tiyatro/eskisehir: 92 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 237 seans",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 93 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/eskisehir: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 127,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:27:48.872Z",
-   "okCount": 259
+   "lastOk": "2026-12-10T13:14:09.920Z",
+   "okCount": 253
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 127,
-   "failStreak": 26,
+   "seconds": 126,
+   "failStreak": 27,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 47,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   },
@@ -75,13 +75,13 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 28,
+   "count": 30,
    "prevCount": 28,
    "error": "",
    "notes": [
-    "allevents.in/eskisehir: 19 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/all: 30 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/concerts: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir: 20 bağlantı, 18 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/all: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/concerts: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/comedy: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/performances: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -90,8 +90,8 @@
    ],
    "seconds": 172,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:27:48.872Z",
-   "okCount": 28
+   "lastOk": "2026-12-10T13:14:09.920Z",
+   "okCount": 30
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -100,15 +100,15 @@
    "ok": true,
    "status": "calisiyor",
    "count": 9,
-   "prevCount": 10,
+   "prevCount": 9,
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/eskisehir: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: başka il (adres/mekân) 1 (ör. Rikhter (Live) @ Kite Ankara | Kite Ankara | Güvenevler Mahallesi Güvenlik Caddesi No: 97 - Çankaya / Ank |  | 2026-12-25); geçmiş 1 (ör. PALMA | 09 Aralık Çarşamba |  |  | 2026-12-09)"
+    "elenen: başka il (adres/mekân) 1 (ör. Rikhter (Live) @ Kite Ankara | Kite Ankara | Güvenevler Mahallesi Güvenlik Caddesi No: 97 - Çankaya / Ank |  | 2026-12-25)"
    ],
    "seconds": 23,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:27:48.872Z",
+   "lastOk": "2026-12-10T13:14:09.920Z",
    "okCount": 9
   },
   "efkm": {
@@ -118,15 +118,14 @@
    "ok": true,
    "status": "calisiyor",
    "count": 10,
-   "prevCount": 11,
+   "prevCount": 10,
    "error": "",
    "notes": [
-    "www.efkm.com.tr/etkinlikler: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. Bir Baba Hamlet | Concierge |  |  | 2026-12-09)"
+    "www.efkm.com.tr/etkinlikler: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 13,
+   "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:27:48.872Z",
+   "lastOk": "2026-12-10T13:14:09.920Z",
    "okCount": 10
   }
  }

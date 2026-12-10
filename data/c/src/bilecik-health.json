@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T01:21:14.712Z",
+ "runAt": "2026-12-10T13:07:59.521Z",
  "mode": "full",
- "total": 3,
+ "total": 7,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 3,
-   "prevCount": 5,
+   "count": 7,
+   "prevCount": 3,
    "error": "",
    "notes": [
-    "açık veri: 2 seans",
+    "açık veri: 6 seans",
     "biletinial.com/tr-tr/tiyatro/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/bilecik: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 84,
    "failStreak": 0,
-   "lastOk": "2026-12-10T01:21:14.712Z",
-   "okCount": 3
+   "lastOk": "2026-12-10T13:07:59.521Z",
+   "okCount": 7
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 130,
-   "failStreak": 26,
+   "seconds": 124,
+   "failStreak": 27,
    "lastOk": "2026-11-26T06:57:35.578Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 47,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/bilecik/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/bilecik/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 158,
-   "failStreak": 47,
+   "seconds": 156,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/bilecik: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 8,
-   "failStreak": 47,
+   "seconds": 5,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   }
