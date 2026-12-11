@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-11T04:18:53.284Z",
+ "runAt": "2026-12-11T13:53:40.182Z",
  "mode": "full",
- "total": 87,
+ "total": 91,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 80,
-   "prevCount": 85,
+   "count": 84,
+   "prevCount": 80,
    "error": "",
    "notes": [
-    "açık veri: 71 seans",
-    "biletinial.com/tr-tr/tiyatro/diyarbakir: 47 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 74 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/diyarbakir: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/diyarbakir: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/diyarbakir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 109,
+   "seconds": 98,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:18:53.284Z",
-   "okCount": 80
+   "lastOk": "2026-12-11T13:53:40.182Z",
+   "okCount": 84
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 157,
-   "failStreak": 27,
+   "seconds": 149,
+   "failStreak": 28,
    "lastOk": "2026-11-26T07:03:31.576Z",
    "okCount": 10
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -73,23 +73,23 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 12,
+   "ok": false,
+   "status": "dustu",
+   "count": 1,
    "prevCount": 12,
    "error": "",
    "notes": [
-    "allevents.in/diyarbakir: 6 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/all: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/concerts: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/parties: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/comedy: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/performances: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/workshops: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/diyarbakir/kids: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/diyarbakir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/all: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/comedy: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/performances: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429",
+    "allevents.in/diyarbakir/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 429"
    ],
-   "seconds": 165,
-   "failStreak": 0,
+   "seconds": 62,
+   "failStreak": 1,
    "lastOk": "2026-12-11T04:18:53.284Z",
    "okCount": 12
   },
@@ -105,9 +105,9 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/diyarbakir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 11,
+   "seconds": 10,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:18:53.284Z",
+   "lastOk": "2026-12-11T13:53:40.182Z",
    "okCount": 1
   }
  }

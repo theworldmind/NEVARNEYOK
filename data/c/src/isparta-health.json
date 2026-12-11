@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-11T04:24:41.440Z",
+ "runAt": "2026-12-11T13:59:10.722Z",
  "mode": "full",
  "total": 43,
  "written": false,
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 43,
-   "prevCount": 33,
+   "count": 41,
+   "prevCount": 43,
    "error": "",
    "notes": [
-    "açık veri: 36 seans",
+    "açık veri: 34 seans",
     "biletinial.com/tr-tr/tiyatro/isparta: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/isparta: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 97,
+   "seconds": 105,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:24:41.440Z",
-   "okCount": 43
+   "lastOk": "2026-12-11T13:59:10.722Z",
+   "okCount": 41
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 411,
-   "failStreak": 28,
+   "seconds": 425,
+   "failStreak": 29,
    "lastOk": "2026-11-26T07:09:45.545Z",
    "okCount": 18
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 49,
+   "failStreak": 50,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 1,
+   "count": 5,
    "prevCount": 1,
    "error": "",
    "notes": [
-    "allevents.in/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/all: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/concerts: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/parties: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/comedy: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/performances: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/all: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/concerts: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/parties: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/comedy: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/performances: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/isparta/workshops: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/isparta/kids: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/isparta/kids: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 160,
+   "seconds": 166,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:24:41.440Z",
-   "okCount": 1
+   "lastOk": "2026-12-11T13:59:10.722Z",
+   "okCount": 5
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -106,8 +106,8 @@
     "www.biletimgo.com/sehir-etkinlikleri/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 1 (ör. NEON PARTİ |  |  |  | 2027-11-25); geçmiş 1 (ör. TECHNO/RAVE PARTY | Beygir Performance Hall (Fatih Mah. 4508/İ No:9) [1] |  |  | 2026-12-09)"
    ],
-   "seconds": 11,
-   "failStreak": 3,
+   "seconds": 12,
+   "failStreak": 4,
    "lastOk": "2026-12-09T10:00:33.395Z",
    "okCount": 1
   }

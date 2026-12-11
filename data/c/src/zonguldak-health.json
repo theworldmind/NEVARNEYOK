@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-11T04:39:11.472Z",
+ "runAt": "2026-12-11T14:17:38.674Z",
  "mode": "full",
  "total": 84,
  "written": true,
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 75,
-   "prevCount": 72,
+   "count": 72,
+   "prevCount": 75,
    "error": "",
    "notes": [
-    "açık veri: 58 seans, 5 detay sayfası",
+    "açık veri: 55 seans, 5 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/zonguldak: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/zonguldak: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/zonguldak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 104,
+   "seconds": 106,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:39:11.472Z",
-   "okCount": 75
+   "lastOk": "2026-12-11T14:17:38.674Z",
+   "okCount": 72
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=zonguldak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 141,
-   "failStreak": 28,
+   "seconds": 140,
+   "failStreak": 29,
    "lastOk": "2026-11-26T07:32:12.593Z",
    "okCount": 8
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 10,
-   "prevCount": 9,
+   "count": 15,
+   "prevCount": 10,
    "error": "",
    "notes": [
-    "allevents.in/zonguldak: 4 bağlantı, 4 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/all: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/concerts: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/parties: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/comedy: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/performances: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/workshops: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/zonguldak/kids: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/zonguldak: 9 bağlantı, 6 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/all: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/concerts: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/parties: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/comedy: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/performances: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/workshops: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/zonguldak/kids: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 164,
+   "seconds": 166,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:39:11.472Z",
-   "okCount": 10
+   "lastOk": "2026-12-11T14:17:38.674Z",
+   "okCount": 15
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -107,7 +107,7 @@
    ],
    "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-11T04:39:11.472Z",
+   "lastOk": "2026-12-11T14:17:38.674Z",
    "okCount": 3
   }
  }
