@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T13:07:57.595Z",
+ "runAt": "2026-12-11T04:13:11.559Z",
  "mode": "full",
- "total": 23,
+ "total": 40,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 23,
-   "prevCount": 24,
+   "count": 40,
+   "prevCount": 23,
    "error": "",
    "notes": [
-    "açık veri: 20 seans",
+    "açık veri: 37 seans",
     "biletinial.com/tr-tr/tiyatro/agri: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/agri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/agri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/agri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/agri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 88,
+   "seconds": 83,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:07:57.595Z",
-   "okCount": 23
+   "lastOk": "2026-12-11T04:13:11.559Z",
+   "okCount": 40
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=agri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=agri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 137,
-   "failStreak": 27,
+   "seconds": 139,
+   "failStreak": 28,
    "lastOk": "2026-11-26T07:02:31.757Z",
    "okCount": 1
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/agri/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 156,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/agri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 8,
-   "failStreak": 48,
+   "seconds": 5,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   }

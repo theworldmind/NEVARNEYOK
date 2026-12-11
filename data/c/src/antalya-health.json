@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T13:08:03.074Z",
+ "runAt": "2026-12-11T04:13:10.362Z",
  "mode": "full",
- "total": 570,
+ "total": 558,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 534,
-   "prevCount": 533,
+   "count": 519,
+   "prevCount": 534,
    "error": "",
    "notes": [
-    "açık veri: 445 seans, 20 detay sayfası",
+    "açık veri: 436 seans, 18 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/antalya: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/antalya: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/antalya: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 158,
+   "seconds": 156,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:08:03.074Z",
-   "okCount": 534
+   "lastOk": "2026-12-11T04:13:10.362Z",
+   "okCount": 519
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 130,
-   "failStreak": 27,
+   "seconds": 114,
+   "failStreak": 28,
    "lastOk": "2026-11-26T07:03:15.347Z",
    "okCount": 216
   },
@@ -56,16 +56,16 @@
    "id": "bugece",
    "name": "BUGECE",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 3,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
    "prevCount": 3,
    "error": "",
    "notes": [
-    "açık veri: 3 seans"
+    "açık veri: 0 seans"
    ],
-   "seconds": 2,
-   "failStreak": 0,
+   "seconds": 1,
+   "failStreak": 1,
    "lastOk": "2026-12-10T13:08:03.074Z",
    "okCount": 3
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 36,
-   "prevCount": 34,
+   "count": 32,
+   "prevCount": 36,
    "error": "",
    "notes": [
-    "allevents.in/antalya: 22 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/all: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/concerts: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya: 20 bağlantı, 17 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/all: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/concerts: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/parties: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/comedy: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/performances: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/comedy: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/performances: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/antalya/workshops: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/antalya/kids: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 178,
+   "seconds": 176,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:08:03.074Z",
-   "okCount": 36
+   "lastOk": "2026-12-11T04:13:10.362Z",
+   "okCount": 32
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,16 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
-   "prevCount": 8,
+   "count": 10,
+   "prevCount": 9,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/antalya: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/antalya: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 22,
+   "seconds": 23,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:08:03.074Z",
-   "okCount": 9
+   "lastOk": "2026-12-11T04:13:10.362Z",
+   "okCount": 10
   },
   "antalya-bel": {
    "id": "antalya-bel",
@@ -122,8 +122,8 @@
    "notes": [
     "www.antalya.bel.tr/tr/etkinlikler: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 13,
-   "failStreak": 43,
+   "seconds": 14,
+   "failStreak": 44,
    "lastOk": null,
    "okCount": null
   }

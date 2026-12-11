@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-10T13:21:18.146Z",
+ "runAt": "2026-12-11T04:25:49.176Z",
  "mode": "full",
- "total": 38,
+ "total": 39,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 35,
-   "prevCount": 18,
+   "count": 37,
+   "prevCount": 35,
    "error": "",
    "notes": [
-    "açık veri: 30 seans",
+    "açık veri: 32 seans",
     "biletinial.com/tr-tr/tiyatro/kirklareli: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kirklareli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -25,8 +25,8 @@
    ],
    "seconds": 86,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:21:18.146Z",
-   "okCount": 35
+   "lastOk": "2026-12-11T04:25:49.176Z",
+   "okCount": 37
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kirklareli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 901,
-   "failStreak": 27,
+   "seconds": 927,
+   "failStreak": 28,
    "lastOk": "2026-11-26T07:15:58.276Z",
    "okCount": 37
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/kirklareli/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 155,
-   "failStreak": 48,
+   "failStreak": 49,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 3,
+   "count": 2,
    "prevCount": 3,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/kirklareli: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/kirklareli: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Diva Parti - KLÜ |  |  |  | 2026-12-10)"
    ],
-   "seconds": 10,
+   "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-10T13:21:18.146Z",
-   "okCount": 3
+   "lastOk": "2026-12-11T04:25:49.176Z",
+   "okCount": 2
   }
  }
 }
