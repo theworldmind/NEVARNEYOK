@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:55:40.739Z",
+ "updated": "2026-12-12T06:21:36.304Z",
  "notes": [
   "trt: 1 aday",
   "aa: 1 aday",
@@ -10,7 +10,7 @@
   "sabah: 2 aday",
   "cumhuriyet: 13 aday",
   "sozcu: 0 aday",
-  "aa-guncel: 1 aday",
+  "aa-guncel: 0 aday",
   "trt-turkiye: 0 aday",
   "trt-gundem: 0 aday",
   "haberturk-gundem: 0 aday",
@@ -23,13 +23,13 @@
   "dha: 404",
   "ntv-sanat: 301",
   "ntv-turkiye: 0 aday",
-  "cnnturk-kultur: 3 aday",
+  "cnnturk-kultur: 2 aday",
   "cnnturk-turkiye: 0 aday",
   "milliyet-kultur: 404",
   "milliyet-gundem: 0 aday",
   "yenisafak-kultur: 0 aday",
   "t24-kultur: 403",
-  "birgun: 0 aday",
+  "birgun: 3 aday",
   "duvar: 403",
   "karar: 410",
   "star: 0 aday",
@@ -78,12 +78,12 @@
   "kayserianadoluhaber: 403",
   "olaygazetesi: fetch failed",
   "samsunhaber: 0 aday",
-  "takagazete: 1 aday",
+  "takagazete: 0 aday",
   "mersinhaber: 0 aday",
   "hataygazetesi: fetch failed",
   "denizlihaber: 403",
   "muglahaber: 1 aday",
-  "bodrumhaber: 0 aday",
+  "bodrumhaber: 2 aday",
   "pusulahaber: 403",
   "diyarbakirsoz: 0 aday",
   "vanhaber: fetch failed",
@@ -139,23 +139,6 @@
    "seen": "2026-11-25T13:15:31.981Z"
   },
   {
-   "id": "gaziantep-sahinbeyde-sifir-atik-festivali-gaziantep",
-   "city": "gaziantep",
-   "title": "Gaziantep Şahinbey'de Sıfır Atık Festivali",
-   "cat": "festival",
-   "venue": "",
-   "days": [
-    "2026-12-11"
-   ],
-   "until": "",
-   "from": "",
-   "t": "",
-   "img": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/871238/org/871238.webp",
-   "site": "Mersin Haber",
-   "url": "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-sifir-atik-festivali-7-11-aralik-tarihleri-arasinda-gerceklestiriliyor/871238",
-   "seen": "2026-12-08T14:43:23.030Z"
-  },
-  {
    "id": "21-uluslararasi-isci-filmleri-festivali-balikesir",
    "city": "balikesir",
    "title": "21. Uluslararası İşçi Filmleri Festivali",
@@ -200,7 +183,6 @@
    "cat": "sinema",
    "venue": "Amasya Saraydüzü Kışla Binası Milli Mücadele Müzesi",
    "days": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13"
    ],
@@ -271,6 +253,23 @@
    "seen": "2026-12-05T12:20:07.038Z"
   },
   {
+   "id": "long-play-muzik-filmleri-festivali-istanbul",
+   "city": "istanbul",
+   "title": "Long Play Müzik Filmleri Festivali",
+   "cat": "festival",
+   "venue": "",
+   "days": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "until": "",
+   "from": "",
+   "t": "",
+   "site": "BirGün",
+   "url": "https://www.birgun.net/haber/long-play-muzik-filmleri-festivali-basliyor-751573",
+   "seen": "2026-12-12T06:21:36.304Z"
+  },
+  {
    "id": "bodrumda-cocuk-edebiyati-gunleri-mugla",
    "city": "mugla",
    "title": "Bodrum’da Çocuk Edebiyatı Günleri",
@@ -307,7 +306,6 @@
    "cat": "sinema",
    "venue": "",
    "days": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13"
    ],
@@ -324,9 +322,11 @@
    "city": "mugla",
    "title": "Uluslararası Muğla Cam Festivali",
    "cat": "festival",
-   "venue": "",
+   "venue": "Türkan Saylan Çağdaş Yaşam Merkezi",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "until": "",
    "from": "",
@@ -694,28 +694,12 @@
    "seen": "2026-11-21T13:51:03.731Z"
   },
   {
-   "id": "tipografi-festivali-eskisehir",
-   "city": "eskisehir",
-   "title": "Tipografi Festivali",
-   "cat": "festival",
-   "venue": "Tipografi Festivali GSF Dekanlık Konferans Salonun",
-   "days": [],
-   "until": "2026-12-11",
-   "from": "",
-   "t": "",
-   "img": "https://foto.haberler.com/haber/2026/11/17/eskisehir-de-18-anadolu-kaligrafi-ve-tipograf-20434899_amp.jpg",
-   "site": "Haberler.com",
-   "url": "https://www.haberler.com/kultur-sanat/eskisehir-de-18-anadolu-kaligrafi-ve-tipografi-20434899-haberi/",
-   "seen": "2026-11-18T13:17:39.473Z"
-  },
-  {
    "id": "agri-dagi-efsanesi-agri",
    "city": "istanbul",
    "title": "Ağrı Dağı Efsanesi",
    "cat": "tiyatro",
    "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
    "days": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14"
@@ -805,23 +789,6 @@
    "site": "AA",
    "url": "https://www.aa.com.tr/tr/kultur/olumsuz-ask-anlatisi-leyla-ile-mecnun-istanbul-devlet-tiyatrolari-sahnesinde-seyirciyle-bulusacak/4145028",
    "seen": "2026-12-02T11:34:45.765Z"
-  },
-  {
-   "id": "ipekyolu-konseri-istanbul",
-   "city": "istanbul",
-   "title": "İpekyolu Konseri",
-   "cat": "konser",
-   "venue": "AKM Türk Telekom Opera Salonu",
-   "days": [
-    "2026-12-11"
-   ],
-   "until": "",
-   "from": "",
-   "t": "",
-   "img": "https://image.cnnturk.com/i/cnnturk/75/1200x675/6b0ae3f74e094da32235d077.jpg",
-   "site": "CNN Türk",
-   "url": "https://www.cnnturk.com/video/kultur-sanat/muzik/ipekyolu-konseri-icin-biletler-satista-dunyaca-unlu-piyanist-lang-lang-2-aralikta-akmde-3499156",
-   "seen": "2026-12-11T06:24:00.608Z"
   },
   {
    "id": "akil-kari-degil-istanbul",
@@ -978,39 +945,6 @@
    "site": "Haberler.com",
    "url": "https://www.haberler.com/guncel/hayat-agaci-sergisi-akm-de-dokuz-sanatcinin-20510810-haberi/",
    "seen": "2026-12-11T19:55:40.739Z"
-  },
-  {
-   "id": "kul-ve-tuz-antalya",
-   "city": "antalya",
-   "title": "Kül ve Tuz",
-   "cat": "konser",
-   "venue": "",
-   "days": [
-    "2026-12-11"
-   ],
-   "until": "",
-   "from": "",
-   "t": "20:00",
-   "site": "BirGün",
-   "url": "https://www.birgun.net/haber/altin-portakal-odullu-kul-ve-tuz-belgeseli-11-aralik-ta-ilk-kez-izleyiciyle-bulusacak-750628",
-   "seen": "2026-12-07T13:55:34.980Z"
-  },
-  {
-   "id": "kul-ve-tuz-istanbul",
-   "city": "istanbul",
-   "title": "Kül ve Tuz",
-   "cat": "konser",
-   "venue": "",
-   "days": [
-    "2026-12-11"
-   ],
-   "until": "",
-   "from": "",
-   "t": "",
-   "img": "https://media.cumhuriyet.com.tr/Archive/44f8a857-c543-4a84-b84d-03c6d312e7f4.jpg",
-   "site": "Cumhuriyet",
-   "url": "https://www.cumhuriyet.com.tr/kultur-sanat/altin-portakal-odullu-kul-ve-tuz-belgeseli-11-aralik-ta-ilk-kez-istanbul-da-izleyiciyle-bulusacak-2563082",
-   "seen": "2026-12-08T14:43:23.030Z"
   },
   {
    "id": "yan-yana-ankara",
