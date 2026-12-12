@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-11T14:11:01.209Z",
+ "runAt": "2026-12-12T04:22:09.533Z",
  "mode": "full",
- "total": 147,
+ "total": 143,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 133,
-   "prevCount": 131,
+   "count": 131,
+   "prevCount": 133,
    "error": "",
    "notes": [
-    "açık veri: 118 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/samsun: 52 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/samsun: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 117 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/samsun: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/samsun: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/samsun: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/samsun: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 120,
+   "seconds": 111,
    "failStreak": 0,
-   "lastOk": "2026-12-11T14:11:01.209Z",
-   "okCount": 133
+   "lastOk": "2026-12-12T04:22:09.533Z",
+   "okCount": 131
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=samsun: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 146,
-   "failStreak": 29,
+   "seconds": 147,
+   "failStreak": 30,
    "lastOk": "2026-11-26T07:25:16.616Z",
    "okCount": 14
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 14,
-   "prevCount": 0,
+   "count": 13,
+   "prevCount": 14,
    "error": "",
    "notes": [
     "allevents.in/samsun: 9 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/samsun/all: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/samsun/all: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/samsun/concerts: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/samsun/parties: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/samsun/comedy: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/samsun/parties: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/samsun/comedy: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/samsun/performances: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/samsun/workshops: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/samsun/kids: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/samsun/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/samsun/kids: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 172,
+   "seconds": 171,
    "failStreak": 0,
-   "lastOk": "2026-12-11T14:11:01.209Z",
-   "okCount": 14
+   "lastOk": "2026-12-12T04:22:09.533Z",
+   "okCount": 13
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -104,11 +104,11 @@
    "error": "",
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/samsun: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: etkinlik değil 2 (ör. TURKISH DELIGHT PARTY |  |  |  | 2027-11-25); başka il (adres/mekân) 1 (ör. TURKİSH DELİGHT PARTY | Garage (2) – Körfez |  |  | 2027-11-29); geçmiş 3 (ör. AFTER EXAM - UNIVESITY PARTY |  |  |  | 2026-12-03)"
+    "elenen: etkinlik değil 2 (ör. TURKISH DELIGHT PARTY |  |  |  | 2027-11-25); başka il (adres/mekân) 1 (ör. TURKİSH DELİGHT PARTY | Garage (2) – Körfez |  |  | 2027-11-29); geçmiş 4 (ör. AFTER EXAM - UNIVESITY PARTY |  |  |  | 2026-12-03)"
    ],
-   "seconds": 35,
+   "seconds": 33,
    "failStreak": 0,
-   "lastOk": "2026-12-11T14:11:01.209Z",
+   "lastOk": "2026-12-12T04:22:09.533Z",
    "okCount": 12
   }
  }

@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-11T13:59:28.321Z",
+ "runAt": "2026-12-12T04:11:54.304Z",
  "mode": "full",
- "total": 11,
+ "total": 9,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
-   "prevCount": 6,
+   "count": 9,
+   "prevCount": 11,
    "error": "",
    "notes": [
-    "açık veri: 7 seans",
-    "biletinial.com/tr-tr/tiyatro/kars: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 6 seans",
+    "biletinial.com/tr-tr/tiyatro/kars: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/kars: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/kars: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 83,
+   "seconds": 81,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:59:28.321Z",
-   "okCount": 11
+   "lastOk": "2026-12-12T04:11:54.304Z",
+   "okCount": 9
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 117,
-   "failStreak": 29,
+   "seconds": 148,
+   "failStreak": 30,
    "lastOk": "2026-11-26T07:14:36.573Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 50,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/kars/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/kars/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 156,
-   "failStreak": 50,
+   "seconds": 155,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/kars: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 5,
-   "failStreak": 50,
+   "seconds": 6,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   }

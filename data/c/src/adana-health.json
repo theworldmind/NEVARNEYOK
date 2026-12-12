@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-11T13:47:20.494Z",
+ "runAt": "2026-12-12T03:59:42.406Z",
  "mode": "full",
- "total": 178,
+ "total": 174,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 152,
-   "prevCount": 155,
+   "count": 153,
+   "prevCount": 152,
    "error": "",
    "notes": [
     "açık veri: 135 seans, 3 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/adana: 72 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/adana: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/adana: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/adana: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/adana: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 119,
+   "seconds": 120,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:47:20.494Z",
-   "okCount": 152
+   "lastOk": "2026-12-12T03:59:42.406Z",
+   "okCount": 153
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=adana: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 136,
-   "failStreak": 29,
+   "seconds": 154,
+   "failStreak": 30,
    "lastOk": "2026-11-26T06:57:57.691Z",
    "okCount": 128
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 50,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 48,
-   "prevCount": 37,
+   "count": 61,
+   "prevCount": 48,
    "error": "",
    "notes": [
-    "allevents.in/adana: 18 bağlantı, 16 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/all: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/concerts: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/parties: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/comedy: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/performances: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/workshops: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/adana/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/adana: 19 bağlantı, 15 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/all: 49 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/concerts: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/parties: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/comedy: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/performances: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/workshops: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/adana/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 181,
+   "seconds": 191,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:47:20.494Z",
-   "okCount": 48
+   "lastOk": "2026-12-12T03:59:42.406Z",
+   "okCount": 61
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 2,
+   "count": 1,
    "prevCount": 2,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/adana: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/adana: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Ogün Sanlısoy Adana Konseri |  |  |  | 2026-12-11)"
    ],
-   "seconds": 11,
+   "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:47:20.494Z",
-   "okCount": 2
+   "lastOk": "2026-12-12T03:59:42.406Z",
+   "okCount": 1
   }
  }
 }

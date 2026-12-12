@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-11T13:53:28.410Z",
+ "runAt": "2026-12-12T04:04:57.148Z",
  "mode": "full",
  "total": 63,
  "written": false,
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 57,
-   "prevCount": 58,
+   "count": 55,
+   "prevCount": 57,
    "error": "",
    "notes": [
-    "açık veri: 46 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/canakkale: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/canakkale: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 44 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/canakkale: 37 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/canakkale: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/opera-bale/canakkale: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/canakkale: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 114,
+   "seconds": 98,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:53:28.410Z",
-   "okCount": 57
+   "lastOk": "2026-12-12T04:04:57.148Z",
+   "okCount": 55
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 128,
-   "failStreak": 29,
+   "seconds": 147,
+   "failStreak": 30,
    "lastOk": "2026-11-26T07:03:17.161Z",
    "okCount": 9
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 50,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -73,13 +73,13 @@
    "id": "allevents",
    "name": "AllEvents",
    "kind": "toplayici",
-   "ok": false,
-   "status": "bos",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 3,
    "prevCount": 0,
    "error": "",
    "notes": [
-    "allevents.in/canakkale: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/canakkale: 0 bağlantı, 3 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/canakkale/all: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/canakkale/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/canakkale/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,10 +88,10 @@
     "allevents.in/canakkale/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/canakkale/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 163,
-   "failStreak": 50,
-   "lastOk": null,
-   "okCount": null
+   "seconds": 164,
+   "failStreak": 0,
+   "lastOk": "2026-12-12T04:04:57.148Z",
+   "okCount": 3
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -106,9 +106,9 @@
     "www.biletimgo.com/sehir-etkinlikleri/canakkale: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "elenen: etkinlik değil 7 (ör. COWBOY NİGHT |  |  |  | 2027-11-25); geçmiş 2 (ör. Jersey Party - Çanakkale | GAİA Çanakkale |  |  | 2026-12-03)"
    ],
-   "seconds": 30,
+   "seconds": 26,
    "failStreak": 0,
-   "lastOk": "2026-12-11T13:53:28.410Z",
+   "lastOk": "2026-12-12T04:04:57.148Z",
    "okCount": 5
   }
  }
