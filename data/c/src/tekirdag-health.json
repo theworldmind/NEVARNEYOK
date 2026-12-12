@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T04:23:32.149Z",
+ "runAt": "2026-12-12T14:10:29.668Z",
  "mode": "full",
- "total": 173,
+ "total": 165,
  "written": false,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 170,
-   "prevCount": 167,
+   "count": 159,
+   "prevCount": 170,
    "error": "",
    "notes": [
-    "açık veri: 127 seans, 13 detay sayfası",
+    "açık veri: 123 seans, 10 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/tekirdag: 57 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/tekirdag: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/tekirdag: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 127,
+   "seconds": 122,
    "failStreak": 0,
-   "lastOk": "2026-12-12T04:23:32.149Z",
-   "okCount": 170
+   "lastOk": "2026-12-12T14:10:29.668Z",
+   "okCount": 159
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 616,
-   "failStreak": 30,
+   "seconds": 811,
+   "failStreak": 31,
    "lastOk": "2026-11-26T07:27:08.454Z",
    "okCount": 47
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 50,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -81,15 +81,15 @@
    "notes": [
     "allevents.in/tekirdag: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tekirdag/all: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "liste açılmadı: https://allevents.in/tekirdag/concerts (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/concerts\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://allevents.in/tekirdag/parties (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/parties\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://allevents.in/tekirdag/comedy (page.goto: net::ERR_ADDRESS_UNREACHABLE at https://allevents.in/tekirdag/comedy\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/comedy\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://allevents.in/tekirdag/performances (page.goto: net::ERR_ADDRESS_UNREACHABLE at https://allevents.in/tekirdag/performances\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/performances\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://allevents.in/tekirdag/workshops (page.goto: net::ERR_ADDRESS_UNREACHABLE at https://allevents.in/tekirdag/workshops\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/workshops\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://allevents.in/tekirdag/kids (page.goto: net::ERR_ADDRESS_UNREACHABLE at https://allevents.in/tekirdag/kids\nCall log:\n  - navigating to \"https://allevents.in/tekirdag/kids\", waiting until \"domcontentloaded\"\n)"
+    "allevents.in/tekirdag/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tekirdag/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tekirdag/comedy: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tekirdag/performances: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tekirdag/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tekirdag/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 143,
-   "failStreak": 50,
+   "seconds": 163,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -97,18 +97,18 @@
    "id": "biletimgo",
    "name": "biletimGO",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4,
    "prevCount": 3,
    "error": "",
    "notes": [
-    "liste açılmadı: https://www.biletimgo.com/sehir-etkinlikleri/tekirdag (page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.biletimgo.com/sehir-etkinlikleri/tekirdag\nCall log:\n  - navigating to \"https://www.biletimgo.com/sehir-etkinlikleri/tekirdag\", waiting until \"domcontentloaded\"\n)"
+    "www.biletimgo.com/sehir-etkinlikleri/tekirdag: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 53,
-   "failStreak": 1,
-   "lastOk": "2026-12-11T14:12:08.363Z",
-   "okCount": 3
+   "seconds": 13,
+   "failStreak": 0,
+   "lastOk": "2026-12-12T14:10:29.668Z",
+   "okCount": 4
   }
  }
 }

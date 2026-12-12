@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-12T04:23:08.977Z",
+ "runAt": "2026-12-12T14:10:41.328Z",
  "mode": "full",
  "total": 40,
  "written": true,
@@ -8,23 +8,23 @@
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 41,
-   "prevCount": 43,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 41,
    "error": "",
    "notes": [
-    "açık veri: 35 seans, 1 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/sirnak: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/sirnak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/sirnak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/sirnak: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: sirnak",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/sirnak\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/sirnak (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/sirnak\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/sirnak\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 81,
-   "failStreak": 0,
+   "seconds": 549,
+   "failStreak": 1,
    "lastOk": "2026-12-12T04:23:08.977Z",
    "okCount": 41
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 122,
-   "failStreak": 29,
+   "seconds": 147,
+   "failStreak": 30,
    "lastOk": "2026-11-26T07:26:40.818Z",
    "okCount": 6
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 50,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -88,8 +88,8 @@
     "allevents.in/sirnak/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
     "allevents.in/sirnak/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
-   "seconds": 154,
-   "failStreak": 50,
+   "seconds": 156,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   },
@@ -105,8 +105,8 @@
    "notes": [
     "www.biletimgo.com/sehir-etkinlikleri/sirnak: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 5,
-   "failStreak": 50,
+   "seconds": 6,
+   "failStreak": 51,
    "lastOk": null,
    "okCount": null
   }

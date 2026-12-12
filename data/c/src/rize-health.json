@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T04:20:22.469Z",
+ "runAt": "2026-12-12T14:09:04.767Z",
  "mode": "full",
- "total": 62,
+ "total": 59,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 54,
-   "prevCount": 52,
+   "count": 51,
+   "prevCount": 54,
    "error": "",
    "notes": [
-    "açık veri: 48 seans",
+    "açık veri: 45 seans",
     "biletinial.com/tr-tr/tiyatro/rize: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/rize: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/rize: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 101,
+   "seconds": 82,
    "failStreak": 0,
-   "lastOk": "2026-12-12T04:20:22.469Z",
-   "okCount": 54
+   "lastOk": "2026-12-12T14:09:04.767Z",
+   "okCount": 51
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=rize: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 113,
-   "failStreak": 30,
+   "seconds": 162,
+   "failStreak": 31,
    "lastOk": "2026-11-26T07:23:28.552Z",
    "okCount": 42
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 51,
+   "failStreak": 52,
    "lastOk": null,
    "okCount": null
   },
@@ -89,7 +89,7 @@
     "allevents.in/rize/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
    ],
    "seconds": 155,
-   "failStreak": 51,
+   "failStreak": 52,
    "lastOk": null,
    "okCount": null
   },
@@ -103,11 +103,12 @@
    "prevCount": 6,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/rize: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/rize: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. HARİKA DOSTLAR MASAL GEZEGENİ - Fındıklı |  |  |  | 2026-12-12)"
    ],
-   "seconds": 17,
+   "seconds": 16,
    "failStreak": 0,
-   "lastOk": "2026-12-12T04:20:22.469Z",
+   "lastOk": "2026-12-12T14:09:04.767Z",
    "okCount": 6
   }
  }

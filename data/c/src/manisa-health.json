@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T04:17:17.002Z",
+ "runAt": "2026-12-12T14:03:45.820Z",
  "mode": "full",
- "total": 109,
+ "total": 104,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,11 +10,11 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 106,
-   "prevCount": 105,
+   "count": 102,
+   "prevCount": 106,
    "error": "",
    "notes": [
-    "açık veri: 93 seans, 3 detay sayfası",
+    "açık veri: 91 seans, 2 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/manisa: 33 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/manisa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/manisa: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 91,
+   "seconds": 100,
    "failStreak": 0,
-   "lastOk": "2026-12-12T04:17:17.002Z",
-   "okCount": 106
+   "lastOk": "2026-12-12T14:03:45.820Z",
+   "okCount": 102
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=manisa: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 155,
-   "failStreak": 30,
+   "seconds": 115,
+   "failStreak": 31,
    "lastOk": "2026-11-26T07:19:35.344Z",
    "okCount": 25
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 51,
+   "failStreak": 52,
    "lastOk": null,
    "okCount": null
   },
@@ -79,7 +79,7 @@
    "prevCount": 0,
    "error": "",
    "notes": [
-    "allevents.in/manisa: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/manisa: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/manisa/all: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/manisa/concerts: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/manisa/parties: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -88,8 +88,8 @@
     "allevents.in/manisa/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/manisa/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 165,
-   "failStreak": 51,
+   "seconds": 168,
+   "failStreak": 52,
    "lastOk": null,
    "okCount": null
   },
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4,
+   "count": 3,
    "prevCount": 4,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/manisa: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/manisa: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Haydi Oynayalım |  |  |  | 2026-12-12)"
    ],
-   "seconds": 14,
+   "seconds": 13,
    "failStreak": 0,
-   "lastOk": "2026-12-12T04:17:17.002Z",
-   "okCount": 4
+   "lastOk": "2026-12-12T14:03:45.820Z",
+   "okCount": 3
   }
  }
 }
