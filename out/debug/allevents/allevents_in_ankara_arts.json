@@ -1,0 +1,942 @@
+[
+ {
+  "url": "https://allevents.in/api/index.php/categorization/profile_tags/type=json?static=true",
+  "sample": "{\"item\":[{\"id\":\"1\",\"slug\":\"conference\",\"type\":\"format\",\"name\":\"Conference or Convention\",\"search_pattern\":\"convention,\\\"Summit !Lake\\\", \\\"!(zoom|web) conference\\\", konference,Konferenz, conferencia, konverents,konferenssi,konferencia,conferenza, konferencija, conferentie, konferanse,konferencja, conferinta, konferencie, konferens, konferans\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"2\",\"slug\":\"concert\",\"type\":\"format\",\"name\":\"Concert\",\"search_pattern\":\"concert,koncert,Konzert,concierto,kontsert,konsertti,concerto,koncertas,konsert,konser\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"3\",\"slug\":\"seminar\",\"type\":\"format\",\"name\":\"Seminar or Talk\",\"search_pattern\":\"seminar,\\\"live talk\\\",\\\"talk show\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"4\",\"slug\":\"expo\",\"type\":\"format\",\"name\":\"Tradeshow, Consumer Show or Expo\",\"search_pattern\":\"\\\"trade fair\\\", \\\"tech fair\\\", \\\"trade show\\\", expo,\\\"jewellery show\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"5\",\"slug\":\"festival\",\"type\":\"format\",\"name\":\"Festival or Fair\",\"search_pattern\":\"festival,fiesta,carnival,litfest, \\\"book fair\\\"\",\"negative_search_pattern\":\"\\\"job fair\\\", \\\"career fair\\\",\\\"hiring fair\\\",\\\"jobs fair\\\",\\\"hiring fairs\\\", \\\"to be fair\\\",\\\"make it fair\\\"\",\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"6\",\"slug\":\"performance\",\"type\":\"format\",\"name\":\"Performance or Live Show\",\"search_pattern\":\"drama, \\\"live concert\\\", performer, performing,\\\"live night\\\",\\\"karaoke night\\\", theatre, \\\"stand-up\\\",\\\"stand up comedy\\\",\\\"live music\\\",\\\"ft NEAR/8 music\\\",\\\"fashion show\\\",\\\"open mic\\\",\\\"live NEAR/5 show\\\",\\\"standup comedy\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"7\",\"slug\":\"screening\",\"type\":\"format\",\"name\":\"Screening\",\"search_pattern\":\"screening, \\\"live stream\\\", \\\"live streaming\\\", \\\"live screen\\\",\\\"viewing party\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"8\",\"slug\":\"gala\",\"type\":\"format\",\"name\":\"Gala or Dinner\",\"search_pattern\":\"gala, \\\"gala NEAR/3 award\\\",\\\"gala event\\\",\\\"de gala\\\",\\\"gala NEAR/3 concert\\\",(valentine|valentines) dinner,\\\"special dinner\\\",\\\"valentine NEAR/10 dinner\\\",\\\"ceremony NEAR/5 dinner\\\",dinner\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"9\",\"slug\":\"workshop\",\"type\":\"format\",\"name\":\"Class, Training, or Workshop\",\"search_pattern\":\"workshop, webinar, training, class,\\\"Free NEAR/2 Session\\\",course\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"10\",\"slug\":\"networking\",\"type\":\"format\",\"name\":\"Meeting or Networking Event\",\"search_pattern\":\"networking,meetup, \\\"meet-up\\\",\\\"meeting\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"12\",\"slug\":\"rally\",\"type\":\"format\",\"name\":\"Rally\",\"search_pattern\":\"rally,\\\"bike rally\\\",\\\"#place rally\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"13\",\"slug\":\"competition\",\"type\":\"format\",\"name\":\"Tournament or Competition\",\"search_pattern\":\"tournament,competition,championship,\\\"world cup\\\",\\\"#Adjective competition\\\",\\\"#Adjective tournament\\\",\\\"team NEAR/6 wins\\\",\\\"Quiz Night\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"14\",\"slug\":\"race\",\"type\":\"format\",\"name\":\"Race or Endurance Event\",\"search_pattern\":\"race,marathon, triathlon,\\\"marathons\\\",\\\"marathon\\\",\\\"5k run\\\",\\\"10k run\\\",\\\"charity run\\\",\\\"triathlon\\\",\\\"cyclothon\\\",\\\"virtual run\\\",\\\"virtual NEAR/3 running\\\"\",\"negative_search_pattern\":null,\"display_in_listing\":\"1\",\"params\":{},\"tag_display\":null},{\"id\":\"15\",\"slug\":\"tour\",\"type\":\"format\",\"name\":\"Tours & Walks\",\"search_pattern\":\"tour,walk,\\\"walking\\\",\\\" walking to"
+ },
+ {
+  "url": "https://allevents.in/api/index.php/categorization/tags/type=json?static=true",
+  "sample": "{\"item\":[{\"tag_text\":\"Business\",\"tag_slug\":\"business\",\"category_name\":\"Business\",\"tag_query\":\"Entrepreneur| \\\"business model\\\"| \\\"venture capital\\\"| \\\"business development\\\"| \\\"business plan\\\"|  \\\"small business owners\\\"| \\\"business networking\\\"| \\\"business network\\\"| \\\"tech fair\\\"| \\\"trade show\\\"| expo| forum| summit|  \\\"venture finance\\\"| negocio| affaires| Afaceri| foretag|\\\"trading\\\"|\\\"own business\\\"|\\\"stock market\\\"|\\\"market strategies\\\"|\\\"panel discussion\\\"|\\\"start up\\\"|\\\"startup\\\"|\\\"jewellery show\\\"|\\\"financial management\\\"|\\\"cyber security\\\"|Conclave|\\\"Strategic Business\\\"|\\\"Business Meet\\\"|\\\"marketing strategy\\\"|(!(\\\"web conference\\\"|\\\"web conferencing\\\") conference)\",\"tag_type\":\"category\"},{\"tag_text\":\"Concerts\",\"tag_slug\":\"concerts\",\"category_name\":\"Concerts\",\"tag_query\":\"concert|koncert|Konzert|concierto|kontsert|konsertti|concerto|koncertas|konsert|konser\",\"tag_type\":\"format\"},{\"tag_text\":\"Parties\",\"tag_slug\":\"parties\",\"category_name\":\"Parties\",\"tag_query\":\"!(\\\"third party\\\"|\\\"any party\\\"|\\\"both party\\\") party| disco| nightlife| \\\"pub night\\\"| MASQUERADE|\\\"bar night\\\"|\\\"pub crawl\\\"|\\\"bar crawl\\\"\",\"tag_type\":\"format\"},{\"tag_text\":\"Performances\",\"tag_slug\":\"performances\",\"category_name\":\"Performances\",\"tag_query\":\"drama| \\\"live concert\\\"| performer| performing|\\\"Live Night\\\"|\\\"karaoke night\\\"\",\"tag_type\":\"format\"},{\"tag_text\":\"Sports\",\"tag_slug\":\"sports\",\"category_name\":\"Sports\",\"tag_query\":\"sport| cricket| football| hockey| tournament| championship| rugby|superbowl| nba| Archery| Athletics| Badminton| Boxing| Slalom| Canoe| \\\"sprint race\\\" |Cycling| BMX| \\\"sky Diving\\\"|\\\"ice Diving\\\"|\\\"cliff Diving\\\"| Equestrian| Fencing| Golf| Gymnastics| Handball| Hockey| Judo| Pentathlon| Rowing| Rugby| Shooting| Swimming| Tennis| Taekwondo| Trampoline|Triathlon|Volleyball| Polo| Weightlifting| Wrestling| Skiing| Biathlon| Bobsleigh| Curling| SkatingLuge| Snowboard| Marathon| \\\"Horse Racing\\\"| race|softball|\\\"Cuernos Chuecos\\\"\",\"tag_type\":\"category\"},{\"tag_text\":\"Festivals\",\"tag_slug\":\"festivals\",\"category_name\":\"Festivals\",\"tag_query\":\"\\\"festivals\\\"|\\\"fest\\\"|\\\"festival\\\"|\\\"annual NEAR/4 (fair|fest|festival)\\\"\",\"tag_type\":\"category\"},{\"tag_text\":\"Workshops\",\"tag_slug\":\"workshops\",\"category_name\":\"Workshops\",\"tag_query\":\"workshop| seminar| webinar| training| class|Course\",\"tag_type\":\"format\"},{\"tag_text\":\"Meetups\",\"tag_slug\":\"meetups\",\"category_name\":\"Meetups\",\"tag_query\":\"meetup| \\\"meet & greet\\\"| \\\"club meeting\\\"|\\\"meeting\\\"\",\"tag_type\":\"format\"},{\"tag_text\":\"Music\",\"tag_slug\":\"music\",\"category_name\":\"Music\",\"tag_query\":\"cello| \\\"music industry\\\"| \\\"music festival\\\"| \\\"music scene\\\"| \\\"classical music\\\"| \\\"grammy award\\\"| lyrics| piano| casio| vocalist| concert| choir| band| orchestra| violin| guitar| jazz| \\\"hard rock metal\\\"| keyboard| musician| singer| concertina| \\\"live music\\\"| \\\"music class\\\"| guitar|\\\"musicians\\\"|\\\"live night\\\"|\\\"karaoke night\\\"|karaoke|\\\"song NEAR/12 vocals\\\"| MASQUERADE|\\\"(pop|rock) songs\\\"|\\\"live music\\\"|\\\"Musica en vivo\\\"|\\\"sounds NEAR/5 (electro|house|indie|melodies|jazz|pop|deep|boogie)\\\"|\\\"Music Rhymes\\\"|\\\"Drum N Bass\\\"|\\\"Drum & Bass\\\"\",\"tag_type\":\"category\"},{\"tag_text\":\"Exhibitions\",\"tag_slug\":\"exhibitions\",\"category_name\":\"Exhibitions\",\"tag_query\":\"Exhibition| \\\"tech fair\\\"| \\\"trade show\\\"| expo|\\\"jewellery show\\\"|\\\"Bridal Show\\\"\",\"tag_type\":\"format\"},{\"tag_text\":\"IT\",\"tag_slug\":\"it\",\"category_name\":\"IT\",\"tag_query\":\"hackathon| \\\"Information Technology\\\"| \\\"technical festival\\\"| infotech| techfest| codejam| coding| \\\"IT expo\\\"| Programming| ieee| computing| aws| java| \\\"open source\\\"| \\\"IT Conference\\\"\",\"tag_type\":\"other\"},{\"tag_text\":\"Valentine's Day\",\"tag_slug\":\"valentines-day\",\"category_name\":\"Valentine's Day\",\"tag_query\":\"\\\"Valentines Day\\\"| Valentines| \\\"prom night\\\"|Valentine| \\\"Valentines Restaurants\\\"| \\\"Valentines Dinner\\\"| valentin| valentinstag| cupid| Valentijn\",\"tag_type\":\"other\"},{\"tag_text\":\"Weekend\",\"tag_slug\":\"this-weekend\",\"category_name\":\"Weekend\",\"tag_query\":\"0\",\"tag_type\":\""
+ },
+ {
+  "url": "https://allevents.in/api/events/list",
+  "sample": "{\"message\":\"\",\"error\":0,\"data\":[{\"event_id\":\"210002699619871\",\"eventname\":\"Mert Demir\",\"eventname_raw\":\"Mert Demir\",\"owner_id\":\"\",\"thumb_url\":\"https://cdn-az.allevents.in/events9/banners/677fd632cdebb0fd447348f52fadc1505939afebd0afdf9b8f35bb264d40ff25-rimg-w400-h400-dcd85828-gmir.jpg?v=1796994246\",\"thumb_url_large\":\"https://cdn-az.allevents.in/events9/banners/677fd632cdebb0fd447348f52fadc1505939afebd0afdf9b8f35bb264d40ff25-rimg-w400-h400-dcd85828-gmir.jpg?v=1796994246\",\"start_time\":\"1798146000\",\"start_time_display\":\"Thu Dec 24 2026 at 09:00 pm\",\"end_time\":\"1798153200\",\"end_time_display\":\"Thu Dec 24 2026 at 11:00 pm\",\"location\":\"Congresium Ankara\",\"location_raw\":\"Congresium Ankara\",\"venue\":{\"street\":\"\",\"city\":\"Ankara\",\"state\":\"AN\",\"country\":\"Turkey\",\"latitude\":\"39.910789\",\"longitude\":\"32.802502\",\"full_address\":\"Congresium Ankara, Ankara, Turkey\"},\"label\":\"Upcoming\",\"featured\":\"0\",\"event_url\":\"https://allevents.in/ankara/mert-demir/210002699619871\",\"share_url\":\"https://allevents.in/ankara/210002699619871\",\"banner_url\":\"https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy81MjVkMzJiYjVlMmU5MDlkZWIxYjE0NTQ2NzU0NGYyZTM5NzFmYWRlZjc0N2NhZWFlZGY0NmI2NDVjZDY2NjJmLXJpbWctdzEwMjQtaDU3Ni1kYzI4MDgwOC1nbWlyLmpwZz92PTE3OTY5OTQyNDY.avif\",\"organizer\":{\"org_id\":\"25378843\",\"name\":\"TheEventScene\"},\"score\":\"76.470001\",\"categories\":[\"Music\"],\"tags\":[],\"formats\":[],\"tickets\":{\"has_tickets\":false,\"ticket_url\":\"\"},\"custom_params\":{\"total_interested_count\":0},\"display_day\":\"24\",\"display_month\":\"Dec\",\"display_end_day\":null,\"app_display_time\":\"Thu, 24 Dec, 2026 - 09:00 PM\",\"display_time_label\":\"Thu, 24 Dec\",\"timezone\":\"+03:00\",\"affiliate_id\":\"21\"},{\"event_id\":\"210003004360844\",\"eventname\":\"Ebru Yaşar\",\"eventname_raw\":\"Ebru Yaşar\",\"owner_id\":\"\",\"thumb_url\":\"https://cdn-az.allevents.in/events2/banners/e363cd86ca9ba0a9048bc3f81c075722d5ba4dde3966d918eb0ecde02080e68b-rimg-w400-h400-dc282828-gmir.jpg?v=1796994008\",\"thumb_url_large\":\"https://cdn-az.allevents.in/events2/banners/e363cd86ca9ba0a9048bc3f81c075722d5ba4dde3966d918eb0ecde02080e68b-rimg-w400-h400-dc282828-gmir.jpg?v=1796994008\",\"start_time\":\"1797624000\",\"start_time_display\":\"Fri Dec 18 2026 at 08:00 pm\",\"end_time\":\"1797631200\",\"end_time_display\":\"Fri Dec 18 2026 at 10:00 pm\",\"location\":\"Günay Restaurant Ankara\",\"location_raw\":\"Günay Restaurant Ankara\",\"venue\":{\"street\":\"\",\"city\":\"Ankara\",\"state\":\"MR\",\"country\":\"Turkey\",\"latitude\":\"32.703651\",\"longitude\":\"6830.000000\",\"full_address\":\"Günay Restaurant Ankara, Ankara, Turkey\"},\"label\":\"Upcoming\",\"featured\":\"0\",\"event_url\":\"https://allevents.in/ankara/ebru-yaşar/210003004360844\",\"share_url\":\"https://allevents.in/ankara/210003004360844\",\"banner_url\":\"https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8wZTU3ZGRjYzdkYjJmZGMxOWFkYTA0N2NjYWQzMGNjYTBkODRjNGQzMWFlNTE0YWVmY2UzMzRkNjlhZTdkNTY5LXJpbWctdzEwMjQtaDU3Ni1kYzI4MjgyOC1nbWlyLmpwZz92PTE3OTY5OTQwMDg.avif\",\"organizer\":{\"org_id\":\"25378843\",\"name\":\"TheEventScene\"},\"score\":\"73.669998\",\"categories\":[\"Music\"],\"tags\":[],\"formats\":[],\"tickets\":{\"has_tickets\":false,\"ticket_url\":\"\"},\"custom_params\":{\"total_interested_count\":0},\"display_day\":\"18\",\"display_month\":\"Dec\",\"display_end_day\":null,\"app_display_time\":\"Fri, 18 Dec, 2026 - 08:00 PM\",\"display_time_label\":\"Fri, 18 Dec\",\"timezone\":\"+03:00\",\"affiliate_id\":\"21\"},{\"event_id\":\"210003206209352\",\"eventname\":\"Cem Adrian\",\"eventname_raw\":\"Cem Adrian\",\"owner_id\":\"\",\"thumb_url\":\"https://cdn-az.allevents.in/events10/banners/eacf000d3723373c5b93058926a23075310157dba125c8ad422e8e9adf669811-rimg-w400-h400-dc180808-gmir.jpg?v=1796994007\",\"thumb_url_large\":\"https://cdn-az.allevents.in/events10/banners/eacf000d3723373c5b93058926a23075310157dba125c8ad422e8e9adf669811-rimg-w400-h400-dc180808-gmir.jpg?v=1796994007\",\"start_time\":\"1797627600\",\"start_time_display\":\"Fri Dec 18 2026 at 09:00 pm\",\"end_time\":\"1797634800\",\"end_time_display\":\"Fri Dec 18 2026 at 11:00 "
+ },
+ {
+  "url": "https://bam.nr-data.net/browser/connect/2/ea025ea6a0?a=339581800&v=1.324.1&s=deadb01b1ac4d75d",
+  "sample": "{\"config\":{\"err\":1,\"ins\":1,\"spa\":1,\"sr\":0,\"srs\":0,\"st\":1,\"sts\":0,\"log\":0,\"logapi\":0},\"app\":{\"agents\":[{\"entityGuid\":\"MzY3MzcyfEJST1dTRVJ8QVBQTElDQVRJT058MzM5NTgyMTA2\"}],\"igp\":\"\",\"nrServerTime\":1797101560019}}"
+ },
+ {
+  "url": "https://api64.ipify.org/?format=json",
+  "sample": "{\"ip\":\"51.8.108.214\"}"
+ },
+ {
+  "url": "https://cdn.adpushup.com/adpushupAdroRules/37646/PLATFORM_ADUNIT_WISE/DESKTOP/rules.json",
+  "sample": "{\"ADP_37646_300X250_0138acfb-bba5-4fb9-863a-0aa44f38d988\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_0138acfb-bba5-4fb9-863a-0aa44f38d988_3\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_0138acfb-bba5-4fb9-863a-0aa44f38d988_4\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_07e83dfd-6699-4b78-a12f-80c3a03caf1c\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_07e83dfd-6699-4b78-a12f-80c3a03caf1c_2\":{\"consecutiveUnfilledTrigger\":2},\"ADP_37646_300X250_150b739f-9812-468b-a820-a881c1d141e9\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_28f271f4-3bc1-4f9d-a9cb-a1040a52c46b\":{\"totalUnfilledTrigger\":2},\"ADP_37646_300X250_28f271f4-3bc1-4f9d-a9cb-a1040a52c46b_1\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_28f271f4-3bc1-4f9d-a9cb-a1040a52c46b_3\":{\"totalUnfilledTrigger\":3},\"ADP_37646_300X250_28f271f4-3bc1-4f9d-a9cb-a1040a52c46b_5\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_28f271f4-3bc1-4f9d-a9cb-a1040a52c46b_6\":{\"totalUnfilledTrigger\":5},\"ADP_37646_300X250_2bfcbc93-0d35-4562-bf31-7963fb106598\":{\"totalUnfilledTrigger\":4},\"ADP_37646_300X250_2bfcbc93-0d35-4562-bf31-7963fb106598_3\":{\"totalUnfilledTrigger\":3},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_10\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_2\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_3\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_4\":{\"totalUnfilledTrigger\":5},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_5\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_6\":{\"consecutiveUnfilledTrigger\":2},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_7\":{\"consecutiveUnfilledTrigger\":2},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_8\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_3a34a8ff-b14c-44cc-bd63-f09cebd9eec9_9\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_10\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_2\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_3\":{\"totalUnfilledTrigger\":5},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_4\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_5\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_6\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_7\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_8\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_6baaff4a-e025-422c-b808-6bb8b825a869_9\":{\"consecutiveUnfilledTrigger\":1},\"ADP_37646_300X250_a9bc5360-62be-4c5f-a707-02b53613b7ab\":{\"totalUnfilledTrigger\":4},\"ADP_37646_300X250_a9bc5360-62be-4c5f-a707-02b53613b7ab_3\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_bd63a09e-3729-40d1-90c9-90b014daa153\":{\"totalUnfilledTrigger\":5},\"ADP_37646_300X250_bd63a09e-3729-40d1-90c9-90b014daa153_1\":{\"totalUnfilledTrigger\":1},\"ADP_37646_300X250_bd63a09e-3729-40d1-90c9-90b014daa153_3\":{\"totalUnfilledTrigger\":3}}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://cdn.jsdelivr.net/gh/prebid/currency-file@1/latest.json?date=20261212",
+  "sample": "{\"generatedAt\":\"2026-12-12T16:00:29.476Z\",\"dataAsOf\":\"2026-12-11T00:00:00.000Z\",\"conversions\":{\"USD\":{\"EUR\":0.9242144177449167,\"USD\":1,\"JPY\":161.20147874306838,\"CZK\":22.638632162661736,\"DKK\":6.908595194085027,\"GBP\":0.7717652495378927,\"HUF\":340.5083179297597,\"PLN\":4.128927911275416,\"RON\":4.943715341959334,\"SEK\":10.423752310536043,\"CHF\":0.859242144177449,\"ISK\":126.43253234750462,\"NOK\":9.913123844731977,\"TRY\":51.20739371534195,\"AUD\":1.5305914972273564,\"BRL\":5.737338262476894,\"CAD\":1.4347504621072087,\"CNY\":6.680591497227356,\"HKD\":7.832809611829943,\"IDR\":18390.89648798521,\"ILS\":3.3211645101663585,\"INR\":92.42513863216266,\"KRW\":1325.4990757855821,\"MXN\":19.90970425138632,\"MYR\":4.173012939001848,\"NZD\":1.8544362292051755,\"PHP\":64.04066543438077,\"SGD\":1.2961182994454714,\"THB\":33.960258780036966,\"ZAR\":17.473012939001848},\"GBP\":{\"EUR\":1.1975330818513863,\"USD\":1.2957307945632,\"JPY\":208.87372013651878,\"CZK\":29.33357283994971,\"DKK\":8.951679540147298,\"GBP\":1,\"HUF\":441.2071133465063,\"PLN\":5.349979043171069,\"RON\":6.40572420813125,\"SEK\":13.50637686366086,\"CHF\":1.1133465061972339,\"ISK\":163.82252559726965,\"NOK\":12.84473983593797,\"TRY\":66.35099694629065,\"AUD\":1.9832345368540807,\"BRL\":7.434045865517035,\"CAD\":1.859050356266092,\"CNY\":8.65624812885456,\"HKD\":10.149212621998684,\"IDR\":23829.650919106643,\"ILS\":4.3033351296329565,\"INR\":119.75809831746604,\"KRW\":1717.4899706604397,\"MXN\":25.79761690916712,\"MYR\":5.407101371175379,\"NZD\":2.4028501287348067,\"PHP\":82.97946230764626,\"SGD\":1.6794203939883843,\"THB\":44.00335309262918,\"ZAR\":22.640320938865937}}}"
+ },
+ {
+  "url": "https://match.adsrvr.org/track/rid?ttd_pid=pubmatic&fmt=json",
+  "sample": "{\"TDID\":\"740a47e5-6e5b-48ce-b47e-85e371e607c0\",\"TDID_LOOKUP\":\"FALSE\",\"TDID_CREATED_AT\":\"2026-12-12T18:52:42\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Fallevents.in%2F&domain=allevents.in&cw=1&lsw=1",
+  "sample": "{\"bundle\":\"41sHsF96ZklZQXd0ajJtNEJUenlFWE15RDQ4b250Smptd2tKd2NzRjJsSkRVV1FqejVCYW5LNDdSbTF4ZnhiSWtQUmVKZlFVeEFabSUyQkdLVjFZZDVubDElMkJBd1Q0aFV1QkFHQnpRVGJ4Z0M0NWVVQSUyRklBNWx0aEFjTDFVY2dldEY0Mkd0Ug\",\"bidId\":\"E7e_aF9PWFBhRG45VUpybFdwUEdSVFhWVjJKSWx0aHg5M1BCR0YwUCUyRm12QmNtR0oyMXZ6VGJZM2lUVnRYeks0VUVHYUYlMkJzNjlUU3N2b1MyS2Z6b2JGNm9OSGclM0QlM0Q\",\"pixels\":[]}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=9.41.0&referrer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tmax=2400",
+  "sample": "{\"status\":\"no_bid\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=12196afb85ad3c6c&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=12420a0aaec3e171&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=1272364e730987b18&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=12301535f50358228&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=1206d662f72a1841&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=126b14e721ef80c28&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=12862927a61572d18&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=122e498adf7f3d25&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=129b601900a6782d&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=12537f1d6e3b04568&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://a.teads.tv/hb/bid-request",
+  "sample": "{\"responses\":[]}"
+ },
+ {
+  "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
+  "sample": "{\"id\":\"f8f9e31a-c9ec-40b1-a09f-51015c7696b0\",\"seatbid\":[],\"cur\":\"USD\",\"nbr\":0,\"ext\":{\"responsetimemillis\":{\"rubicon\":7},\"tmaxrequest\":2000,\"prebid\":{\"auctiontimestamp\":1797101562391}}}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://targeting.unrulymedia.com/unruly_prebid",
+  "sample": "{\"bids\":[]}"
+ },
+ {
+  "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=377566",
+  "sample": "{\"id\":\"3858d9948a506b94\",\"ext\":{\"features\":{\"pbjs_allow_all_eids\":{\"activated\":true},\"pbjs_enable_multiformat\":{\"activated\":true}}}}"
+ },
+ {
+  "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=377566",
+  "sample": "{\"id\":\"3858d9948a506b94\",\"ext\":{\"features\":{\"pbjs_allow_all_eids\":{\"activated\":true},\"pbjs_enable_multiformat\":{\"activated\":true}}}}"
+ },
+ {
+  "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=377566",
+  "sample": "{\"id\":\"3858d9948a506b94\",\"ext\":{\"features\":{\"pbjs_allow_all_eids\":{\"activated\":true},\"pbjs_enable_multiformat\":{\"activated\":true}}}}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://prebid.a-mo.net/a/c",
+  "sample": "{\"r\":{},\"p\":{\"hreq\":[\"https://use3-sync.a-mo.net/isyn?__st=iframe&gdpr=0&us_privacy=1---&_e=TVAxCioqsd1-DJPNARwJtVGWvO4XKfCo77Zm7ZNnuARMoT1xZ6wLDkN-eMnxAUbLcmc1zZhjvnmqlXDK4gWzWSxzGjjH0hDiByQfrLMwIeQw5D4MtEYIqDghDWh0sCrybGfTNifLba5MZk929HxgcURD2Ae3wqubxUtT5T61NYCDPDqKnrRCTHRaS2BMlL7pLtVRSgW0Ak90rdXlPNKX8-R7sxLBP1b4ogrbo2fgsfoECwVew4-cCRKY4o7HwHErEtZ2DXU_0bKzbxH9NbQbxyd7UazmHM1qLmmK0wcfQPxJuev2c0kPMONHVKDSAvc4XfzYx18Yc0NlfKng1dxCknagt2IaCYAz9M-IiAj-IV6aZxZgJg7wW7ZqW7XKrBvMnoc9YklmcafEn6Z1Uhn-xbb1Za9L1VVtRqculS66eHzJhznFfQ5sUBvymQKCuhiNLpPZPT8yegRGgJMEKOh2E9ZWPWQUDapOXMbAbiTuKwCQwiHalMtTeA\",\"https://pixel.rubiconproject.com/exchange/sync.php?p=pbs-adaptmx&gdpr=0&us_privacy=1---\"]},\"x\":\"_e=TVAxCioqsd1-DJPNARwJtVGWvO4XKfCo77Zm7ZNnuARMoT1xZ6wLDkN-eMnxAUbLcmc1zZhjvnmqlXDK4gWzWSxzGjjH0hDiByQfrLMwIeQw5D4MtEYIqDghDWh0sCrybGfTNifLba5MZk929HxgcURD2Ae3wqubxUtT5T61NYCDPDqKnrRCTHRaS2BMlL7pLtVRSgW0Ak90rdXlPNKX8-R7sxLBP1b4ogrbo2fgsfoECwVew4-cCRKY4o7HwHErEtZ2DXU_0bKzbxH9NbQbxyd7UazmHM1qLmmK0wcfQPxJuev2c0kPMONHVKDSAvc4XfzYx18Yc0NlfKng1dxCknagt2IaCYAz9M-IiAj-IV6aZxZgJg7wW7ZqW7XKrBvMnoc9YklmcafEn6Z1Uhn-xbb1Za9L1VVtRqculS66eHzJhznFfQ5sUBvymQKCuhiNLpPZPT8yegRGgJMEKOh2E9ZWPWQUDapOXMbAbiTuKwCQwiHalMtTeA\",\"am\":\"176c5f1a-bcf1-4e0c-ac7c-4917a6494228\"}"
+ },
+ {
+  "url": "https://bid.sparteo.com/auction",
+  "sample": "{\"id\":\"34d7e87f-1755-46e6-bb03-5ff214b8007f\",\"cur\":\"USD\",\"seatbid\":[]}"
+ },
+ {
+  "url": "https://prebid.trustedstack.com/rtb/trustedstack?cid=TSK7RNPG1",
+  "sample": "{\"id\":\"593c309de7c9630d9981d3a71029d3f9\",\"ext\":{\"csUrl\":[{\"type\":\"image\",\"url\":\"https://hb.trustedstack.com//cksync.php?cs=8\"},{\"type\":\"iframe\",\"url\":\"https://hb.trustedstack.com/checksync.php?vsSync=1&cs=8&cv=31&https=1&cid=TSVIQK64Q&prvid=99%2C2130%2C572%2C2118%2C2117%2C2248%2C2115%2C2114%2C533%2C544%2C537%2C548%2C735%2C516%2C517%2C529%2C738&itype=TRUSTED_STACK&purpose1=1&gdprconsent=1&gdpr=0&usp_status=0&usp_consent=1&dn=allevents.in\"}]}}"
+ },
+ {
+  "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=20616&site_id=395944&zone_id=2209384&size_id=15&alt_size_ids=13%2C14%2C19%2C44&rp_schain=1.0,1!adpushup.com,9baa7a7e0082c71c40b2d907fb75f42b,1,,,&eid_pubcid.org=83e0ce91-d8d5-4f4a-a446-b2c420066106%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fallevents.in%2Fankara%2Farts&kw=artsinAnkara%2CartsinAnkaratoday%2CartsinAnkarathisweekend%2CartsinAnkarathisweek%2CartseventsinAnkara%2CartsactivitiesinAnkara%2CthingstodoforartsinAnkara%2CAnkaraarts%2CartsinAnkaraDecember%2CartsinAnkaraJanuary%2CartsinAnkara2026&tg_i.domain=allevents.in&tg_i.page=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tg_i.documentLang=en&tk_flint=pbjs_lite_v9.41.0&l_pb_bid_id=19441d9817768bbd8%3B195f6111fcd61f648%3B196100ab38aa29c3%3B197f326a58e5e26f8%3B198178a76f7372d08%3B199ed3309f2cde59%3B2005954916319c258%3B20165448e97cf22e%3B202e56c9e41453d1%3B203f44f75885e361&p_screen_res=1366x900&rp_secure=1&rp_maxbids=1&m_ch_ua=%22HeadlessChrome%22%7Cv%3D%22153%22%2C%22Not_A%20Brand%22%7Cv%3D%228%22%2C%22Chromium%22%7Cv%3D%22153%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=10&rand=0.38679234407813934",
+  "sample": "{\"status\":\"ok\",\"account_id\":20616,\"site_id\":395944,\"zone_id\":2209384,\"tracking\":\"\",\"inventory\":{\"page\":\"https://allevents.in/ankara/arts\",\"domain\":\"allevents.in\",\"documentLang\":\"en\"},\"ads\":[{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"14f4359c-ef99-4dc0-95e3-66188115d9e7\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"ddc77bc5-2d0d-4f99-9d6d-6f209e14bf6f\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"10\",\"impression_id\":\"1d46954b-38e1-4324-9713-2a6f352e8c8b\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"52412c9d-7351-4dd9-8ba6-9c5f0883b7d5\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"10\",\"impression_id\":\"6efc73d2-6ecb-41a1-a551-6a447f376df5\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"91922865-f58c-44ba-aa9c-02e88f79ad1f\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"46aaa3bf-9b8b-4f05-8c20-72d56720bee6\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"0dd9f071-738e-401d-ae7c-ed6fbef2f06e\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"e3266bc6-f546-4320-9414-faa4ac103ebb\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"772b6bbb-105d-42e6-8394-5c651224a440\"}]}"
+ },
+ {
+  "url": "https://api.id5-sync.com/analytics/711/pbjs",
+  "sample": "{\"sampling\":1,\"ingestUrl\":\"https://analytics.id5-tech.io/v1/events/pbjs/711\",\"additionalCleanupRules\":{\"auctionEnd\":[{\"match\":[[\"adUnits\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"bids\"],[\"*\"],[\"params\",\"ortb2Imp\",\"mediaTypes\",\"sizes\",\"metrics\",\"rtd\",\"nativeParams\",\"nativeOrtbRequest\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"bids\"],[\"*\"],[\"ortb2\"],[\"!user\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"bids\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"!ext\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"bids\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"ext\"],[\"!eids\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"bids\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"ext\"],[\"eids\"],[\"*\"],[\"uids\"],[\"*\"],[\"id\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"refererInfo\",\"metrics\",\"gdprConsent\",\"adUnitsS2SCopy\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"ortb2\"],[\"!user\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"!ext\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"ext\"],[\"!eids\"]],\"apply\":\"erase\"},{\"match\":[[\"bidderRequests\"],[\"*\"],[\"ortb2\"],[\"user\"],[\"ext\"],[\"eids\"],[\"*\"],[\"uids\"],[\"*\"],[\"id\"]],\"apply\":\"erase\"},{\"match\":[[\"noBids\"],[\"*\"],[\"!bidId\"]],\"apply\":\"erase\"},{\"match\":[[\"metrics\"]],\"apply\":\"erase\"},{\"match\":[[\"bidsReceived\"],[\"*\"],[\"meta\",\"metrics\",\"adserverTargeting\"]],\"apply\":\"erase\"}],\"bidWon\":[{\"match\":[[\"meta\",\"metrics\",\"adserverTargeting\",\"pbsWurl\",\"params\"]],\"apply\":\"erase\"}]}}"
+ },
+ {
+  "url": "https://id5-sync.com/api/config/prebid",
+  "sample": "{\"fetchCall\":{\"url\":\"https://id5-sync.com/g/v2/711.json\",\"overrides\":{\"pbExtensions\":{\"bounce\":{\"setCookie\":true}}}},\"extensionsCall\":{\"url\":\"https://lb.eu-1-id5-sync.com/lb/v1\",\"method\":\"GET\"}}"
+ },
+ {
+  "url": "https://web-banner.ads.aps.amazon-adsystem.com/e/dtb/bid",
+  "sample": "{\"requestId\":\"225fc7d5-4f3c-4a4f-8356-956f3170704e\",\"contextual\":{\"cb\":\"3\",\"cmp\":\"https://s.amazon-adsystem.com/iu3?cm3ppd=1&d=dtb-pub&csif=t&gdpr=0&dl=n-EXTE3pb_3lift_n-start_smrt_n-onetag_n-inmobi_rx_n-ConnectAdv2_n-vmg_n-LoopMe_ppt_sovrn_n-adobe3pb_n-acuityads_an-db5_n-rtbhouse_n-nativo_n-index_n-Ogury_n-cadent_pm-db5_pm-db5_n-simpli.fi_bf_n-smaato_cnv_n-MediaNet_n-Beeswax_kg_rbd_n-Rise_pm-db5_n-adman-v2\"}}"
+ },
+ {
+  "url": "https://web-banner.ads.aps.amazon-adsystem.com/e/dtb/bid",
+  "sample": "{\"requestId\":\"1441d999-70e7-458f-99fd-84e997f6dc8e\",\"contextual\":{\"cb\":\"0\",\"cmp\":\"https://s.amazon-adsystem.com/iu3?cm3ppd=1&d=dtb-pub&csif=t&gdpr=0&dl=n-vmg_n-EXTE3pb_kg_n-ConnectAdv2_pm-db5_n-onetag_n-Ogury_pm-db5_smrt_rx_n-Beeswax_n-rtbhouse_ppt_n-MediaNet_n-LoopMe_n-inmobi_3lift_n-simpli.fi_cnv_n-smaato_n-index_n-cadent_n-adobe3pb_rbd_n-acuityads_n-Rise_an-db5_n-nativo_n-start_pm-db5_sovrn_n-adman-v2_bf\"}}"
+ },
+ {
+  "url": "https://web-banner.ads.aps.amazon-adsystem.com/e/dtb/bid",
+  "sample": "{\"requestId\":\"b41f5345-8c8f-4c93-aebe-825cb3d35422\",\"contextual\":{\"cb\":\"1\",\"cmp\":\"https://s.amazon-adsystem.com/iu3?cm3ppd=1&d=dtb-pub&csif=t&gdpr=0&dl=sovrn_rbd_3lift_n-onetag_n-vmg_pm-db5_n-MediaNet_pm-db5_n-adobe3pb_n-Beeswax_n-cadent_n-inmobi_n-smaato_n-nativo_n-Ogury_n-rtbhouse_smrt_n-acuityads_n-LoopMe_bf_rx_n-start_kg_n-adman-v2_n-ConnectAdv2_an-db5_n-index_pm-db5_cnv_n-Rise_n-EXTE3pb_n-simpli.fi_ppt\"}}"
+ },
+ {
+  "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612090101&st=env&sjk=1165621162208151",
+  "sample": "{\"sodar_query_id\":\"-5cda9DFCoLWoPwP3K-i8Ao\",\"injector_basename\":\"sodar2\",\"bg_hash_basename\":\"sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE\",\"bg_binary\":\"utPfsQr0eGy1JDMEbZDLtvrGBQSNnAI5SvbwBRTvDJtc7Lc3brrFOl7ofSXbvBIjK+G7to5L6yleyqwpb0AaKH62TYsKIFnmzShqvnNyuZ9i+i4zzAtetuRnqdK5y5pBIO2ThvhPPMl5Nn3myRwl6SqszXGKT23Z1b6pB1vJEKRbXPpipWaxjRe9I6Qfc42WdKG+wwfqx+j1mILQgJa+HUK1zlCmd28BMtXQNNLBaf+OQcpvElIa352mYmjNYCx0ad6xY2TRx2OT0Re9Fxeu3YWjp79nZtOfNTelozF+iLmjHGGqXSlJCmxXzSsk2I4NzidDoLZYlB1vU2BLUqYij26iWWCg0z7lzMogOBKZtCDB/fvn500iIP7DFleNOfRvL8AmUVm6+Eod7uOL6OeRX514bj6d4di373jomUaPCo3EycXFvMbnjw+E6LwZY1oqdFzNaZdiqkZyzTv+W72ESzS3cXNjdydLNJOZs4CKryyJJdw+BWhv5HDqqohOKxlNXZhohLo2MJ+oTLTt0MKcCsg5aMKuEXIezuPwEVRDbqnx1AR5plQrlxWd+H0F6z0eD8Idd3yQ/LagamrUesGGsxzTQh37XI8n62rOd5suxCeBY1A0WiKRBC7tLEUBoZT1wnGAV5GoqRcMB4DZmCLrZKGr2bN3uHeRCSuPQ0y3bf+RWCxtpRNvILbZLC7T1fxffSIbiGQkPf32mLGs7AGa7dSkq5kHn3cWEU5JqVCbjQuyrWb4bHwfRp143EGRNQbBan/P5PqMfXHA7PWDpkxRuPk3tY3vjhh6px8xmZUrl/7j/NDmxk0ZeV98PKLx7IFM+xp94gv/PeJ205EngLP72LFRo/hiafSbMe9Iisj0Cbh+7SL2SDylFBANv4bi8GHAYRbN+//Gy8Jb6jB2nKMmkM0ULUlFetAsdNragUbi2fkNGGt7lbsUy+wzVFYqXfzSSEe7qLH5NF1j8HmyjQ+NLhelzD9OIGfzCsCO2FzR6GQOFeBBWUwCutS7xuPLqZBF/XBlDBMgIOJt+uCTE21/uc9LaSD+jhlwOS3t5cytR1+AVaZ384h6R11RBv/H85uGOy71aWOCkXKKBVp6c/IslXrTMC7hHrWaDExY83hrOqe8U8sUTfuccBaoeztvD/5nxR7LWEP3KU2sOBtUzrtugCFqCKM1m5nH/lZgD55MXA+mt+crv5n1/hFIttX3tA2qXFhnpyZd1SHvok7scoy+Wjccb05YnplDWLHWb4rpcTcyAJBVdXL0CabqCyRPFV0uIBg9A1s24EEqkmx01d9iSubA9wNgpaCEj3Q95aMWFNdUBfAnFk/ZFEAZqlKH6LCxAoVTwF2n0zGoIbQOylQjv6eRo6w7QXScK6Nmp/1Y9YpTy2VUIX3hspuGk0jH+gTD1tZjMCaZhHsV0Tp3RX0N+5AQ7CxH7mUmRuBXxvv2BWLCeWVJFSXPAvptxF/T6YiP9jy9IRXhIDQqHZ7+6insbpgeNE13bGMgIXPviaCgN1YRcafa3KdQPtvvzSifaJdBTAWEdUBZZB1cMEygpfp4hftVGNIAPBXsmEsUZAQA9fuyKaOtYADbN34FNIVPW6i3itiW/d1QQjHIrHiGsI5Xm8KkLz+Sh9mEw3pdjGyIPHMUh4U90tZx050/jlOCOVbjF4t8raRhGQv070QEDwP51WKAUV0haSNHF/5Eopc5OQHZdvhRucfWRezG9BKdpC08ZT6S8vzUc82uQ7tnUI4rXnMsLhusMcyqX6/Lk5+Uun+FBSqfUPBBQ1rZx53MDRc5nTATphgjO/Cr6KGc/7ar/rs0gC77Kk93f3PXswkHO45HAjXLRVpQyBlw8i2kOU7R6YuOaLHSTrqfOSpocafe4xp24c01qL/pwJEhXR/zdW16CaQcopX9F50T+XqFAVQHLuvM6aubV4B9yEc75Mm/lQgEIQVs93uZc64xKrrpbAJl6mkW6a0YIVTdglxgA3yCfeafVaIaEDhSsY1bfCLHTU2CrCEiI1wavLANyoBskmWKMmgI43lhWRgZj1LXKnBbrY26/wg2ROhTxyHcvRy6RVz1z5qz9VsjBKO6km22Ca1sBygsX4q5jDILlPwr5nfSXjp1DVc/v+3p4D3pkJDnmrkKYTWkmHklqK7CMI7cWCHz/0srMlLh+vf0ppeDryog4lnJTIpV5RhqILe308UJwUItmCuTFhwLRqhBOWAX111AovKawxB5yNzQTVYsF1UIc7t7QpELu6xQUSqI1KB1iB/2sZlSQilW2pu01yl7iwmmXYWAyc61Us6QHMFyoTrpBwvdN4QxunfzqWHi5QxPpyXXCgR3h+qPe+5FykpeHhEWD8Bt8Ke/XLM1lHztEs0Lg8GsO+cr9lWk4pYdx5rhfHdjWR+I2b4nz/efXJjwjhfH9QjrFpqE3BqLIHP+tiRYCWvdmxlFS0/L7TZEkoNUZ5I4IbL/LrO9uIEioiDGlBFkqp4rtGqH1Xh6BcX7XyICKPALXjqt8/d/7uGQ2Yt9Nf7xkai1dE1voerQmv/7gh2bbdtCAIHmtOpVOMdxZ4EfeOLw7Pj7eYCh40UFnydxiPlfoGEgo+Mvj0Yb4j6V+Ki9+IIKBZKB/Vc6URoiVjgKCC2aBxEh5Kq3qVVna+sPk73Sh+U0j3Mj1DhoMcxYvslAm5BcnCmzU8K0IpjWKOkOtp7yjS7D2OKkq2QB4Y55wf5HEFdkRIfvYat4u6nJoH3Ow3qMGS0yUoLOnTsCYvzT3kxyl/1khihXXJKjS9JtEzo7j+BdBQ/O6iXDoO5AcUK7hiD48lWLINHXsQgzFGKHpbyei05TZ4horlJfi1T9qKdYuSCfaECv23rEumTdvZwfz3bi3jO0tsMMFPBUzjbUFH14R2iT4HbkZJqP++xc3Qd0V/2kJZXxavcLHt8RxbR/pJiLAQQB9/1fpCtfp9kljEeFV+StCTx2ERRPFEnxq41i6cjwRH9JmgoHm+f+18RULR8i07FuGeShdN7Qjmo14EJ1IQk1iJ0zh3+wLh+UBIi1nXVnCfNn7BEJznD7XJeVPwRdYAgamU7tqp4ejtJ3zckSMNayTtnutzidx+vvlL73JpCaWqUQI+88DT3nqvyBDhILNhwSi37ZNc0FkRA5ad+U1eXR7qLObYwQS8jb+3jKZClLPMoFnZADUtBghL2BYr4EV1dPkr9W9jZl06ElkFcJy+N8PdEo0B92CejrAoK6rdLkO6w0dfj7qO2NyKLMnsR/fwPcgjPLe8iZNgwidws3oPeGxy/VmV0uJGHG0agONf3uqzeS+lLjcddRpbNKCJeTSFLH11pKMyo/95s0B//FA7j4hxNXQaMDyB7Nbv5JTiQ6WuDCFYG2KvA402vRKPOl1Je0lLuwS3d/wbJDIidAUBrjx/sqIhAcGj/8CPzJhuBOgb8hCwKQRQedQir5Xrs3iZvSxgusZr3IJlmqr0nzsRs4oxtIIkzzrmQ45Qam7nC2hyGAo18QdFbU/Jur9HuLCXOCf7zxXnOqsa8SOB70LJAh+U0MPnXRjTZB1u6tQDLn+Ghvs6JrcGzS9QOMMVGJqn0b8mmQ+/qfevQ+4hR69prpVLOiFWxX77MLmX0C4DjbmQNQa+zPHRBS4KaYzn+7EzIq6UDhwP/oDReSIDfS7q1vFev/hsziwmP+KnFm2ltjfka5TM5Ej4pvcPx8xR0WTy4tXkQOXd84PF4gdYcUDiAg+hsi6G5EoBtln8KjFtim0GvLCOLmuC6j4SsV9Z2WTdcg9YUi1mzJjg0RAyQoIiO67kdk08OEWfvlyv3KuOdgi1hM5MfjBZilTKmxwTGjZ3wRlsQu5BOgHyb/S0/WZ9dEC"
+ },
+ {
+  "url": "https://web-banner.ads.aps.amazon-adsystem.com/e/dtb/bid",
+  "sample": "{\"requestId\":\"6a713b84-4c5b-41cf-8820-6af423ff9c32\",\"contextual\":{\"cb\":\"2\",\"cmp\":\"https://s.amazon-adsystem.com/iu3?cm3ppd=1&d=dtb-pub&csif=t&gdpr=0&dl=n-onetag_n-Ogury_n-index_n-Beeswax_ppt_rx_3lift_rbd_sovrn_pm-db5_n-rtbhouse_n-ConnectAdv2_pm-db5_n-Rise_n-simpli.fi_n-cadent_n-EXTE3pb_n-smaato_n-start_bf_kg_cnv_n-inmobi_pm-db5_n-adman-v2_n-adobe3pb_n-acuityads_n-MediaNet_n-vmg_an-db5_n-nativo_n-LoopMe_smrt\"}}"
+ },
+ {
+  "url": "https://bcp.crwdcntrl.net/6/map?xcid=16589",
+  "sample": "{\"pid\":\"ae222ed6abf0253e26147dc9fd3fcb25\",\"c\":[{\"k\":\"_cc_id\",\"v\":\"ae222ed6abf0253e26147dc9fd3fcb25\",\"e\":23328000}],\"ids\":[{\"i\":\"2dc32981c2ca6c3fd3d3a121e45e185ca02c0d689dc32ed96d988dea8c0a2de0\",\"t\":\"c\",\"c\":\"core\",\"e\":\"1797706363196\"}]}"
+ },
+ {
+  "url": "https://bcp.crwdcntrl.net/6/map?xcid=16576",
+  "sample": "{\"pid\":\"ae222ed6abf0253e26147dc9fd3fcb25\",\"c\":[{\"k\":\"_cc_id\",\"v\":\"ae222ed6abf0253e26147dc9fd3fcb25\",\"e\":23328000}],\"ids\":[{\"i\":\"2dc32981c2ca6c3fd3d3a121e45e185ca02c0d689dc32ed96d988dea8c0a2de0\",\"t\":\"c\",\"c\":\"core\",\"e\":\"1797706363183\"}]}"
+ },
+ {
+  "url": "https://pixel.quantserve.com/cs?a=p-54Nt-1NAaEEe0&gdpr=0&sf2=1&__qcmcs=1",
+  "sample": "{\"partners\":[\"https://idsync.rlcdn.com/380609.gif?gdpr=0&partner_uid=tGrvHrs_uBivO-4b5GrzGeE75kKvP71M5momi1Sj\",\"https://dsum-sec.casalemedia.com/rum?cm_dsp_id=81&gdpr=0&external_user_id=zY5fPsLbCDjW3147nY5DOZjfVmLW2w1sn45qmsg6\",\"https://image2.pubmatic.com/AdServer/Pug?gdpr=0&vcode=bz0yJnR5cGU9MSZjb2RlPTExMTMmdGw9NDMyMDA=&piggybackCookie=WrWO2FXg2d5B5I_dCrWS3w_kh4RB4NyKCLVEtEcT\",\"https://pixel.rubiconproject.com/tap.php?v=4939&nid=1902&gdpr=0&put=Id4O9S6LWfM6jw_wcd4S8nSPB6k6i1ync97F37gW\",\"https://cm.g.doubleclick.net/pixel?gdpr=0&google_nid=B765081F39B1F7&google_push=&google_hm=iW8B2nzUI2n3WR5-OGwURA\"]}"
+ },
+ {
+  "url": "https://gum.criteo.com/sid/json?origin=publishertagids&domain=allevents.in&sn=ChromeSyncframe&so=3&topUrl=allevents.in&bundle=41sHsF96ZklZQXd0ajJtNEJUenlFWE15RDQ4b250Smptd2tKd2NzRjJsSkRVV1FqejVCYW5LNDdSbTF4ZnhiSWtQUmVKZlFVeEFabSUyQkdLVjFZZDVubDElMkJBd1Q0aFV1QkFHQnpRVGJ4Z0M0NWVVQSUyRklBNWx0aEFjTDFVY2dldEY0Mkd0Ug",
+  "sample": "{\"sid\":null,\"removeSid\":false,\"bundle\":\"5bPRKF96ZklZQXd0ajJtNEJUenlFWE15RDQ5TmVjZ2ozNHl1bnJYRkhwbjk5QmZQRmd3JTJCNkhXeWx5VUtWWXlPeUJTQSUyRnp2WGJBWm1iakdDRDVVQ0JBSklIbzhlTGd0bUZhdEduVndUaiUyQmVrUkcxMVcwcVJ1N0Y0bmtETXBIUWN6UXlIQ2U3OFp1QUwlMkZjMHJSYXAzQ0dCWmV3dyUzRCUzRA\",\"info\":\"5jgaDF96ZklZQXd0ajJtNEJUenlFWE15RDQ5TmVjZ2ozNHl1bnJYRkhwbjk5QmZQRmd3JTJCNkhXeWx5VUtWWXlPeUJTQSUyRmVaMmZJYXJNRlRvQ1dSdktEZ1N5dXclM0QlM0Q\",\"optout\":false}"
+ },
+ {
+  "url": "https://proc.ad.cpe.dotomi.com/cvx/client/direct/launcher?version=1.2.1&lid=681",
+  "sample": "{\"tid\":681,\"solution\":[{\"name\":\"publink\",\"src\":\"https://secure.cdn.fastclick.net/js/cnvr-coreid/latest/coreid.min.js\",\"configName\":\"publink_options\",\"config\":{\"pubcid\":{},\"loadAts\":false}}]}"
+ },
+ {
+  "url": "https://id.hadronid.net/v1/hadron.json?_it=amazon&partner_id=777&sync=0&domain=allevents.in&url=https://allevents.in/ankara/arts&v=06",
+  "sample": "{\"base_id\":\"wn1BDWaZ383536313930313636000000\",\"guid\":\"3WSHcGeUQUg\",\"addr\":\"51.8.108.214\",\"domain\":\"allevents.in\",\"debug_info\":{},\"hadron_id\":\"0602t7hj2g59e9b9c979f96979c9c666666sg2swsqy6m6g6i626o60626i6i0000\"}"
+ },
+ {
+  "url": "https://lb.eu-1-id5-sync.com/lb/v1",
+  "sample": "{\"lb\":\"gGCPXQzg91aIygBzxFQqqQ==\",\"ttl\":28800}"
+ },
+ {
+  "url": "https://id5-sync.com/g/v2/711.json",
+  "sample": "{\"signature\":\"ID5_AiyxrqtHFwLGOLUqFaYSiZIML02zxMyjrAtSrvbNZKPXYcOX9FixPne6IX1H0Z4Zqbler-MrU3yCyhyqN63EUJjxPff1h0GtoAQ7Ct1wEw-5R9I6dxgRPZ60e9gFNRS5ducbk032Qn3ia4uaqrBJvl-0smlHpXDI8QFuWRzqGVcpLVXmOaE\",\"created_at\":\"2026-12-12T18:52:43.454583871Z\",\"id5_consent\":true,\"original_uid\":\"ID5*ZO7ekzlBAfego3c5j1tjaMpPMi3eHnc5j1tjaMpPMi3__2sdl_taAQEBCmsdl_sABw-Ia_oTRKGcAO-OPLnynQ\",\"universal_uid\":\"ID5*ZO7ekzlBAfego3c5j1tjaMpPMi3eHnc5j1tjaMpPMi3__2sdl_taAQEBCmsdl_sABw-Ia_oTRKGcAO-OPLnynQ\",\"link_type\":0,\"cascade_needed\":true,\"privacy\":{\"jurisdiction\":\"other\",\"id5_consent\":true},\"ext\":{\"linkType\":0,\"pba\":\"qdkDLpErAPvRtUnzGYRQsy9RuyZfaKp2B+FaoFsGUUKi9M17iLkqFKAIKNYvvjFjunHIBVhiYvLCfYJWhcMdqA==\"},\"ab_testing\":{\"result\":\"normal\"},\"cache_control\":{\"max_age_sec\":7200},\"ids\":{\"id5id\":{\"eid\":{\"source\":\"id5-sync.com\",\"uids\":[{\"id\":\"ID5*ZO7ekzlBAfego3c5j1tjaMpPMi3eHnc5j1tjaMpPMi3__2sdl_taAQEBCmsdl_sABw-Ia_oTRKGcAO-OPLnynQ\",\"atype\":1,\"ext\":{\"linkType\":0,\"pba\":\"qdkDLpErAPvRtUnzGYRQsy9RuyZfaKp2B+FaoFsGUUKi9M17iLkqFKAIKNYvvjFjunHIBVhiYvLCfYJWhcMdqA==\",\"abTestingControlGroup\":false}}]}}},\"tags\":{\"ab\":\"n\",\"id\":\"y\"}}"
+ },
+ {
+  "url": "https://ups.im-apps.net/9001/pid?ref=null&page=https://allevents.in/ankara/arts",
+  "sample": "{\"ppid\":\"2ec55b3c8148fb131416de1e4aaa62f1\",\"uid\":\"b.852891b4b55e7716\",\"vid\":\"01M9NSKBH0C7XJ3N43QCZTZPKV\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=643858068e84af668&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=6475b93657f10cdb8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=648ac2229c74962c8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=6451db6cd07143d8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=649911a4e0ceda908&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=644072393bf220998&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=646f7045e8325e1e8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=642d5b6256f4cdeb8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=650010f3a9dd28268&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
+  "sample": "{\"id\":\"e03f69ff-c7d0-4a25-9f71-800a72697db9\",\"seatbid\":[],\"cur\":\"USD\",\"nbr\":0,\"ext\":{\"responsetimemillis\":{\"rubicon\":4},\"tmaxrequest\":2000,\"prebid\":{\"auctiontimestamp\":1797101562525}}}"
+ },
+ {
+  "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=9.41.0&referrer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tmax=2400",
+  "sample": "{\"status\":\"no_bid\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=6516b5c53a5a969e8&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://a.teads.tv/hb/bid-request",
+  "sample": "{\"responses\":[]}"
+ },
+ {
+  "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=377566",
+  "sample": "{\"id\":\"685e8dbe429d99d8\",\"ext\":{\"features\":{\"pbjs_allow_all_eids\":{\"activated\":true},\"pbjs_enable_multiformat\":{\"activated\":true}}}}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://targeting.unrulymedia.com/unruly_prebid",
+  "sample": "{\"bids\":[]}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://prebid.a-mo.net/a/c",
+  "sample": "{\"r\":{},\"p\":{\"hreq\":[\"https://use3-sync.a-mo.net/isyn?__st=iframe&gdpr=0&us_privacy=1---&_e=TVAxQ0fdkpwzhgHaLRMWUJfJBFgamU0YQpfjFO3Gq8JwrZUZLMraWef2LSanIezB6MlXf0tpVUo3yOSPtvmO7b2gvfUD8dlPmCTd2103E62QindYwJxJY3xmGEmHcaw5qxJUzyNoxYw_HTAqVVPkUBdxWbgiX9ITL6gMqq1QP8AYQgpn7RICctc9Q343__JMbyz9D9VZ0mdB-Us_pLIk8ubJY5AFDNcdy4yq9rSHiTYHRD-KZvUbl4Pa33l7OvNCeIEp-22xL-oHeDGfoR8z8NMdTTEy0dKLQ2c9jrHpsc-wkSCUhfGMJ1dFZa5Ikv-8Iak9tE6Me1G2y0CK-1Q4QR2_JityKwUKeyrMcQVaAjkWHe1Z1qH28jL6mHJzwDtXCzXI1O0HrQBX5NxbM90_0RwotaU-MBwfh99sLXXm9Z4TLE_sNuafXdA6bM-BynsazSAbzKYbbGIH1rFyyfWgeh381Vc_vrxMcj7k6uwHhkYhFrgJXH5ZnA\",\"https://pixel.rubiconproject.com/exchange/sync.php?p=pbs-adaptmx&gdpr=0&us_privacy=1---\"]},\"x\":\"_e=TVAxQ0fdkpwzhgHaLRMWUJfJBFgamU0YQpfjFO3Gq8JwrZUZLMraWef2LSanIezB6MlXf0tpVUo3yOSPtvmO7b2gvfUD8dlPmCTd2103E62QindYwJxJY3xmGEmHcaw5qxJUzyNoxYw_HTAqVVPkUBdxWbgiX9ITL6gMqq1QP8AYQgpn7RICctc9Q343__JMbyz9D9VZ0mdB-Us_pLIk8ubJY5AFDNcdy4yq9rSHiTYHRD-KZvUbl4Pa33l7OvNCeIEp-22xL-oHeDGfoR8z8NMdTTEy0dKLQ2c9jrHpsc-wkSCUhfGMJ1dFZa5Ikv-8Iak9tE6Me1G2y0CK-1Q4QR2_JityKwUKeyrMcQVaAjkWHe1Z1qH28jL6mHJzwDtXCzXI1O0HrQBX5NxbM90_0RwotaU-MBwfh99sLXXm9Z4TLE_sNuafXdA6bM-BynsazSAbzKYbbGIH1rFyyfWgeh381Vc_vrxMcj7k6uwHhkYhFrgJXH5ZnA\",\"am\":\"176c5f1a-bcf1-4e0c-ac7c-4917a6494228\"}"
+ },
+ {
+  "url": "https://bid.sparteo.com/auction",
+  "sample": "{\"id\":\"8ee20208-6852-46f7-8bb6-74d9bf09e069\",\"cur\":\"USD\",\"seatbid\":[]}"
+ },
+ {
+  "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=20616&site_id=395944&zone_id=2209384&size_id=15&alt_size_ids=13%2C14%2C19%2C44&rp_schain=1.0,1!adpushup.com,9baa7a7e0082c71c40b2d907fb75f42b,1,,,&eid_pubcid.org=83e0ce91-d8d5-4f4a-a446-b2c420066106%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fallevents.in%2Fankara%2Farts&kw=artsinAnkara%2CartsinAnkaratoday%2CartsinAnkarathisweekend%2CartsinAnkarathisweek%2CartseventsinAnkara%2CartsactivitiesinAnkara%2CthingstodoforartsinAnkara%2CAnkaraarts%2CartsinAnkaraDecember%2CartsinAnkaraJanuary%2CartsinAnkara2026&tg_i.domain=allevents.in&tg_i.page=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tg_i.documentLang=en&tk_flint=pbjs_lite_v9.41.0&l_pb_bid_id=675e5056d2d9f8c38%3B6768d6853208f7d68%3B6770ed45e7b22aa48%3B6781185cdf410adb%3B679be22b3174b427%3B680ae954bb51aeab8%3B681841c52aa3061f%3B682fb3a6d534e6f98%3B683cc366406c10a08%3B684b7b1a888c85348&p_screen_res=1366x900&rp_secure=1&rp_maxbids=1&m_ch_ua=%22HeadlessChrome%22%7Cv%3D%22153%22%2C%22Not_A%20Brand%22%7Cv%3D%228%22%2C%22Chromium%22%7Cv%3D%22153%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=10&rand=0.5894184439873473",
+  "sample": "{\"status\":\"ok\",\"account_id\":20616,\"site_id\":395944,\"zone_id\":2209384,\"tracking\":\"\",\"inventory\":{\"page\":\"https://allevents.in/ankara/arts\",\"domain\":\"allevents.in\",\"documentLang\":\"en\"},\"ads\":[{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"24f88013-5759-441c-9f54-7aacdf9e084f\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"38af824b-99fe-4dfd-8221-0307d63cdd79\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"eede3f07-e55f-43b7-93b1-80056c8aec2b\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"173e1b60-675e-4d6c-819b-1b4df8377dd3\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"10\",\"impression_id\":\"c53d041c-1067-4624-9c01-77c1d53896cd\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"e2027f63-c5f0-4798-a58c-e5b9fd113944\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"643b3554-85c9-4f1c-b063-f33186467b2b\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"a1e3ea50-e88d-44f7-bbf9-9930e410bc5c\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"02ce3083-de1b-4316-9f34-a1390fb268d6\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"10f3a2f8-7915-488d-9253-7f5bd22948a8\"}]}"
+ },
+ {
+  "url": "https://prebid.trustedstack.com/rtb/trustedstack?cid=TSK7RNPG1",
+  "sample": "{\"id\":\"3688cda227686c3e7d7f631db3f9a74d\",\"ext\":{\"csUrl\":[{\"type\":\"image\",\"url\":\"https://hb.trustedstack.com//cksync.php?cs=8\"},{\"type\":\"iframe\",\"url\":\"https://hb.trustedstack.com/checksync.php?vsSync=1&cs=8&cv=31&https=1&cid=TSVIQK64Q&prvid=99%2C2130%2C572%2C2118%2C2117%2C2248%2C2115%2C2114%2C533%2C544%2C537%2C548%2C735%2C516%2C517%2C529%2C738&itype=TRUSTED_STACK&purpose1=1&gdprconsent=1&gdpr=0&usp_status=0&usp_consent=1&dn=allevents.in\"}]}}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://targeting.unrulymedia.com/unruly_prebid",
+  "sample": "{\"bids\":[]}"
+ },
+ {
+  "url": "https://tlx.3lift.com/header/auction?lib=prebid&v=9.41.0&referrer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tmax=2400",
+  "sample": "{\"status\":\"no_bid\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=963e3014fd771fa2&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=96499989d46990b88&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=966b58a76f1bad4c&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=967598106295c495&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=965a9ce449c8e0bc&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://server.cpmstar.com/view.aspx?media=banner&json=c_b&mv=1&poolid=89721&reachedTop=true&requestid=9624cee69f4f43688&referer=https%3A%2F%2Fallevents.in%2Fankara%2Farts&schain=1.0%2C1%21adpushup.com%2C9baa7a7e0082c71c40b2d907fb75f42b%2C1%2C%2C%2C",
+  "sample": "{\"creatives\":[],\"syncs\":[]}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://prebid.cootlogix.com/prebid/multi/64c61cb262f8702f546423e8",
+  "sample": "{\"results\":[],\"cid\":\"62b2e9a58f6bf7c75caae5e4\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.kueezrtb.com/prebid/multi/67cff780fa98701c67ee3fbe",
+  "sample": "{\"results\":[],\"cid\":\"62ce79e7dd15099534ae5e04\"}"
+ },
+ {
+  "url": "https://exchange.omni-dex.io/prebid/multi/6a206db889e2e92ef99d63fe",
+  "sample": "{\"results\":[],\"cid\":\"6810d0c7f163277130f3d7a9\"}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://htlb.casalemedia.com/openrtb/pbjs?s=377566",
+  "sample": "{\"id\":\"100605dad532bcf94\",\"ext\":{\"features\":{\"pbjs_allow_all_eids\":{\"activated\":true},\"pbjs_enable_multiformat\":{\"activated\":true}}}}"
+ },
+ {
+  "url": "https://a.teads.tv/hb/bid-request",
+  "sample": "{\"responses\":[]}"
+ },
+ {
+  "url": "https://prebid-server.rubiconproject.com/openrtb2/auction",
+  "sample": "{\"id\":\"27c62d6d-c700-44f4-87ec-29e4bb53d267\",\"seatbid\":[],\"cur\":\"USD\",\"nbr\":0,\"ext\":{\"responsetimemillis\":{\"rubicon\":29},\"tmaxrequest\":2000,\"prebid\":{\"auctiontimestamp\":1797101562551}}}"
+ },
+ {
+  "url": "https://fastlane.rubiconproject.com/a/api/fastlane.json?account_id=20616&site_id=395944&zone_id=2209384&size_id=15%3B15%3B15%3B15%3B15%3B2&alt_size_ids=13%2C14%2C19%2C44%3B13%2C14%2C19%2C44%3B13%2C14%2C19%2C44%3B13%2C14%2C19%2C44%3B13%2C14%2C19%2C44%3B1%2C43%2C44%2C55&rp_schain=1.0,1!adpushup.com,9baa7a7e0082c71c40b2d907fb75f42b,1,,,&eid_pubcid.org=83e0ce91-d8d5-4f4a-a446-b2c420066106%5E1%5E%5E%5E%5E%5E&rf=https%3A%2F%2Fallevents.in%2Fankara%2Farts&kw=artsinAnkara%2CartsinAnkaratoday%2CartsinAnkarathisweekend%2CartsinAnkarathisweek%2CartseventsinAnkara%2CartsactivitiesinAnkara%2CthingstodoforartsinAnkara%2CAnkaraarts%2CartsinAnkaraDecember%2CartsinAnkaraJanuary%2CartsinAnkara2026&tg_i.domain=allevents.in&tg_i.page=https%3A%2F%2Fallevents.in%2Fankara%2Farts&tg_i.documentLang=en&tk_flint=pbjs_lite_v9.41.0&l_pb_bid_id=969b6c242a25b9408%3B970f88a2d2df773f%3B971d1764ffe64fcd%3B9728000130faab3f%3B973af573376d27da%3B974a8f186264a968&p_screen_res=1366x900&rp_secure=1&rp_maxbids=1&m_ch_ua=%22HeadlessChrome%22%7Cv%3D%22153%22%2C%22Not_A%20Brand%22%7Cv%3D%228%22%2C%22Chromium%22%7Cv%3D%22153%22&m_ch_mobile=%3F0&m_ch_platform=Windows&slots=6&rand=0.8594491316258115",
+  "sample": "{\"status\":\"ok\",\"account_id\":20616,\"site_id\":395944,\"zone_id\":2209384,\"tracking\":\"\",\"inventory\":{\"page\":\"https://allevents.in/ankara/arts\",\"domain\":\"allevents.in\",\"documentLang\":\"en\"},\"ads\":[{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"3f6473f5-3a3c-4930-b39a-669964babdcc\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"02996ed5-9fad-4773-b35c-654c5d14ac6b\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"154ad00c-81ea-49a7-90ed-e74ef94af817\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"f4e36d22-a7ed-402c-858c-4d86f618f540\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"3fb3a965-6c17-46fe-bf8a-cd4201827c65\"},{\"status\":\"no-ads\",\"reason\":\"no-compatible-ads\",\"error_code\":\"62\",\"impression_id\":\"5fcc5f1e-27c3-48b3-9ff2-3b3b827cc699\"}]}"
+ },
+ {
+  "url": "https://prebid.a-mo.net/a/c",
+  "sample": "{\"r\":{},\"p\":{\"hreq\":[\"https://use3-sync.a-mo.net/isyn?__st=iframe&gdpr=0&us_privacy=1---&_e=TVAxZKkiF6DmtbwiDNeNYzFFLLvwT8vbCU_MUVP2yU5uTPhTq-debVYa6tP72a9tTf7o2CxtbmxQiFGAsah0OdOc-8poZpoKB1R7R8_Tl1c3mEk7cdTjv917coc-hzBouvQ8uOOxBHjqcEvHHMaKtayq8E_Xo9IylSViLtlLx72G2hDdK8V8tztr1rRl1gnYgyu7YvQ6uZkLEyxsRyIQwpwYpS-pW0bGdLBJI2XsLVcg260xkvPxY4tU2Ty6nuC15MkDHx47klU5M-QNZth8xC9fnaLcG7H-GvYvbpashpWdGNcpRtm65pABgT7MiqDXpxhYz7k1dnEiv1UPDTeKGH6ALUcFIfhVHQ_uar874ESeeac4mC2-tecqmPYEAg9PIDVBSBPxlA8T9yUlipUYomqDUucQ6wngCL5L4myfxnGdug93hPUiqu4MYyqa1NnI2k0Nem35epapaVFHgIWM3nv6safhwtCnBAehqAVLrkzrBi39i77haA\",\"https://pixel.rubiconproject.com/exchange/sync.php?p=pbs-adaptmx&gdpr=0&us_privacy=1---\"]},\"x\":\"_e=TVAxZKkiF6DmtbwiDNeNYzFFLLvwT8vbCU_MUVP2yU5uTPhTq-debVYa6tP72a9tTf7o2CxtbmxQiFGAsah0OdOc-8poZpoKB1R7R8_Tl1c3mEk7cdTjv917coc-hzBouvQ8uOOxBHjqcEvHHMaKtayq8E_Xo9IylSViLtlLx72G2hDdK8V8tztr1rRl1gnYgyu7YvQ6uZkLEyxsRyIQwpwYpS-pW0bGdLBJI2XsLVcg260xkvPxY4tU2Ty6nuC15MkDHx47klU5M-QNZth8xC9fnaLcG7H-GvYvbpashpWdGNcpRtm65pABgT7MiqDXpxhYz7k1dnEiv1UPDTeKGH6ALUcFIfhVHQ_uar874ESeeac4mC2-tecqmPYEAg9PIDVBSBPxlA8T9yUlipUYomqDUucQ6wngCL5L4myfxnGdug93hPUiqu4MYyqa1NnI2k0Nem35epapaVFHgIWM3nv6safhwtCnBAehqAVLrkzrBi39i77haA\",\"am\":\"176c5f1a-bcf1-4e0c-ac7c-4917a6494228\"}"
+ },
+ {
+  "url": "https://prebid.trustedstack.com/rtb/trustedstack?cid=TSK7RNPG1",
+  "sample": "{\"id\":\"2b656dc5109d8d0170a7e2fe75dc0bd3\",\"ext\":{\"csUrl\":[{\"type\":\"image\",\"url\":\"https://hb.trustedstack.com//cksync.php?cs=8\"},{\"type\":\"iframe\",\"url\":\"https://hb.trustedstack.com/checksync.php?vsSync=1&cs=8&cv=31&https=1&cid=TSVIQK64Q&prvid=99%2C2130%2C572%2C2118%2C2117%2C2248%2C2115%2C2114%2C533%2C544%2C537%2C548%2C735%2C516%2C517%2C529%2C738&itype=TRUSTED_STACK&purpose1=1&gdprconsent=1&gdpr=0&usp_status=0&usp_consent=1&dn=allevents.in\"}]}}"
+ },
+ {
+  "url": "https://bid.sparteo.com/auction",
+  "sample": "{\"id\":\"ee85cff7-d442-4705-8a9e-5ac066156ed0\",\"cur\":\"USD\",\"seatbid\":[]}"
+ },
+ {
+  "url": "https://gum.criteo.com/sid/json?origin=criteoPrebidAdapter&domain=allevents.in&sn=ChromeSyncframe&so=0&topUrl=allevents.in",
+  "sample": "{\"bundle\":\"AX_Q6l82OEJjQU9hVWp1T1UzZ0pFdFpiSHExdkQ0ZUVZN2x4MHllaHFGcXJDN1BSdFNaTkFPbDllNzlGTUdpa1BGVkVZZmtwTFZYRTdrWlg3akZ6N2t5dmtQZWpUayUyRiUyQk93SXVRbWF5RDZ6SSUyQkRlb2c5eEhlWmlVTXolMkJMc0VUMVp3M1lsM3dERnZHTENjT3ZEZlFMQ0FuWTlpZyUzRCUzRA\",\"bidId\":\"gRxg_l9PWFBhRG45VUpybFdwUEdSVFhWVjJKSWx0aHg5M1BCR0YwUCUyRm12QmNtR0oyMXZ6VGJZM2lUVnRYeks0VUVHYUZINnlPVXB6OTVjMFFieExUa3k5TTZrTEF0Znd3S1M5VFlYcHdJNEQ1YTVVJTNE\",\"pixels\":[{\"pixelUrl\":\"https://x.bidswitch.net/sync?ssp=criteo&custom_data=BdVcr19xdWJYNiUyRiUyQkdnQ3NDZEVVZmFxandQUyUyQk9peE81WE5kRzVtYVNjb2xtQTZBJTNE&gpp=&gpp_sid=&gdpr=0&gdpr_consent=&us_privacy=&cr_user_id=k-VsDqhwItd0feQfO2CJ4_S4sixixq6AuGgBR5hg\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://secure.adnxs.com/getuid?https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dW7W2BF9zJTJCc2ptZklSVDZoZUwxZVhVQmFvbWtoJTJGRVhrVjlib05xNVZLbVlnamZLTSUzRA%26u%3d%24UID&gdpr=0&gdpr_consent=\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://cm.g.doubleclick.net/pixel?google_nid=commerce_grid_dbm&google_hm=k-VsDqhwItd0feQfO2CJ4_S4sixixq6AuGgBR5hg&google_cm&google_redir=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dokgb618lMkZuaE5xJTJCVjU3UkpHODJaTEt5cHlhTDd2ZU1uYklrR2EwRUp4Q0laaTJBTSUzRA%26u%3d%25%25GOOGLE_GID%25%25&gdpr=0&gdpr_consent=\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://ad.turn.com/r/cs?pid=75&us_privacy=&gdpr=0&gdpr_consent= \",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://cs.admanmedia.com/e805be652c9053b8f771665f0ac3c361.gif?puid=k-VsDqhwItd0feQfO2CJ4_S4sixixq6AuGgBR5hg&redir=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dwLJlRV9NU1oxZEs0OXdiaFNIRTNXaHJyeko5UUhYRHd0VDVtZUlNZWUlMkJnMWNrSVklM0Q%26u%3d%5bUID%5d&gdpr=0&gdpr_consent=&ccpa=\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://tr.blismedia.com/v1/api/sync/commercegrid?criteo_payload=UTMnq19XWlUxTXZMVGFxdlN4YlVldG1FSFlHRkIlMkZjYWUxR2Y0N0plM0djTTluUU0lM0Q\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://t.adx.opera.com/pub/sync?pubid=pub13186530141056&gdpr=0&consent=&us_privacy=&gpp=&gpp_sid=&custom_data=R-hzxl9TMCUyQml2NllhVU90RWlJdmVMWEJNSnBpU1VBJTJCTWxaZ2doalVQODUlMkJ0R1VZJTNE\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://trace.us.rtbwise.com/api/v1/cookie/sync?partner=criteo&cb=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dxtpaQV9lTnAlMkZSSkczM1k0VDk5UjZzaWpyMVhzZ0JWeUVWVE16clhXNFBoMFQ4a0klM0Q%26u%3d%24%7bUSER_ID%7d\",\"writeBundleInStorage\":false},{\"pixelUrl\":\"https://go.mediagotechnology.com/cs/criteo?gdpr=0&gdpr_consent=&p=H_1RDV9jSHVtNjE5Z3JHeWdabDdYbkJxS053d2I1cHEwJTJCOTBvVjN3MDJqYk5XSDAlM0Q\",\"writeBundleInStorage\":false}]}"
+ },
+ {
+  "url": "https://allevents.in/api/index.php/geo/ip2location",
+  "sample": "{\"city\":\"Dulles Town Center\",\"country_code\":\"US\",\"region\":\"Virginia\",\"region_name\":\"Virginia\",\"postal_code\":\"20164\",\"latitude\":39.03761,\"longitude\":-77.41582,\"raw_obj\":{\"city\":{\"names\":{\"en\":\"Dulles Town Center\"}},\"country\":{\"iso_code\":\"US\",\"names\":{\"en\":\"\"}},\"continent\":{\"code\":\"\"},\"subdivisions\":[{\"iso_code\":\"Virginia\",\"names\":{\"en\":\"Virginia\"}}],\"postal\":{\"code\":\"20164\"},\"location\":{\"latitude\":39.03761,\"longitude\":-77.41582}}}"
+ },
+ {
+  "url": "https://pbs.optidigital.com/cookie_sync",
+  "sample": "{\"status\":\"ok\",\"bidder_status\":[{\"bidder\":\"triplelift\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://eb2.3lift.com/sync?gdpr=&cmp_cs=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dtriplelift%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24UID\",\"type\":\"iframe\"}},{\"bidder\":\"appnexus\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://ib.adnxs.com/getuid?https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dappnexus%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Di%26uid%3D%24UID\",\"type\":\"redirect\"}},{\"bidder\":\"smartadserver\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://ssbsync-global.smartadserver.com/api/sync?callerId=5&gdpr=&gdpr_consent=&us_privacy=&redirectUri=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dsmartadserver%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Di%26uid%3D%5Bssb_sync_pid%5D\",\"type\":\"redirect\"}},{\"bidder\":\"ix\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://ssum-sec.casalemedia.com/usermatch?s=184674&gdpr=&gdpr_consent=&us_privacy=&gpp=&gppsid=&cb=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dix%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D\",\"type\":\"iframe\"}},{\"bidder\":\"criteo\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://ssp-sync.criteo.com/user-sync/iframe?gdprapplies=&gdpr=&ccpa=&gpp=&gpp_sid=&redir=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dcriteo%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24%7BCRITEO_USER_ID%7D&profile=230\",\"type\":\"iframe\"}},{\"bidder\":\"illumin\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://cs.admanmedia.com/2a71b804d03ac71dc568777df2b536e9.gif?puid=2316&redir=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dillumin%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Di%26uid%3D%5BUID%5D&gdpr=&gdpr_consent=&gpp=&gpp_sid=\",\"type\":\"redirect\"}},{\"bidder\":\"pubmatic\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://ads.pubmatic.com/AdServer/js/user_sync.html?gdpr=&gdpr_consent=&us_privacy=&predirect=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dpubmatic%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D\",\"type\":\"iframe\"}},{\"bidder\":\"adyoulike\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://visitor.omnitagjs.com/visitor/isync?uid=19340f4f097d16f41f34fc0274981ca4&name=PrebidServer&gdpr=&gdpr_consent=&us_privacy=&url=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Dadyoulike%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%5BBUYER_USERID%5D\",\"type\":\"iframe\"}},{\"bidder\":\"outbrain\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://b1-use1.outbrain.com/usersync/prebid?gdpr=&gdpr_consent=&us_privacy=&cb=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Doutbrain%26uid%3D__ZUID__\",\"type\":\"redirect\"}},{\"bidder\":\"onetag\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://onetag-sys.com/usync/?redir=https%3A%2F%2Fpbs.optidigital.com%2Fsetuid%3Fbidder%3Donetag%26gdpr%3D%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Db%26uid%3D%24%7BUSER_TOKEN%7D&gdpr=&gdpr_consent=&us_privacy=\",\"type\":\"iframe\"}},{\"bidder\":\"rubicon\",\"no_cookie\":true,\"usersync\":{\"url\":\"https://pixel.rubiconproject.com/exchange/sync.php?p=pbs-optidigital&gdpr=&gdpr_consent=&us_privacy=\",\"type\":\"redirect\"}}]}"
+ },
+ {
+  "url": "https://sync.sparteo.com/sync?gdpr=0&gdpr_consent=&us_privacy=1---&cb=0.48623867678567956&if=1&origin=https%3A%2F%2Fsync.sparteo.com%2F&src=meetscale&type=f&la[]=https://allevents.in",
+  "sample": "{\"sync_status\":false}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?gdpr=0",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=0",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=0",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=95054",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=95054",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=156423",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=0",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=157743",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://u-ams.4dex.io/usync.json?it=ortb&gdpr=&gdpr_consent=&us_privacy=&publisher_id=1593&domain=https%3A%2F%2Fsync.adkernel.com%2F&r=https%3A%2F%2Fstatic.cdn.admatic.de%2Fcookie.html%3Fbidder%3Dadagio_ortb%26gdpr%3D%26gdpr_consent%3D%26f%3Db%26uid%3D%7BUID%7D",
+  "sample": "{\"b\":[9,32,2,13],\"uid\":\"49409b77-d089-4a8a-8d40-eab493d7f71c\"}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=158810",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=pub6b45632781dd758b20e9d8357c39efab&ddsource=nodejs&service=adpushup.js",
+  "sample": "{}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=156344",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=162270",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=0",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=156344",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=156344",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://id.a-mx.com/sync?tao=1&&uid=176c5f1a-bcf1-4e0c-ac7c-4917a6494228",
+  "sample": "{\"version\":\"v3\",\"id\":\"amx*3*176c5f1a-bcf1-4e0c-ac7c-4917a6494228*5bf9b47b52a8017b6c1113b8ac9e9df3\"}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://ut.pubmatic.com/geo?pubid=160295",
+  "sample": "{\"cc\":\"DE\",\"sc\":\"st\",\"gc\":1}"
+ },
+ {
+  "url": "https://compare.allevents.in/api/integrations/v1/constrain?h=3e7126ae2aaa469fba7a972e0f68103c&u=https%3A%2F%2Fallevents.in%2Fankara%2Farts&_ctuid=dab2ad91-ce10-48f3-84bc-fe2d44e1a10a",
+  "sample": "{\"status\":\"success\",\"message\":\"Success\",\"data\":{\"useResourceEncoding\":\"br\",\"AdServerModule\":{\"status\":\"success\",\"useAdServer\":true},\"userOptedOut\":false,\"cpid\":\"0f06add9-08c9-453a-944d-b5f00b575fb5\",\"dmn\":\"allevents.in\",\"PageViewTrackerModule\":{\"status\":\"success\",\"pageViewUuid\":\"17ded557-3390-4ff1-bf8d-72eec21b955a\"},\"PublisherMetadataModule\":{\"status\":\"success\",\"publisherAlias\":\"3e7126ae2aaa469fba7a972e0f68103c_allevents.in\",\"siteName\":\"allevents.in\"}}}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://compare.allevents.in/c11g/v0/a/3e7126ae2aaa469fba7a972e0f68103c_allevents.in",
+  "sample": "{\"policy-engine\":{\"@type\":\"PolicyEngine\",\"runFor\":\"InlineContext\",\"#cti1\":{\"pageMap\":{\"^.*$\":{\"pageType\":\"default\",\"adSlotSelectors\":[\"\"],\"watcher\":{\"name\":\"UCO\",\"enableBackgroundClick\":true}}}},\"@source\":[\"ConstrainModule\"]},\"config\":{\"@type\":\"Config\",\"#cti1\":{},\"@source\":[\"ConstrainModule\"],\"runFor\":\"InlineContext\"},\"watcher\":{\"@type\":\"page-scraper\",\"runFor\":\"InlineContext\",\"pageType\":\"{$policy-engine/pageType}\",\"isUCO\":true,\"@source\":[\"ConstrainModule\"]},\"bootloader\":{\"scripts\":{\"bundles\":{\"__adslot-bundle\":[\"sdk\",\"PolicyEngine\",\"Config\",\"page-scraper\",\"RecordSession\",\"Campaigns\",\"Popunder\",\"DDU\"]},\"mappings\":{\"Parallax\":\"2.1.1\",\"Config\":\"6.0.6\",\"PolicyEngine\":\"6.1.3\",\"RecordSession\":\"4.1.3\",\"Campaigns\":\"6.3.8\",\"Popunder\":\"4.10.4\",\"sdk\":\"4.8.12\",\"Tabunder\":\"5.7.8\",\"InterstitialBackButton\":\"4.3.7\",\"DDU\":\"2.12.2\",\"page-scraper\":\"3.1.10\",\"ct-core\":\"4.3.0\",\"Watcher\":\"4.0.7\",\"PlacementContainer\":\"4.2.0\",\"Products\":\"5.5.3\",\"Creatives\":\"4.0.5\",\"InsertPlacement\":\"5.11.2\"},\"main\":\"sdk\",\"bundleMappings\":{\"__adslot-bundle\":{\"version\":\"2f08ca7c6dd4dfb3edbbb5d7a5da62d5d48326e7\",\"mappings\":{\"sdk\":\"4.8.12\",\"PolicyEngine\":\"6.1.3\",\"Config\":\"6.0.6\",\"page-scraper\":\"3.1.10\",\"RecordSession\":\"4.1.3\",\"Campaigns\":\"6.3.8\",\"Popunder\":\"4.10.4\",\"DDU\":\"2.12.2\"}}}},\"@type\":\"Bootloader\",\"loadOnAny\":[],\"runFor\":\"InlineContext\",\"@source\":[\"ConstrainModule\"]},\"__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-config\":{\"@type\":\"Config\",\"runFor\":\"InlineContext\",\"#cti1\":{\"adslot\":{\"@type\":\"AdSlot\",\"@id\":\"171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder\",\"injectionTarget\":{\"offpageRelation\":\"under\",\"type\":\"popunder\"},\"format\":\"popunder\",\"eligible\":{\"device\":\"desktop\"},\"launchTriggers\":[{\"type\":\"backgroundclick\",\"excluding\":[]}],\"legacy\":{\"comparison\":{\"hardLimitSearchCap\":\"2\",\"hardLimitSearchCapSeconds\":\"86400\"}},\"enabled\":true}},\"experimentResults\":{},\"pageType\":\"{$policy-engine/pageType}\",\"@source\":[\"TowerModule\"]},\"__adslot-record-session\":{\"@type\":\"RecordSession\",\"#cti1\":{\"<-\":\"{$config/#cti1}\"},\"search\":\"{$watcher/#cti1/search}\",\"@source\":[\"TowerModule\"],\"runFor\":\"InlineContext\"},\"__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-campaigns\":{\"@type\":\"Campaigns\",\"runFor\":\"InlineContext\",\"#cti1\":{\"<-\":\"{$__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-config/#cti1}\",\"inheritComparison\":\"exit_unit\",\"comparison\":{\"hardLimitSearchCap\":\"2\",\"hardLimitSearchCapSeconds\":\"86400\"}},\"search\":\"{$watcher/#cti1/search}\",\"@source\":[\"TowerModule\"]},\"__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-popunder\":{\"@type\":\"Popunder\",\"runFor\":\"InlineContext\",\"#cti1\":{\"<-\":\"{$__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-config/#cti1}\"},\"comparison\":\"{$__adslot-171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder-campaigns/#cti1/comparison}\",\"searchEvents\":\"{$watcher/#cti1/searchEvents}\",\"@source\":[\"TowerModule\"]},\"__adslot-303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox-config\":{\"@type\":\"Config\",\"runFor\":\"InlineContext\",\"#cti1\":{\"adslot\":{\"@type\":\"AdSlot\",\"@id\":\"303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox\",\"format\":\"lightbox\",\"eligible\":{\"device\":\"desktop\"},\"launchTriggers\":[{\"type\":\"inactivity\",\"launchTimer\":30000},{\"type\":\"blur\",\"leaveTime\":3000}],\"injectionTarget\":{\"creative\":{\"impression\":{\"placement\":\"lightbox\",\"product\":\"lightbox\"}},\"domTarget\":\"body\",\"domRelation\":\"APPEND\"},\"legacy\":{\"comparison\":{\"hardLimitSearchCap\":\"2\",\"hardLimitSearchCapSeconds\":\"86400\",\"optOutDuration\":\"1800\"}},\"enabled\":true}},\"experimentResults\":{},\"pageType\":\"{$policy-engine/pageType}\",\"@source\":[\"TowerModule\"]},\"__adslot-303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox-campaigns\":{\"@type\":\"Campaigns\",\"runFor\":\"InlineContext\",\"#cti1\":{\"<-\":\"{$__adslot-303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox-config/#cti1}\",\"inheritComparison\":\"ddu\",\"comparison\":{\"hardLimitSearchCap\":\"2\",\"hardLimitSearchCapSeconds\":\"86400\",\"optOutDuration\":\"1800\"}},\"search\":\"{$watcher/#cti1/search}\",\"@source\":[\"TowerModule"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://compare.allevents.in/b9s/v0/logs",
+  "sample": "{}"
+ },
+ {
+  "url": "https://token.rubiconproject.com/khaos.json?khaos=MXKRVCBY-1K-IEL2",
+  "sample": "{\"c\":1}"
+ },
+ {
+  "url": "https://compare.allevents.in/x/pas?format=json&siteId=3e7126ae2aaa469fba7a972e0f68103c_allevents.in&publisherHash=3e7126ae2aaa469fba7a972e0f68103c&aid=171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder&ref=usingRuntimeExperiments%7C%7Cfalse%3A%3A%3AvscVersion%7C%7C390%3A%3A%3Ahttps%3A%2F%2Fallevents.in%2Fankara%2Farts&optLocalization=en&ctzpid=0f06add9-08c9-453a-944d-b5f00b575fb5&alias=3e7126ae2aaa469fba7a972e0f68103c_allevents.in&siteName=allevents.in&adults=3&startDate=12%2F14%2F2026&endDate=12%2F16%2F2026&destination=Ankara%2C%20AN%2C%20Turkey%2C%20TR&contextSource=uco&pageViewUuid=17ded557-3390-4ff1-bf8d-72eec21b955a&tabbedMode=1&userForcedTabbedMode=1",
+  "sample": "{\"id\":\"171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder_default_checkbox\",\"redirectBaseID\":\"171f698c-85c7-4e0e-8f3e-d47df9caa541_desktop_popunder_redirect_base\",\"redirectBase\":\"https://www.clicktripz.com/\",\"userSearchHistory\":[],\"isPseudoPopUnderRedirecting\":false,\"isEdgeBroken\":false,\"serverTimestamp\":1797101572,\"searchKey\":\"58d76486f727a7c20b92298790a930c9\",\"recommendedDisplayMode\":null,\"auctionType\":100,\"providers\":[],\"strategy\":{\"publisherId\":3105,\"auction_id\":\"86f86b46-5e93-4346-9730-46500b8c16d6\",\"creative_strategy_id\":0,\"search_display_type\":0,\"searchParams\":{\"type\":1,\"city\":\"\",\"checkInDate\":\"12/20/2026\",\"checkOutDate\":\"12/21/2026\",\"guests\":1,\"rooms\":1}}}"
+ },
+ {
+  "url": "https://compare.allevents.in/b9s/v0/logs",
+  "sample": "{}"
+ },
+ {
+  "url": "https://compare.allevents.in/x/pas?format=json&siteId=3e7126ae2aaa469fba7a972e0f68103c_allevents.in&publisherHash=3e7126ae2aaa469fba7a972e0f68103c&aid=303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox&ref=usingRuntimeExperiments%7C%7Cfalse%3A%3A%3AvscVersion%7C%7C390%3A%3A%3Ahttps%3A%2F%2Fallevents.in%2Fankara%2Farts&optLocalization=en&ctzpid=0f06add9-08c9-453a-944d-b5f00b575fb5&alias=3e7126ae2aaa469fba7a972e0f68103c_allevents.in&siteName=allevents.in&adults=3&startDate=12%2F14%2F2026&endDate=12%2F16%2F2026&destination=Ankara%2C%20AN%2C%20Turkey%2C%20TR&contextSource=uco&pageViewUuid=17ded557-3390-4ff1-bf8d-72eec21b955a&tabbedMode=1&userForcedTabbedMode=1",
+  "sample": "{\"id\":\"303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox_default_checkbox\",\"redirectBaseID\":\"303e172a-759f-4cfc-b6d6-272f2e698fa5_desktop_lightbox_redirect_base\",\"redirectBase\":\"https://www.clicktripz.com/\",\"userSearchHistory\":[],\"isPseudoPopUnderRedirecting\":false,\"isEdgeBroken\":false,\"serverTimestamp\":1797101572,\"searchKey\":\"f1324b97efbec9e2b778a46cc1de95fb\",\"recommendedDisplayMode\":null,\"auctionType\":100,\"providers\":[],\"strategy\":{\"publisherId\":3106,\"auction_id\":\"34e4c1ca-a0fe-4ddb-8dba-9de36102e305\",\"creative_strategy_id\":0,\"search_display_type\":0,\"searchParams\":{\"type\":1,\"city\":\"\",\"checkInDate\":\"12/20/2026\",\"checkOutDate\":\"12/21/2026\",\"guests\":1,\"rooms\":1}}}"
+ }
+]
