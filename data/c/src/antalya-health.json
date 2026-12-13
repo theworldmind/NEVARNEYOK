@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T13:46:02.200Z",
+ "runAt": "2026-12-13T02:37:01.365Z",
  "mode": "full",
- "total": 561,
+ "total": 538,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 522,
-   "prevCount": 515,
+   "count": 504,
+   "prevCount": 522,
    "error": "",
    "notes": [
-    "açık veri: 423 seans, 16 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/antalya: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 410 seans, 15 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/antalya: 147 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/antalya: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/antalya: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 168,
+   "seconds": 161,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:46:02.200Z",
-   "okCount": 522
+   "lastOk": "2026-12-13T02:37:01.365Z",
+   "okCount": 504
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=antalya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 123,
-   "failStreak": 31,
+   "seconds": 143,
+   "failStreak": 32,
    "lastOk": "2026-11-26T07:03:15.347Z",
    "okCount": 216
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 4,
+   "failStreak": 5,
    "lastOk": "2026-12-10T13:08:03.074Z",
    "okCount": 3
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 31,
-   "prevCount": 30,
+   "count": 29,
+   "prevCount": 31,
    "error": "",
    "notes": [
-    "allevents.in/antalya: 29 bağlantı, 20 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/all: 60 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/concerts: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/parties: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/comedy: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/performances: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/workshops: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/antalya/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/antalya: 35 bağlantı, 28 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/all: 62 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/concerts: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/parties: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/comedy: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/performances: 27 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/workshops: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/antalya/kids: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 185,
+   "seconds": 189,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:46:02.200Z",
-   "okCount": 31
+   "lastOk": "2026-12-13T02:37:01.365Z",
+   "okCount": 29
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -99,16 +99,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 11,
+   "count": 9,
    "prevCount": 11,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/antalya: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "www.biletimgo.com/sehir-etkinlikleri/antalya: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 2 (ör. Bir Ortaoyunu Denemesi: Zor Düğün | Alanya Kabare Sahnesi |  |  |  | 2026-12-12)"
    ],
-   "seconds": 23,
+   "seconds": 26,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:46:02.200Z",
-   "okCount": 11
+   "lastOk": "2026-12-13T02:37:01.365Z",
+   "okCount": 9
   },
   "antalya-bel": {
    "id": "antalya-bel",
@@ -123,7 +124,7 @@
     "www.antalya.bel.tr/tr/etkinlikler: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 15,
-   "failStreak": 47,
+   "failStreak": 48,
    "lastOk": null,
    "okCount": null
   }

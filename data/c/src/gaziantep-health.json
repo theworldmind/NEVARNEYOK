@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T13:52:07.126Z",
+ "runAt": "2026-12-13T02:43:22.664Z",
  "mode": "full",
- "total": 125,
+ "total": 116,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,12 +10,12 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 117,
-   "prevCount": 119,
+   "count": 110,
+   "prevCount": 117,
    "error": "",
    "notes": [
-    "açık veri: 110 seans",
-    "biletinial.com/tr-tr/tiyatro/gaziantep: 45 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "açık veri: 104 seans",
+    "biletinial.com/tr-tr/tiyatro/gaziantep: 40 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/gaziantep: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
@@ -23,10 +23,10 @@
     "biletinial.com/tr-tr/festival/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/egitim/gaziantep: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 106,
+   "seconds": 109,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:52:07.126Z",
-   "okCount": 117
+   "lastOk": "2026-12-13T02:43:22.664Z",
+   "okCount": 110
   },
   "radar": {
    "id": "radar",
@@ -48,7 +48,7 @@
     "www.radarturkiye.com/etkinlikler?genre=4&city=gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
    "seconds": 145,
-   "failStreak": 30,
+   "failStreak": 31,
    "lastOk": "2026-11-26T07:08:26.718Z",
    "okCount": 57
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 13,
-   "prevCount": 11,
+   "count": 11,
+   "prevCount": 13,
    "error": "",
    "notes": [
-    "allevents.in/gaziantep: 23 bağlantı, 16 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/all: 48 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/concerts: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/parties: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/comedy: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/performances: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep: 23 bağlantı, 22 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/all: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/concerts: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/parties: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/comedy: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/gaziantep/performances: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/gaziantep/workshops: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/gaziantep/kids: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/gaziantep/kids: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 180,
+   "seconds": 182,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:52:07.126Z",
-   "okCount": 13
+   "lastOk": "2026-12-13T02:43:22.664Z",
+   "okCount": 11
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/gaziantep: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   }

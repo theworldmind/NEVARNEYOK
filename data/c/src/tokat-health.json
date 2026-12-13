@@ -1,30 +1,30 @@
 {
- "runAt": "2026-12-12T14:10:34.831Z",
+ "runAt": "2026-12-13T03:01:50.466Z",
  "mode": "full",
- "total": 67,
+ "total": 60,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": true,
-   "status": "calisiyor",
-   "count": 64,
-   "prevCount": 66,
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 64,
    "error": "",
    "notes": [
-    "açık veri: 50 seans, 3 detay sayfası",
-    "biletinial.com/tr-tr/tiyatro/tokat: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/muzik/tokat: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/stand-up/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/cocuk-aktiviteleri/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/tokat: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/festival/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/tokat: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "açık veri: 0 seans, şehir numarası bulunamadı: tokat",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/tokat\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/tokat (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/tokat\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/tokat\", waiting until \"domcontentloaded\"\n)"
    ],
-   "seconds": 89,
-   "failStreak": 0,
+   "seconds": 657,
+   "failStreak": 1,
    "lastOk": "2026-12-12T14:10:34.831Z",
    "okCount": 64
   },
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 129,
-   "failStreak": 31,
+   "seconds": 150,
+   "failStreak": 32,
    "lastOk": "2026-11-26T07:27:18.559Z",
    "okCount": 3
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   },
@@ -82,15 +82,15 @@
     "allevents.in/tokat: 5 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/all: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/concerts: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/tokat/parties: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/tokat/comedy: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tokat/parties: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/tokat/comedy: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/performances: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/workshops: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/tokat/kids: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 166,
+   "seconds": 163,
    "failStreak": 0,
-   "lastOk": "2026-12-12T14:10:34.831Z",
+   "lastOk": "2026-12-13T03:01:50.466Z",
    "okCount": 8
   },
   "biletimgo": {
@@ -106,7 +106,7 @@
     "www.biletimgo.com/sehir-etkinlikleri/tokat: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
    "seconds": 6,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   }

@@ -1,32 +1,32 @@
 {
- "runAt": "2026-12-12T13:52:17.564Z",
+ "runAt": "2026-12-13T02:43:01.237Z",
  "mode": "full",
- "total": 278,
+ "total": 280,
  "written": true,
  "sources": {
   "biletinial": {
    "id": "biletinial",
    "name": "Biletinial",
    "kind": "bilet",
-   "ok": false,
-   "status": "dustu",
-   "count": 0,
+   "ok": true,
+   "status": "calisiyor",
+   "count": 247,
    "prevCount": 246,
    "error": "",
    "notes": [
-    "açık veri: 0 seans, şehir numarası bulunamadı: eskisehir",
-    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/muzik/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/festival/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/eskisehir\", waiting until \"domcontentloaded\"\n)",
-    "liste açılmadı: https://biletinial.com/tr-tr/egitim/eskisehir (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/eskisehir\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/eskisehir\", waiting until \"domcontentloaded\"\n)"
+    "açık veri: 229 seans",
+    "biletinial.com/tr-tr/tiyatro/eskisehir: 89 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/eskisehir: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/eskisehir: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/eskisehir: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 2358,
-   "failStreak": 1,
-   "lastOk": "2026-12-12T04:05:20.846Z",
-   "okCount": 246
+   "seconds": 121,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:43:01.237Z",
+   "okCount": 247
   },
   "radar": {
    "id": "radar",
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=eskisehir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 137,
-   "failStreak": 31,
+   "seconds": 114,
+   "failStreak": 32,
    "lastOk": "2026-11-26T07:04:55.269Z",
    "okCount": 124
   },
@@ -65,7 +65,7 @@
     "açık veri: 0 seans"
    ],
    "seconds": 1,
-   "failStreak": 52,
+   "failStreak": 53,
    "lastOk": null,
    "okCount": null
   },
@@ -75,23 +75,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 37,
-   "prevCount": 35,
+   "count": 42,
+   "prevCount": 37,
    "error": "",
    "notes": [
-    "allevents.in/eskisehir: 16 bağlantı, 20 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/all: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/concerts: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir: 15 bağlantı, 24 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/all: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/concerts: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "allevents.in/eskisehir/parties: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/comedy: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/performances: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/workshops: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/eskisehir/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/eskisehir/comedy: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/performances: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/workshops: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/eskisehir/kids: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 170,
+   "seconds": 171,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:52:17.564Z",
-   "okCount": 37
+   "lastOk": "2026-12-13T02:43:01.237Z",
+   "okCount": 42
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -108,7 +108,7 @@
    ],
    "seconds": 20,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:52:17.564Z",
+   "lastOk": "2026-12-13T02:43:01.237Z",
    "okCount": 8
   },
   "efkm": {
@@ -125,7 +125,7 @@
    ],
    "seconds": 11,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:52:17.564Z",
+   "lastOk": "2026-12-13T02:43:01.237Z",
    "okCount": 8
   }
  }

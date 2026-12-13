@@ -1,7 +1,7 @@
 {
- "runAt": "2026-12-12T13:57:18.153Z",
+ "runAt": "2026-12-13T02:49:00.296Z",
  "mode": "full",
- "total": 5126,
+ "total": 4918,
  "written": true,
  "sources": {
   "biletinial": {
@@ -10,23 +10,23 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 4159,
-   "prevCount": 4296,
+   "count": 4024,
+   "prevCount": 4159,
    "error": "",
    "notes": [
-    "açık veri: 3035 seans, 257 detay sayfası",
+    "açık veri: 2944 seans, 256 detay sayfası",
     "biletinial.com/tr-tr/tiyatro/istanbul: 155 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/muzik/istanbul: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/stand-up/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/cocuk-aktiviteleri/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/opera-bale/istanbul: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/istanbul: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
     "biletinial.com/tr-tr/festival/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "biletinial.com/tr-tr/egitim/istanbul: 94 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "biletinial.com/tr-tr/egitim/istanbul: 93 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 526,
+   "seconds": 546,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 4159
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 4024
   },
   "radar": {
    "id": "radar",
@@ -34,7 +34,7 @@
    "kind": "toplayici",
    "ok": false,
    "status": "dustu",
-   "count": 25,
+   "count": 23,
    "prevCount": 651,
    "error": "",
    "notes": [
@@ -47,8 +47,8 @@
     "www.radarturkiye.com/etkinlikler?genre=3&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
     "www.radarturkiye.com/etkinlikler?genre=4&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
    ],
-   "seconds": 164,
-   "failStreak": 31,
+   "seconds": 183,
+   "failStreak": 32,
    "lastOk": "2026-11-26T07:09:57.483Z",
    "okCount": 651
   },
@@ -58,16 +58,17 @@
    "kind": "bilet",
    "ok": true,
    "status": "calisiyor",
-   "count": 60,
+   "count": 59,
    "prevCount": 60,
    "error": "",
    "notes": [
-    "açık veri: 60 seans"
+    "açık veri: 60 seans",
+    "elenen: geçmiş 1 (ör. THE ELEMENT | KARAS-HILTON 🔥 |  Canopy by Hilton Istanbul Taksim |  | Istanbul | 2026-12-12)"
    ],
    "seconds": 2,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 60
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 59
   },
   "allevents": {
    "id": "allevents",
@@ -75,23 +76,23 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 590,
-   "prevCount": 595,
+   "count": 592,
+   "prevCount": 590,
    "error": "",
    "notes": [
-    "allevents.in/istanbul: 740 bağlantı, 73 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/all: 23 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/concerts: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/parties: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/comedy: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/performances: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/workshops: 38 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "allevents.in/istanbul/kids: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+    "allevents.in/istanbul: 37 bağlantı, 71 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/all: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/concerts: 37 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/parties: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/comedy: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/performances: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/workshops: 36 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/kids: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 955,
+   "seconds": 559,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 590
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 592
   },
   "biletimgo": {
    "id": "biletimgo",
@@ -103,12 +104,12 @@
    "prevCount": 468,
    "error": "",
    "notes": [
-    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 546 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 1 (ör. 19. Bilişim Teknolojileri Zirvesi | İTÜ Maçka Kampüsü Mustafa Kemal Amfisi | Harbiye Mahallesi Maçka Caddesi No: 2 - Şişli / İstanbul, İs |  | 2026-12-11); kalite 2 (ör. Online Zirve Hukuk Semineri - 2026 | Online / Zoom | Katılım İçin Link İletilecektir., İstanbul |  | 2026-12-14); etkinlik değil 9 (ör. Beşiktaş Standup Gecesi - Boğaziçi Komedi Kulübü | Maltica Gastropub Beşiktaş | Sinanpaşa Mahallesi Şht. Asım Caddesi No: 42 - Beşiktaş / İs |  | 2026-12-14)"
+    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 529 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 9 (ör. Beşiktaş Standup Gecesi - Boğaziçi Komedi Kulübü | Maltica Gastropub Beşiktaş | Sinanpaşa Mahallesi Şht. Asım Caddesi No: 42 - Beşiktaş / İs |  | 2026-12-14); kalite 2 (ör. Online Zirve Hukuk Semineri - 2026 | Online / Zoom | Katılım İçin Link İletilecektir., İstanbul |  | 2026-12-14); geçmiş 1 (ör. %98 Electronic Music Rave Reactor | The End İstanbul | Hüseyinağa Mahallesi Küçük Bayram Sokak No: 7 - Beyoğlu / İs |  | 2026-12-12)"
    ],
-   "seconds": 714,
+   "seconds": 728,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
+   "lastOk": "2026-12-13T02:49:00.296Z",
    "okCount": 468
   },
   "iksv": {
@@ -123,9 +124,9 @@
    "notes": [
     "açık veri: 16 seans, alanlar: articleId,category,headline,date,date1,enddate,place,alias,thumb,ticket,flag1,activity,zoneName,zoneGroupName,zoneGroupId,zoneId,zone,endDate,time,dateFormatted,endDateFormatted,files,programs,order,tags,tagIds,section,director,description,day,dayString,monthString,month,year,flag2,flag3,flag4,flag5"
    ],
-   "seconds": 42,
+   "seconds": 44,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
+   "lastOk": "2026-12-13T02:49:00.296Z",
    "okCount": 16
   },
   "zorlupsm": {
@@ -140,9 +141,9 @@
    "notes": [
     "www.zorlupsm.com/etkinlikler: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
    ],
-   "seconds": 20,
+   "seconds": 23,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
+   "lastOk": "2026-12-13T02:49:00.296Z",
    "okCount": 34
   },
   "ibbst": {
@@ -151,7 +152,7 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 9,
+   "count": 7,
    "prevCount": 9,
    "error": "",
    "notes": [
@@ -159,8 +160,8 @@
    ],
    "seconds": 12,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 9
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 7
   },
   "repertuvar": {
    "id": "repertuvar",
@@ -168,16 +169,16 @@
    "kind": "toplayici",
    "ok": true,
    "status": "calisiyor",
-   "count": 19,
-   "prevCount": 20,
+   "count": 18,
+   "prevCount": 19,
    "error": "",
    "notes": [
-    "açık veri: 19 seans, 11 gün okundu, 0 mekân adı"
+    "açık veri: 18 seans, 11 gün okundu, 0 mekân adı"
    ],
-   "seconds": 71,
+   "seconds": 77,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 19
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 18
   },
   "kulturistanbul": {
    "id": "kulturistanbul",
@@ -185,17 +186,17 @@
    "kind": "kurum",
    "ok": true,
    "status": "calisiyor",
-   "count": 14,
+   "count": 11,
    "prevCount": 14,
    "error": "",
    "notes": [
     "kultur.istanbul/etkinlikler/: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
-    "elenen: geçmiş 7 (ör. Resim Okuma Atölyesi |  |  |  | 2026-12-11)"
+    "elenen: geçmiş 10 (ör. Resim Okuma Atölyesi |  |  |  | 2026-12-11)"
    ],
-   "seconds": 19,
+   "seconds": 17,
    "failStreak": 0,
-   "lastOk": "2026-12-12T13:57:18.153Z",
-   "okCount": 14
+   "lastOk": "2026-12-13T02:49:00.296Z",
+   "okCount": 11
   }
  }
 }
