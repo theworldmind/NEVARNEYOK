@@ -1,0 +1,30 @@
+# Harita: Türkiye'nin yolları, parkları, suları ve kıyıları (OpenStreetMap, ODbL) -> "harita-yol" dalı. Yalnızca bu dalda çalışır, siteyi yayınlamaz.
+name: Harita yol verisi
+on:
+  push:
+    branches: [harita-yol-is]
+permissions:
+  contents: write
+concurrency: { group: harita-yol, cancel-in-progress: true }
+jobs:
+  yol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: İndir
+        run: |
+          pip install -q osmium shapely numpy
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin
+          (curl -fsSL --retry 4 --retry-delay 20 --retry-all-errors -o /tmp/tr.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf || curl -fsSL --retry 3 -o /tmp/tr.pbf https://download.openstreetmap.fr/extracts/europe/turkey-latest.osm.pbf)
+          curl -fsSL --retry 4 --retry-delay 20 -o /tmp/su.zip https://osmdata.openstreetmap.de/download/water-polygons-split-4326.zip
+          unzip -q -o /tmp/su.zip -d /tmp/su && rm /tmp/su.zip
+          ogr2ogr -f GeoJSONSeq /tmp/deniz.seq $(find /tmp/su -name '*.shp' | head -1) -clipsrc 25 35 45.5 43 -lco RS=NO
+          osmium tags-filter /tmp/tr.pbf w/highway w/railway w/aeroway=runway,taxiway w/waterway=river,canal,stream -o /tmp/yol.pbf --overwrite
+          osmium tags-filter /tmp/tr.pbf a/natural=water,wood,scrub,beach,sand,grassland,heath,bare_rock,wetland a/waterway=riverbank a/landuse a/leisure a/amenity=parking,school,university,hospital a/place=square a/aeroway=aerodrome,apron n/natural=tree w/natural=tree_row -o /tmp/alan.pbf --overwrite
+      - run: python scraper/harita/yol.py
+      - name: Dala yaz
+        run: |
+          cd /tmp/cikti && ls -la && git init -q -b harita-yol && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita yol verisi" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-yol
