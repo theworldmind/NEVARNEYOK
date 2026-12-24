@@ -1,0 +1,116 @@
+{
+ "runAt": "2026-12-23T21:00:06.453Z",
+ "mode": "full",
+ "total": 3993,
+ "written": true,
+ "sources": {
+  "sanatcepte": {
+   "id": "sanatcepte",
+   "name": "Sanatçepte",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 884,
+   "prevCount": 914,
+   "error": "",
+   "notes": [
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 338 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 134,
+   "failStreak": 0,
+   "lastOk": "2026-12-23T21:00:06.453Z"
+  },
+  "akansel": {
+   "id": "akansel",
+   "name": "Akansel",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 6,
+   "prevCount": 3,
+   "error": "",
+   "notes": [
+    "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 6 takvim satırı, durum 200"
+   ],
+   "seconds": 33,
+   "failStreak": 0,
+   "lastOk": "2026-12-23T21:00:06.453Z"
+  },
+  "dob": {
+   "id": "dob",
+   "name": "DOB",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 154,
+   "prevCount": 187,
+   "error": "",
+   "notes": [
+    "açık veri: 154 seans"
+   ],
+   "seconds": 21,
+   "failStreak": 0,
+   "lastOk": "2026-12-23T21:00:06.453Z"
+  },
+  "tiyatrolar": {
+   "id": "tiyatrolar",
+   "name": "tiyatrolar.com.tr",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 18,
+   "prevCount": 20,
+   "error": "",
+   "notes": [
+    "tiyatrolar.com.tr/: 218 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 33 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 36 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 46 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "site haritası: 0 adres"
+   ],
+   "seconds": 2044,
+   "failStreak": 0,
+   "lastOk": "2026-12-23T21:00:06.453Z"
+  },
+  "iticket": {
+   "id": "iticket",
+   "name": "iTicket",
+   "kind": "bilet",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 77,
+   "error": "",
+   "notes": [
+    "iticket.com.tr/etkinlikler/tumu?page=1: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=2: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=3: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=4: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=5: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=6: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 465,
+   "failStreak": 10,
+   "lastOk": "2026-11-25T07:06:29.502Z"
+  },
+  "biletix": {
+   "id": "biletix",
+   "name": "Biletix",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 5692,
+   "prevCount": 2990,
+   "error": "",
+   "notes": [
+    "açık veri: 2941 seans, 2897 detay sayfası, dizinde 2941 kayıt"
+   ],
+   "seconds": 8713,
+   "failStreak": 0,
+   "lastOk": "2026-12-23T21:00:06.453Z"
+  }
+ }
+}

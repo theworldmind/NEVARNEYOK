@@ -1,0 +1,251 @@
+{
+ "Bilkent Bilet": {
+  "robots": "User-agent: *\nDisallow:\n",
+  "n": [
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3626",
+    200,
+    [
+     429,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3375",
+    200,
+    [
+     0,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3376",
+    200,
+    [
+     0,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3627",
+    200,
+    [
+     614,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3666",
+    200,
+    [
+     650,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3526",
+    200,
+    [
+     316,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3527",
+    200,
+    [
+     333,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3528",
+    200,
+    [
+     138,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3529",
+    200,
+    [
+     427,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3530",
+    200,
+    [
+     537,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3546",
+    200,
+    [
+     481,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3532",
+    200,
+    [
+     549,
+     708
+    ],
+    "BSO Ticket Sales"
+   ],
+   [
+    "https://ticket.bilkent.edu.tr/bilet/3533",
+    200,
+    [
+     487,
+     708
+    ],
+    "BSO Ticket Sales"
+   ]
+  ]
+ },
+ "biletimGO": {
+  "robots": "User-agent: *\nDisallow: /biletimgo-gise/\nDisallow: /biletimgo-panel/\nDisallow: /config/\nDisallow: /mailerphp/\nDisallow: /Dompdf/\nDisallow: /qr/\nDisallow: /upload_dosyalari/\nDisallow: /material/\nDisallow: /api/\nDisallow: /biletkontrol/\nDisallow: /temsilciler/\nSitemap: https://www.biletimgo.com/sitemap.xml\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: MegaIndex.ru\nDisallow: /\n\nUser-agent: MegaIndex\nDisallow: /\n\nUser-agent: Seekport\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: DotBot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: proximic\nDisallow: /\n\nUser-agent: grapeshot\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: serpstatbot\nDisallow: /\n\nUser-agent: bidswitchbot\nDisallow: /\n\nUser-agent: barkrowler\nDisallow: /\n\nUser-agent: admantx\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ias_crawler\nDisallow: /\n\nUser-agent: TTD-Content\nDisallow: /\n\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: AwarioBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /",
+  "n": [
+   [
+    "https://www.biletimgo.com/etkinlik/ayna-boyama-workshop-ankara-35544",
+    200,
+    []
+   ],
+   [
+    "https://www.biletimgo.com/etkinlik/tabak-boyama-workshop-ankara-34909",
+    200,
+    []
+   ],
+   [
+    "https://www.biletimgo.com/etkinlik/yilbasi-konsepti-boyama-workshop-34874",
+    200,
+    []
+   ]
+  ]
+ },
+ "Sanatçepte": {
+  "robots": "",
+  "n": [
+   [
+    "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/hayal-dukkani-dt-",
+    200,
+    []
+   ],
+   [
+    "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/kontrabas-dt",
+    200,
+    []
+   ],
+   [
+    "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/cso-denizbank-konserleri-yeni-yil-ozel-konseri-cso",
+    200,
+    [
+     "ar kapanacak ve içeri dinleyici alınmayacaktır. Konsere geç kalan dinleyicilerimiz aralı konserlerde görevli personelin yönlendirmesiyle, konserin ikinci y"
+    ]
+   ]
+  ]
+ },
+ "BUGECE": {
+  "robots": "User-agent: *\nAllow: /\nSitemap: https://bugece.co/sitemap.xml\n\nAllow: /api/openapi.json\nAllow: /api/docs\nAllow: /api/feeds\nAllow: /api/health\nAllow: /api/list\nAllow: /api/event\nAllow: /api/search\n\nDisallow: /api/\nDisallow: /*/checkout/\nDisallow: /*/checkout/*\nDisallow: /*/profile/\nDisallow: /*/profile/*\nDisallow: /pay/\nDisallow: /embed/\nDisallow: /ticket/\n",
+  "n": [
+   [
+    "https://bugece.co/tr/event/christmas-market-terrace-12-25-26--4273a5ba",
+    200,
+    [
+     "ve bağla\\\",\\\"codeLabel\\\":\\\"4 haneli kod\\\",\\\"codeExpires\\\":\\\"Kalan süre {time}\\\",\\\"codeExpired\\\":\\\"Kodun süresi doldu.\\\",\\\"changeEmail\\\":\\\"Email adresini de",
+     "me yapıldı. Lütfen biraz sonra tekrar deneyin.\\\",\\\"accountUnavailable\\\":\\\"Bu hesapla giriş yapılamıyor. Destek alın.\\\",\\\"termsLink\\\":\\\"Kullanım Koşulları\\\",\\",
+     "ModalDesc\\\":\\\"Etkinlik biletleri satışa açıldığında veya ek kontenjan sağlandığında sizi bilgilendireceğiz.\\\",\\\"joinedModalButton\\\":\\\"Tamam\\\",\\\"confirmLeaveTit",
+     "eaveDesc\\\":\\\"Bu etkinlikle ilgili yeni bilet satışları veya kontenjan açılışları hakkında artık bildirim almayacaksınız.\\\",\\\"confirmLeaveCancel\\\":\\\"Vazgeç\\\",\\\"",
+     "\":\\\"Tekrar Başvur\\\",\\\"vipOnly\\\":\\\"Şimdilik Üyelere Özel\\\",\\\"capacityFull\\\":\\\"Davetli Listesi Doldu\\\",\\\"notEligible\\\":\\\"Başvuru Alınamıyor\\\",\\\"priorityAccessAc",
+     "\\\"policyStanding\\\":\\\"Bu mekanda {count} kez katılmadınız — {remaining} hakkınız kaldı.\\\",\\\"blacklisted\\\":\\\"Başvuru Yapamazsınız\\\",\\\"cancelClosedTitle\\\":\\\"İptal",
+     "eMusic\\\":\\\"{title} parçasını Apple Music'te aç\\\",\\\"previewUnavailable\\\":\\\"Önizleme yok\\\",\\\"listenOnAppleMusic\\\":\\\"Apple Music'te dinle\\\",\\\"expandDescription\\",
+     "tSoldOut\\\":\\\"Etkinlik Biletleri Tükendi!\\\",\\\"refundGuaranteeAvailable\\\":\\\"Bu etkinlikte Bilet İade Güvencesi vardır\\\",\\\"timeEndTitle\\\":\\\"Sepetinizin süresi d",
+     "co/tr/event/christmas-market-terrace-12-25-26--4273a5ba\\\",\\\"availability\\\":\\\"https://schema.org/InStock\\\"}}]}\"])</script><script>self.__next_f.push([1,\"7:[[\\",
+     "e.co/tr/event/christmas-market-terrace-12-25-26--4273a5ba\",\"availability\":\"https://schema.org/InStock\"}}]}</script><!--$--><div class=\"flex  flex-col sm:flex"
+    ]
+   ],
+   [
+    "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
+    200,
+    [
+     "ve bağla\\\",\\\"codeLabel\\\":\\\"4 haneli kod\\\",\\\"codeExpires\\\":\\\"Kalan süre {time}\\\",\\\"codeExpired\\\":\\\"Kodun süresi doldu.\\\",\\\"changeEmail\\\":\\\"Email adresini de",
+     "me yapıldı. Lütfen biraz sonra tekrar deneyin.\\\",\\\"accountUnavailable\\\":\\\"Bu hesapla giriş yapılamıyor. Destek alın.\\\",\\\"termsLink\\\":\\\"Kullanım Koşulları\\\",\\",
+     "ModalDesc\\\":\\\"Etkinlik biletleri satışa açıldığında veya ek kontenjan sağlandığında sizi bilgilendireceğiz.\\\",\\\"joinedModalButton\\\":\\\"Tamam\\\",\\\"confirmLeaveTit",
+     "eaveDesc\\\":\\\"Bu etkinlikle ilgili yeni bilet satışları veya kontenjan açılışları hakkında artık bildirim almayacaksınız.\\\",\\\"confirmLeaveCancel\\\":\\\"Vazgeç\\\",\\\"",
+     "\":\\\"Tekrar Başvur\\\",\\\"vipOnly\\\":\\\"Şimdilik Üyelere Özel\\\",\\\"capacityFull\\\":\\\"Davetli Listesi Doldu\\\",\\\"notEligible\\\":\\\"Başvuru Alınamıyor\\\",\\\"priorityAccessAc",
+     "\\\"policyStanding\\\":\\\"Bu mekanda {count} kez katılmadınız — {remaining} hakkınız kaldı.\\\",\\\"blacklisted\\\":\\\"Başvuru Yapamazsınız\\\",\\\"cancelClosedTitle\\\":\\\"İptal",
+     "eMusic\\\":\\\"{title} parçasını Apple Music'te aç\\\",\\\"previewUnavailable\\\":\\\"Önizleme yok\\\",\\\"listenOnAppleMusic\\\":\\\"Apple Music'te dinle\\\",\\\"expandDescription\\",
+     "tSoldOut\\\":\\\"Etkinlik Biletleri Tükendi!\\\",\\\"refundGuaranteeAvailable\\\":\\\"Bu etkinlikte Bilet İade Güvencesi vardır\\\",\\\"timeEndTitle\\\":\\\"Sepetinizin süresi d",
+     "s://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\\\",\\\"availability\\\":\\\"https://schema.org/InStock\\\"},{\\\"@type\\\":\\\"Offer\\\",\\\"name\\\":\\\"1. Faz Backstage\\\"",
+     "s://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\\\",\\\"availability\\\":\\\"https://schema.org/InStock\\\"},{\\\"@type\\\":\\\"Offer\\\",\\\"name\\\":\\\"1+1 Tickets\\\",\\\"va",
+     "s://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\\\",\\\"availability\\\":\\\"https://schema.org/InStock\\\"}]}]}\"])</script><script>self.__next_f.push([1,\"7:[[",
+     "tps://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"1. Faz Backstage\",\"validFrom",
+     "tps://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\",\"availability\":\"https://schema.org/InStock\"},{\"@type\":\"Offer\",\"name\":\"1+1 Tickets\",\"validFrom\":\"20",
+     "tps://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4\",\"availability\":\"https://schema.org/InStock\"}]}]}</script><!--$--><div class=\"flex  flex-col sm:fle"
+    ]
+   ],
+   [
+    "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4",
+    200,
+    [
+     "ve bağla\\\",\\\"codeLabel\\\":\\\"4 haneli kod\\\",\\\"codeExpires\\\":\\\"Kalan süre {time}\\\",\\\"codeExpired\\\":\\\"Kodun süresi doldu.\\\",\\\"changeEmail\\\":\\\"Email adresini de",
+     "me yapıldı. Lütfen biraz sonra tekrar deneyin.\\\",\\\"accountUnavailable\\\":\\\"Bu hesapla giriş yapılamıyor. Destek alın.\\\",\\\"termsLink\\\":\\\"Kullanım Koşulları\\\",\\",
+     "ModalDesc\\\":\\\"Etkinlik biletleri satışa açıldığında veya ek kontenjan sağlandığında sizi bilgilendireceğiz.\\\",\\\"joinedModalButton\\\":\\\"Tamam\\\",\\\"confirmLeaveTit",
+     "eaveDesc\\\":\\\"Bu etkinlikle ilgili yeni bilet satışları veya kontenjan açılışları hakkında artık bildirim almayacaksınız.\\\",\\\"confirmLeaveCancel\\\":\\\"Vazgeç\\\",\\\"",
+     "\":\\\"Tekrar Başvur\\\",\\\"vipOnly\\\":\\\"Şimdilik Üyelere Özel\\\",\\\"capacityFull\\\":\\\"Davetli Listesi Doldu\\\",\\\"notEligible\\\":\\\"Başvuru Alınamıyor\\\",\\\"priorityAccessAc",
+     "\\\"policyStanding\\\":\\\"Bu mekanda {count} kez katılmadınız — {remaining} hakkınız kaldı.\\\",\\\"blacklisted\\\":\\\"Başvuru Yapamazsınız\\\",\\\"cancelClosedTitle\\\":\\\"İptal",
+     "eMusic\\\":\\\"{title} parçasını Apple Music'te aç\\\",\\\"previewUnavailable\\\":\\\"Önizleme yok\\\",\\\"listenOnAppleMusic\\\":\\\"Apple Music'te dinle\\\",\\\"expandDescription\\",
+     "tSoldOut\\\":\\\"Etkinlik Biletleri Tükendi!\\\",\\\"refundGuaranteeAvailable\\\":\\\"Bu etkinlikte Bilet İade Güvencesi vardır\\\",\\\"timeEndTitle\\\":\\\"Sepetinizin süresi d",
+     "event/ankara-new-years-eve-festivity-12-31-26--a0669ba4\\\",\\\"availability\\\":\\\"https://schema.org/InStock\\\"}}]}\"])</script><script>self.__next_f.push([1,\"7:[[\\",
+     "r/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4\",\"availability\":\"https://schema.org/InStock\"}}]}</script><!--$--><div class=\"flex  flex-col sm:flex"
+    ]
+   ]
+  ]
+ },
+ "Ankara DOB": {
+  "robots": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\"/><title>DEVLET OPERA VE BALESİ GENEL MÜDÜRLÜĞÜ</title><link rel=\"icon\" href=\"/favicon.ico\"/><link data-next-font=\"\" rel=\"preconnect\" href=\"/\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"/_next/static/chunks/1f-7y7p9viiwf.css\" as=\"style\"/><link rel=\"preload\" href=\"/_next/static/chunks/2l5y1953p0rd7.css\" as=\"style\"/><link rel=\"preload\" href=\"/_next/static/chunks/3cuj-ir52ggp-.css\" as=\"style\"/><link rel=\"preload\" href=\"/_next/static/chunks/22r45i7cmhs_4.css\" as=\"style\"/><link rel=\"preload\" href=\"/_next/static/chunks/0kp0_-e2uoix9.css\" as=\"style\"/><link href=\"https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap\" rel=\"stylesheet\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/1f-7y7p9viiwf.css\" data-n-g=\"\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/2l5y1953p0rd7.css\" data-n-g=\"\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/3cuj-ir52ggp-.css\" data-n-g=\"\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/22r45i7cmhs_4.css\" data-n-g=\"\"/><link rel=\"stylesheet\" href=\"/_next/static/chunks/0kp0_-e2uoix9.css\" data-n-g=\"\"/><noscript data-n-css=\"\"></noscript><script>(globalThis[",
+  "n": [
+   [
+    "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
+    200,
+    []
+   ],
+   [
+    "https://www.operabale.gov.tr/eser/anatolian-sopranosher-sarki-bir-sevda-3436",
+    200,
+    []
+   ],
+   [
+    "https://www.operabale.gov.tr/eser/don-giovanni-piyanolu-versiyon-3251",
+    200,
+    []
+   ]
+  ]
+ },
+ "bugeceApi": [
+  200,
+  "{\"data\":{\"hits\":[{\"_id\":\"6b17c783398b18b8bf86e889\",\"name\":\"Undercatt , New Year’s Eve\",\"date\":\"2026-12-31T18:00:00.000Z\",\"start_time\":\"2026-12-31T18:00:00.000Z\",\"end_time\":\"2027-01-01T02:00:00.000Z\",\"venue\":{\"name\":\"Backyard Secrets\",\"slug\":\"backyard-secrets\"},\"slug\":\"undercatt-new-years-eve-12-31-26--63b5622e\",\"image\":\"https://cdn.bugece.co/7db573ab-8c44-4566-be9a-4b32a2b5d225\",\"isEventGroup\":false,\"music_categories\":[{\"name\":\"House\",\"name_tr\":\"House@@house-t9ifn0p8yfgooeh1kvy7\",\"name_en\":\"House@@house-t9ifn0p8yfgooeh1kvy7\"},{\"name\":\"Melodic\",\"name_tr\":\"Melodic@@melodic-6u6c3a45z1j9oon7n0kkr\",\"name_en\":\"Melodic@@melodic-6u6c3a45z1j9oon7n0kkr\"},{\"name\":\"Indie Electronica\",\"name_tr\":\"Indie Electronica@@indie-electronica-evvb5io92f50hmqfiz8r2\",\"name_en\":\"Indie Electronica@@indie-electronica-evvb5io92f50hmqfiz8r2\"},{\"name\":\"Techno\",\"name_tr\":\"Techno@@techno-wt843dpohmre1d9d6vhbn\",\"name_en\":\"Techno@@techno-wt843dpohmre1d9d6vhbn\"}],\"city\":{\"name\":\"Ankara\"},\"banner_image\":\"https://cdn.bugece.co/c4af3dea-a8e8-40e0-96f0-9f74ba42b0f4\",\"popularity\":3281,\"_geo\":{\"lat\":39.9075156,\"lng\":32.8600671},\"sections\":[{\"slug\":\"simdi-satin-al-fh9dc\",\"name_tr\":\"Şimdi Satın Al\",\"name_en\":\"Buy Now\"},{\"slug\":\"ankara-3pffa\",\"name_tr\":\"Ankara\",\"name_en\":\"Ankara\"},{\"slug\":\"techno-event-d5pg1\",\"name_tr\":\"Techno  ⛓️\",\"name_en\":\"Techno ⛓️\"},{\"slug\":\"sadece-bugecede-fhgv1\",\"name_tr\":\"Sadece BUGECE'de\",\"name_en\":\"Only on BUGECE\"},{\"slug\":\"new-year-at-bugece-hno09\",\"name_tr\":\"New Year 🎄\",\"name_en\":\"New Year 🎄\"}],\"badges\":[{\"_id\":\"6b1a77ba73bbec66c966a7bd\",\"name\":\"Yeni Yıl🎅🏻\",\"color\":\"#098f66\",\"translations\":[{\"langcode\":\"tr\",\"name\":\"Yeni Yıl🎅🏻\",\"desc\":\"\"},{\"langcode\":\"en\",\"name\":\"New Year🎅🏻\",\"desc\":\"\"}],\"textColor\":\"#ffffff\"}],\"show_price\":true,\"starting_from\":700,\"starting_from_format\":\"₺700\",\"preview_tracks\":[],\"campaign_badges\":[],\"app_starting_from\":null,\"app_starting_from_format\":\"\",\"notice\":null},{\"_id\":\"6b0d852e11350ce9f11acae6\",\"name\":\"Jayron Ankara\",\"date\":\"2026-12-26T20:00:00.000Z\",\"start_time\":\"2026-12-26T20:00:00.000Z\",\"end_time\":\"2026-12-27T01:00:00.000Z\",\"venue\":{\"name\":\"Pixel Ankara\",\"slug\":\"pixel-ankara\"},\"slug\":\"jayron-ankara-12-26-26--244285e4\",\"image\":\"https://cdn.bugece.co/de5404fe-8fca-467c-b3a2-a0b322d9985c\",\"isEventGroup\":false,\"music_categories\":[{\"name\":\"Techno\",\"name_tr\":\"Techno@@techno-wt843dpohmre1d9d6vhbn\",\"name_en\":\"Techno@@techno-wt843dpohmre1d9d6vhbn\"}],\"city\":{\"name\":\"Ankara\"},\"banner_image\":\"https://cdn.bugece.co/eb2f1d1d-da71-4953-9ee0-435c20ae50a6\",\"popularity\":2254,\"_geo\":{\"lat\":39.9061408,\"lng\":32.8570323},\"sections\":[{\"slug\":\"simdi-satin-al-fh9dc\",\"name_tr\":\"Şimdi Satın Al\",\"name_en\":\"Buy Now\"},{\"slug\":\"ankara-3pffa\",\"name_tr\":\"Ankara\",\"name_en\":\"Ankara\"}],\"badges\":[],\"show_price\":true,\"starting_from\":650,\"starting_from_format\":\"₺650\",\"preview_tracks\":[],\"campaign_badges\":[],\"app_starting_from\":null,\"app_starting_from_format\":\"\",\"notice\":null},{\"_id\":\"6ac8017cec32268105cb379d\",\"name\":\"Rift & Crow present: KAAI\",\"date\":\"2027-01-15T19:00:00.000Z\",\"start_time\":\"2027-01-15T19:00:00.000Z\",\"end_time\":\"2027-01-16T02:00:00.000Z\",\"venue\":{\"name\":\"Kite Ankara\",\"slug\":\"kite-ankara\"},\"slug\":\"rift-and-crow-present-kaai-01-15-27--352d657e\",\"image\":\"https://cdn.bugece.co/a7d272c8-623d-4741-8e25-b31758ca2ad8\",\"isEventGroup\":false,\"music_categories\":[{\"name\":\"Hard Techno\",\"name_tr\":\"Hard Techno@@hard-techno-5qj6p2h7ej9aii4jkclnxa\",\"name_en\":\"Hard Techno@@hard-techno-5qj6p2h7ej9aii4jkclnxa\"}],\"city\":{\"name\":\"Ankara\"},\"banner_image\":\"https://cdn.bugece.co/0a47d8ca-5ab7-46c9-8821-012795bf1fc0\",\"popularity\":53,\"_geo\":{\"lat\":39.898818,\"lng\":32.853681},\"sections\":[{\"slug\":\"simdi-satin-al-fh9dc\",\"name_tr\":\"Şimdi Satın Al\",\"name_en\":\"Buy Now\"},{\"slug\":\"ankara-3pffa\",\"name_tr\":\"Ankara\",\"name_en\":\"Ankara\"},{\"slug\":\"techno-event-d5pg1\",\"name_tr\":\"Techno  ⛓️\",\"name_en\":\"Techno ⛓️\"},{\"slug\":\"sadece-bugecede-fhgv1\",\"name_tr\":\"Sadece BUGECE'de\",\"name_en\":\"Only on BUGECE\"}],\"badges\":[],\"show_price\":true,\"starting_from\":400,\"starting_from_format\":\"₺400\",\"preview_tracks\":[{\"provider\":\"apple_music\",\"id\":\"1870517235\",\"title\":\"Make It Go Hard\",\"artist_name\":\"KAAI\",\"album_name\":\"Make It Go Hard & Whole Club Moving - Single\",\"artwork_url\":\"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/af/c4/55afc4b8-be9d-dbed-23cf-71aa0da5f2bd/8715576222528_cover.jpg/600x600bb.jpg\",\"preview_url\":\"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/08/0a/bf080acb-9100-f567-a2a8-fbbc92e03331/mzaf_13748178251012337947.plus.aac.p.m4a\",\"apple_music_url\":\"https://music.apple.com/tr/album/make-it-go-hard/1870517228?i=1870517235\",\"duration_ms\":220500},{\"provider\":\"apple_music\",\"id\":\"1870517236\",\"title\":\"Whole Club Moving\",\"artist_name\":\"KAAI\",\"album_name\":\"Make It Go Hard & Whole Club Moving - Single\",\"artwork_url\":\"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/af/c4/55afc4b8-be9d-dbed-23cf-71aa0da5f2bd/8715576222528_cover.jpg/600x600bb.jpg\",\"preview_url\":\"https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/75/ac/1475ac50-dd36-f725-2a65-f9a974328524/mzaf_11693183961310779561.plus.aac.p.m4a\",\"apple_music_url\":\"https://music.apple.com/tr/album/whole-club-moving/1870517228?i=1870517236\",\"duration_ms\":192469}],\"campaign_badges\":[],\"app_starting_from\":null,\"app_starting_from_format\":\"\",\"notice\":null}],\"facets\":[{\"name\":\"Techno\",\"slug\":\"techno-wt843dpohmre1d9d6vhbn\",\"count\":3},{\"name\":\"Hard Techno\",\"slug\":\"hard-techno-5qj6p2h7ej9aii4jkclnxa\",\"count\":2},{\"name\":\"Elektronik\",\"slug\":\"electronic-8zyxf4baqjrmqcqdt9zkz\",\"count\":2},{\"name\":\"House\",\"slug\":\"house-t9ifn0p8yfgooeh1kvy7\",\"count\":2},{\"name\":\"Indie Electronica\",\"slug\":\"indie-electronica-evvb5io92f50hmqfiz8r2\",\"count\":1},{\"name\":\"Trance\",\"slug\":\"trance-m7uhqi83wuvzleg2rtpk\",\"count\":1},{\"name\":\"Melodic\",\"slug\":\"melodic-6u6c3a45z1j9oon7n0kkr\",\"count\":1},{\"name\":\"Hardgroove\",\"slug\":\"hardgroove-5w9kaqzpwdk552shnre6\",\"count\":1}],\"cityFacets\":[],\"totalHits\":7,\"actualHits\":3,\"meta\":\"Ankara\"},\"success\":true,\"messages\":[],\"status\":\"OK\"}"
+ ],
+ "dobApi": [
+  200,
+  "{\"baslangicSayfaNo\":1,\"data\":[{\"temsilId\":0,\"oyunTarihi\":\"2026-12-24T20:00:00\",\"oyunSaatleri\":[\"20:00\"],\"eserKodu\":1648,\"mudurlukAdi\":\"İSTANBUL\",\"sahneAdi\":\"AKM TÜRK TELEKOM OPERA SALONU\",\"eserAnaGrupAdi\":null,\"eserAnaGrupAdiEn\":null,\"eserGrupAdi\":null,\"eserGrupAdiEn\":null,\"eserAdi\":\"FAUST\",\"eserAdiEn\":\"FAUST\",\"eserKonu\":\"\\r\\nİnsan Ruhunun Karanlığına Yolculuk\\r\\n<br>\\r\\nİstanbul Devlet Opera ve Balesi, Gounod'nun Etkileyici Operasını Sahneliyor.\\r\\n<br>\\r\\n\\tAlman yazar J. W. Goethe'nin aynı adlı eserinden uyarlanan, Fransız besteci Charles-François Gounod'nun  başyapıtı 'Faust' operası, İstanbul Devlet Opera ve Balesi tarafından sahneleniyor. İyilik ile kötülük, umut ile çaresizlik, dünyevi arzular ile manevi değerler arasında şekillenen Faust, insan ruhunun derinliklerine uzanan hikâyesiyle, izleyiciyi büyüleyici bir opera deneyimine davet ediyor.\\r\\n\\tAtatürk Kültür Merkezi - Türk Telekom Opera Salonu'nda sahnelenecek olan 'Faust' operası, dramatik yapısı, görkemli rejisi ve çarpıcı görselliğiyle ile dikkat çekiyor.  Goethe'nin edebiyat, politika ve doğa bilimleri üzerine yazdığı tüm eserlerinin bir özeti olarak kabul edilen 'Faust'un librettosu, Jules Paul Barbier ile Michel Florentin Carré tarafından kaleme alınmış. \\r\\nEserin izleyiciyi etkisi altına alan sürükleyici hikâyesi ise şöyle şekilleniyor\\r\\nBir dilek, bir anlaşma, geri dönüşü olmayan bir yolculuk!\\r\\nİhtiyar Doktor Faust, kasvetli, karanlık odasında gençliğinin özlemini duymaktadır. Dua da etse derdine çare bulacağından emin değildir. Bu nedenle şeytanı çağırmaya karar verir. Şeytan Méphistophélès yüzünde alaycı gülümseyişiyle gelir ve Faust'a ne istediğini sorar, 'Para mı, ün mü?' Yaşlı doktor Faust ise hiç birini istemez, o sadece gençliğini arzulamaktadır.  Şeytan ona gençliğini verecektir ancak buna karşılık ondan ruhunu ister. Ve Méphistophélès kozunu oynar.  Aniden güzel bir kız hayali belirir, bu Marguerite'dir. Marguerite'i gören Faust heyecanla pazarlığı kabul eder. Böylece olaylar gelişir ve Faust genç bir delikanlı olarak kaderini Şeytan Méphistophélès'nin ellerine bırakır.\\r\\n\\r\\n\",\"eserKonuEn\":\"\",\"seoUrl\":\"faust-1648\",\"seoUrlEn\":\"faust-1648\",\"seoFullUrl\":\"\",\"afisler\":[\"https://hitit-f01.kultur.gov.tr/dob/galeri/eser/1648/afis/faust_afis_2026_web.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798534678&Signature=CjYrXBQROy4dTND7mOf7Pr5BSI4%3D\"]},{\"temsilId\":0,\"oyunTarihi\":\"2026-12-24T20:00:00\",\"oyunSaatleri\":[\"20:00\"],\"eserKodu\":252,\"mudurlukAdi\":\"İZMİR\",\"sahneAdi\":\"BORNOVA KÜLTÜR VE SANAT MERKEZİ NECDET AYDIN SALONU\",\"eserAnaGrupAdi\":null,\"eserAnaGrupAdiEn\":null,\"eserGrupAdi\":null,\"eserGrupAdiEn\":null,\"eserAdi\":\"FİGARO'NUN DÜĞÜNÜ\",\"eserAdiEn\":\"FİGARO'NUN DÜĞÜNÜ\",\"eserKonu\":\"\\r\\nOpera, Kont Almaviva'nın hizmetkârları Figaro ve Susanna'nın evlilik hazırlıklarıyla başlar. Ancak Kont, Susanna'ya ilgi duymakta ve 'ilk gece hakkı'nı yeniden canlandırmayı planlamaktadır. Figaro, Kont'un niyetini öğrenince bu planı bozmak için stratejiler geliştirmeye başlar. Aynı zamanda, Marcellina adlı bir kadın, Figaro'nun ona olan borcunu öne sürerek onunla evlenmek ister ve Dr. Bartolo ile birlikte bu amaçla harekete geçer. Bu karmaşaya, genç ve aşk dolu Cherubino'nun Kontes'e olan ilgisi ve sakarlıkları da eklenir.\\r\\n\\r\\nOperanın ilerleyen bölümlerinde, Susanna ve Kontes, Kont'u kandırmak ve onun sadakatsizliğini ortaya çıkarmak için bir plan yaparlar. Cherubino'nun kadın kılığına girmesi ve gizli buluşmaların ayarlanması gibi entrikalarla dolu olaylar gelişir. Yanlış kimlikler, gizli notlar ve beklenmedik karşılaşmalar sonucunda, karakterler arasında birçok yanlış anlaşılma ve komik durum yaşanır. Son perdede, tüm yanlış anlamalar ve entrikalar açığa çıkar; Kont hatalarını kabul eder ve Susanna ile Figaro sonunda mutlu bir şekilde evlenirler. Opera, affetme ve aşkın zaferi temalarıyla mutlu bir sona ulaşır.\\r\\n\",\"eserKonuEn\":\"\",\"seoUrl\":\"figaronun-dugunu-252\",\"seoUrlEn\":\"figaronun-dugunu-252\",\"seoFullUrl\":\"https://biletinial.com/opera-bale/figaronun-dugunu-izmir-dob\",\"afisler\":[\"https://hitit-f01.kultur.gov.tr/dob/galeri/eser/252/afis/figaro'nun_dugunu_web_afis_03.webp?AWSAccessKeyId=r6xYGvg268QeU7xRGVj7&Expires=1798534678&Signature=xEcpiXzs62AgsGVy%2BxQ4T8Vf7Ug%3D\"]},{\"temsilId\":0,\"oyunTarihi\":\"2026-12-24T20:00:00\",\"oyunSaatleri\":[\"20:00\"],\"eserKodu\":114,\"mudurlukAdi\":\"ANKARA\",\"sahneAdi\":\"ATATÜRK SANAT MERKEZİ ÇANKAYA KIRMIZI SALON\",\"eserAnaGrupAdi\":null,\"eserAnaGrupAdiEn\":null,\"eserGrupAdi\":null,\"eserGrupAdiEn\":null,\"eserAdi\":\"FINDIKKIRAN\",\"eserAdiEn\":\"FINDIKKIRAN\",\"eserKonu\":\"\\r\\n1. Perde\\r\\n\\r\\n1. Tablo\\r\\n\\r\\nAlmanya\\r\\n\\r\\n1850'li yıllarda bir Noel günü Almanya'da bir evin salonu… (İlk kez bir yılbaşı ağacının süslendiği, yıllar öncesinin Almanya'sında, Nurnberg Belediye Başkanı Herr Stahlabaum'un evi.) Başkanın eşi, kızı Clara, arkadaşları, onların çocukları hep birlikte Noel'i kutlamak üzere toplanmışlardır. Salonu mutlu yüzler doldurmuştur. Çocuklar için çokça hediyeler hazırlanmıştır; davullar, bebekler ve daha birçok hediye çocuklara paylaştırılır…\\r\\n\\r\\nÇağrılanlar arasında bulunan Doktor Drosselmayer'in salona girişiyle neşe büsbütün artar; Clara'nın amcası olan bu konuk, çocukların gözdesidir; zira onların oyunlarına katılmakta, çeşitli sihirbazlık numaraları yaparak onları eğlendirmektedir. Bugüne özel çocuklar için bir kukla oyunu da planlamıştır. Drosselmayer'in, yeğeni Clara'ya getirdiği hediye, oyuncak asker şeklinde bir fındık kıracağıdır. Clara oyuncağına bayılmıştır; ona sarılır ve bırakmak istemez. Salondaki diğer çocuklar da bu fındık kıracağına sahip olmak isterler; böylece çocuklar arasında bir paylaşma kavgası yaşanır; hengamede bu oyuncak zarar görür. Drosselmayer amca, oyuncağı cebinden çıkardığı bir mendile sararak, onararak yeğenine verir. Noel partisi, konukların ayrılmasıyla sonlanır.\\r\\n\\r\\n2. Tablo\\r\\n\\r\\nClara amcasının getirdiği armağanı çok sevmiştir; odasında uyumak yerine oyuncağını kucağına alarak salonda uyuyakalır. Rüyasında, küçük fareler Fındıkkıran'a saldırmaktadır; Clara s"
+ ]
+}
