@@ -11,10 +11,14 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scraper/harita-yer.mjs
       - run: |
           mkdir -p /tmp/e/c && cd /tmp/e && B=https://nevarneyok.net.tr/data
           al() { curl -fsSL --retry 3 --retry-delay 5 -o "$1" "$B/$1" && head -c 1 "$1" | grep -q '[{[]' || { echo "yok $1"; rm -f "$1"; }; }
           for f in events.json films.json festival.json health.json cities.json venues.json venues-tr.json sinema-indirim.json one-cikan.json; do al $f; done
           for f in $(cd $GITHUB_WORKSPACE/data/c && ls *.json); do al c/$f; sleep 0.3; done
           ls -la . | head -30; ls c | wc -l; du -sh .
+          cp /tmp/y/yer.json .
           git init -q -b harita-etk && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Güncel etkinlikler" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-etk
