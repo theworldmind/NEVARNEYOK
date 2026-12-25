@@ -1,0 +1,132 @@
+{
+ "runAt": "2026-12-25T22:12:45.385Z",
+ "mode": "full",
+ "total": 46,
+ "written": false,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 44,
+   "prevCount": 34,
+   "error": "",
+   "notes": [
+    "açık veri: 37 seans",
+    "biletinial.com/tr-tr/tiyatro/isparta: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/isparta: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/isparta: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 104,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:45.385Z",
+   "okCount": 44
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 18,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/isparta-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/isparta-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/isparta-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/isparta-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 431,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:09:45.545Z",
+   "okCount": 18
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans"
+   ],
+   "seconds": 1,
+   "failStreak": 54,
+   "lastOk": null,
+   "okCount": null
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 8,
+   "prevCount": 9,
+   "error": "",
+   "notes": [
+    "allevents.in/isparta: 7 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/all: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/concerts: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/parties: 6 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/comedy: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/performances: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/workshops: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/isparta/kids: 4 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 163,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:45.385Z",
+   "okCount": 8
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 1,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/isparta: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. NEON PARTİ |  |  |  | 2027-11-25); geçmiş 1 (ör. TECHNO/RAVE PARTY | Beygir Performance Hall (Fatih Mah. 4508/İ No:9) [1] |  |  | 2026-12-09)"
+   ],
+   "seconds": 11,
+   "failStreak": 8,
+   "lastOk": "2026-12-09T10:00:33.395Z",
+   "okCount": 1
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, belediye: isparta.bel.tr=takvim yok"
+   ],
+   "seconds": 14,
+   "failStreak": 1,
+   "lastOk": null,
+   "okCount": null
+  }
+ }
+}

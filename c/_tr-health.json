@@ -1,0 +1,125 @@
+{
+ "runAt": "2026-12-25T22:00:57.999Z",
+ "mode": "full",
+ "total": 4034,
+ "written": true,
+ "sources": {
+  "sanatcepte": {
+   "id": "sanatcepte",
+   "name": "Sanatçepte",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 815,
+   "prevCount": 720,
+   "error": "",
+   "notes": [
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 318 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
+   ],
+   "seconds": 192,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:00:57.999Z",
+   "okCount": 815
+  },
+  "akansel": {
+   "id": "akansel",
+   "name": "Akansel",
+   "kind": "mekan",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 8,
+   "error": "",
+   "notes": [
+    "liste açılmadı: https://akanselegitimdanismanlik.com/seminerler.aspx (page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://akanselegitimdanismanlik.com/seminerler.aspx\", waiting until \"domcontentloaded\"\n)"
+   ],
+   "seconds": 55,
+   "failStreak": 1,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 8
+  },
+  "dob": {
+   "id": "dob",
+   "name": "DOB",
+   "kind": "kurum",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 181,
+   "error": "",
+   "notes": [
+    "açık veri okunamadı: apimain.operabale.gov.tr/v1/web/temsil/program/listele?sehir → fetch failed"
+   ],
+   "seconds": 32,
+   "failStreak": 1,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 181
+  },
+  "tiyatrolar": {
+   "id": "tiyatrolar",
+   "name": "tiyatrolar.com.tr",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 34,
+   "prevCount": 52,
+   "error": "",
+   "notes": [
+    "tiyatrolar.com.tr/: 226 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 46 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 37 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "site haritası: 0 adres",
+    "elenen: geçmiş 246 (ör. Bay Samir |  |  |  | 2024-01-02); etkinlik değil 35 (ör. ELLİ (Kalabalık Bir Oda) |  |  |  | 2026-12-26)"
+   ],
+   "seconds": 585,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:00:57.999Z",
+   "okCount": 34
+  },
+  "iticket": {
+   "id": "iticket",
+   "name": "iTicket",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "iticket.com.tr/etkinlikler/tumu?page=1: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=2: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=3: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=4: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=5: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=6: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 229,
+   "failStreak": 36,
+   "lastOk": "2026-11-25T07:06:29.502Z",
+   "okCount": null
+  },
+  "biletix": {
+   "id": "biletix",
+   "name": "Biletix",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 5901,
+   "prevCount": 5754,
+   "error": "",
+   "notes": [
+    "açık veri: 3081 seans, 3036 detay sayfası, dizinde 3081 kayıt",
+    "elenen: etkinlik değil 32 (ör. Yukatel Denizli Basket - Fenerbahçe Tarfin | PAU Arena Spor Salonu |  | Denizli | 2026-12-26); kalite 25 (ör. Biletix Hediye Kart | İlgili Ürünler |  | İstanbul | 2026-12-31); geçmiş 177 (ör. Antalya Kum Heykel Müzesi - 2026 | Antalya Kum Heykel Müzesi | MURATPAŞA, Antalya |  | 2026-12-25)"
+   ],
+   "seconds": 3934,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:00:57.999Z",
+   "okCount": 5901
+  }
+ }
+}
