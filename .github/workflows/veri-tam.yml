@@ -1,0 +1,200 @@
+# Eski sitenin bütün veri çekişi (81 il + Türkiye listeleri + sinema seansları + belediyeler) -> "veri-tam" dalı. main'e ve siteye dokunmaz.
+name: Tam tarama (ayri dal)
+on:
+  push:
+    branches: [veri-tam-is]
+permissions:
+  contents: write
+concurrency:
+  group: veri-tam
+  cancel-in-progress: true
+env:
+  TZ: Europe/Istanbul
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      iller: ${{ steps.l.outputs.iller }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        working-directory: scraper
+        env:
+          SECIM: ${{ github.event.inputs.iller }}
+        run: |
+          echo "iller=$(node -e "import('./lib/cities.mjs').then(m=>{const s=(process.env.SECIM||'').split(/\s+/).filter(Boolean);console.log(JSON.stringify(m.CITIES.filter(c=>c.id!=='ankara'&&(!s.length||s.includes(c.id))).map(c=>({id:c.id,name:c.name}))))})")" >> "$GITHUB_OUTPUT"
+
+  turkiye:
+    # Bütün Türkiye'yi tek listede veren kamu kaynakları: bir kez taranır, her etkinlik iline dağıtılır
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Bağımlılıkları kur
+        working-directory: scraper
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Sanatçepte ve DOB (bütün Türkiye)
+        working-directory: scraper
+        continue-on-error: true
+        env:
+          CITY: tr
+          SOURCES_FILE: ./sources/city.mjs
+          OUT_FILE: ${{ github.workspace }}/data/c/_tr.json
+          HEALTH_FILE: ${{ github.workspace }}/data/c/_tr-health.json
+          HEALTH_MD: scraper/out/health-tr.md
+          SOURCE_TIMEOUT_MIN: 170
+          PARALLEL: 5
+        run: mkdir -p ../data/c && node run.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: il-tr
+          path: data/c/_tr*.json
+          if-no-files-found: ignore
+          retention-days: 2
+
+  ankara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - working-directory: scraper
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - working-directory: scraper
+        continue-on-error: true
+        timeout-minutes: 20
+        run: node haber-kesif.mjs
+      - working-directory: scraper
+        continue-on-error: true
+        run: node run.mjs
+      - working-directory: scraper
+        continue-on-error: true
+        run: node films.mjs
+      - working-directory: scraper
+        continue-on-error: true
+        run: node sinema-indirim.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ankara
+          path: |
+            data/events.json
+            data/films.json
+            data/haber.json
+            data/health.json
+            data/sinema-indirim.json
+          retention-days: 2
+
+  kesif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - working-directory: scraper
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          mkdir -p /tmp/k
+          for u in https://kultursanat.istanbul/etkinlikler https://kultur.istanbul/etkinlikler/ https://www.akmistanbul.gov.tr/tr/etkinlikler https://www.zorlupsm.com/etkinlikler https://www.issanat.com.tr/etkinlikler https://www.borusansanat.com/tr/etkinlikler https://biletiva.com/etkinlikler https://www.gazetekadikoy.com.tr/etkinlikler https://www.bursa.bel.tr/etkinlikler https://www.izmir.art/tr/etkinlikler https://www.aassm.org.tr/etkinlikler https://sehirtiyatrolari.ibb.istanbul/program https://www.eventseye.com/fairs/c0_salons_turkiye.html https://www.tobb.org.tr/FuarlarMudurlugu/Sayfalar/AnaSayfa.php https://www.ktb.gov.tr/genel/searchhtmlgenerator.aspx https://www.muze.gov.tr/etkinlikler https://www.sahne.gov.tr https://www.meetup.com/find/tr--istanbul/ https://www.hepsibilet.com https://www.biletall.com/etkinlik https://www.biletcim.com.tr https://www.kultursanathaber.com/etkinlik https://www.festtr.com https://www.eventbrite.com/d/turkey--samsun/events/; do
+            echo "##### $u"; timeout 100 node probe.mjs "$u" 2>&1 | cut -c1-300 | head -60
+          done > /tmp/k/kesif.txt || true
+      - uses: actions/upload-artifact@v4
+        with: { name: kesif, path: /tmp/k, retention-days: 2 }
+
+  il:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        il: ${{ fromJSON(needs.liste.outputs.iller) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Bağımlılıkları kur
+        working-directory: scraper
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Tara (${{ matrix.il.name }})
+        working-directory: scraper
+        continue-on-error: true
+        env:
+          CITY: ${{ matrix.il.id }}
+          CITY_NAME: ${{ matrix.il.name }}
+          SOURCES_FILE: ./sources/city.mjs
+          OUT_FILE: ${{ github.workspace }}/data/c/src/${{ matrix.il.id }}.json
+          HEALTH_FILE: ${{ github.workspace }}/data/c/src/${{ matrix.il.id }}-health.json
+          HEALTH_MD: scraper/out/health-${{ matrix.il.id }}.md
+          PARALLEL: 2
+        run: mkdir -p ../data/c/src && node run.mjs
+      - name: Sinema seansları (${{ matrix.il.name }})
+        working-directory: scraper
+        continue-on-error: true
+        env:
+          CITY: ${{ matrix.il.id }}
+          CITY_NAME: ${{ matrix.il.name }}
+          SINEMA_CITY: ${{ matrix.il.id == 'istanbul' && 'istanbul,istanbul-anadolu' || matrix.il.id == 'afyonkarahisar' && 'afyon' || matrix.il.id == 'sakarya' && 'adapazari' || matrix.il.id }}
+          FILMS_FILE: ${{ github.workspace }}/data/c/${{ matrix.il.id }}-films.json
+        run: node films.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: il-${{ matrix.il.id }}
+          path: |
+            data/c/src/${{ matrix.il.id }}*.json
+            data/c/${{ matrix.il.id }}-films.json
+          if-no-files-found: ignore
+          retention-days: 2
+
+  birlestir:
+    needs: [il, turkiye, ankara, kesif]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: il-*
+          path: /tmp/il
+      - name: Taramaları yerine koy
+        run: |
+          mkdir -p data/c/src
+          shopt -s nullglob globstar
+          for f in /tmp/il/**/*.json; do
+            b=$(basename "$f")
+            case "$b" in
+              _tr*) cp "$f" "data/c/$b" ;;
+              *-films.json) cp "$f" "data/c/$b" ;;
+              *) cp "$f" "data/c/src/$b" ;;
+            esac
+          done
+          ls data/c | head -50
+      - uses: actions/download-artifact@v4
+        with: { name: ankara, path: data }
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        with: { name: kesif, path: /tmp/k }
+        continue-on-error: true
+      - name: Birleştir
+        working-directory: scraper
+        run: node sehirler-birlestir.mjs
+      - working-directory: scraper
+        continue-on-error: true
+        run: node festival.mjs; node saglik.mjs || true
+      - run: |
+          mkdir /tmp/v && cp -r data/c data/*.json /tmp/v/ && rm -rf /tmp/v/c/src/*.tmp && cp /tmp/k/kesif.txt /tmp/v/ || true
+          cd /tmp/v && git init -q -b veri-tam && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Tam tarama" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" veri-tam

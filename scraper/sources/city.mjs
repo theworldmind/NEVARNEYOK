@@ -5,6 +5,7 @@
 // her etkinlik adresindeki ile göre dağıtılır (sehirler-birlestir.mjs).
 import * as P from "./parsers.mjs";
 import { cityById } from "../lib/cities.mjs";
+import { belediyeKaynak } from "../lib/belediye.mjs";
 
 const CITY = process.env.CITY || "ankara";
 const C = cityById(CITY);
@@ -78,4 +79,5 @@ const LOCAL = {
   antalya: [L("antalya-bel", "Antalya Büyükşehir", "https://www.antalya.bel.tr", "https://www.antalya.bel.tr/tr/etkinlikler", /antalya\.bel\.tr\/tr\/etkinlik-detay\/[a-z0-9-]+/i, { kind: "kurum" })],
   eskisehir: [L("efkm", "Eskişehir Fuar ve Kongre Merkezi", "https://www.efkm.com.tr", "https://www.efkm.com.tr/etkinlikler", /efkm\.com\.tr\/etkinlikler\/[a-z0-9-]+-\d+/i)],
 };
-export default CITY === "tr" ? TR : [...ONE, ...(LOCAL[C.id] || [])];
+// Belediyelerin etkinlik takvimleri: her ilde büyükşehir/merkez ve kültür programı yoğun ilçeler, her taramada (23.12.2026)
+export default CITY === "tr" ? TR : [...ONE, ...(LOCAL[C.id] || []), ...belediyeKaynak(C.id, C.name)];

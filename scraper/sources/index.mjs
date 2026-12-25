@@ -18,6 +18,7 @@
 // listings/link alanları o raporla ve kaydedilen sayfa örnekleriyle (debug artifact) düzeltilir.
 
 import * as P from "./parsers.mjs";
+import { belediyeKaynak } from "../lib/belediye.mjs";
 
 // Aylık takvim sayfası: bu ay (k=0) ve gelecek ay (k=1)
 function monthUrl(base, k) { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + k); return `${base}?&month=${d.getMonth() + 1}&year=${d.getFullYear()}`; }
@@ -138,4 +139,6 @@ export default [
   { id: "kultur-ankara", enabled: false, /* alan adı artık çözülmüyor (06.11.2026) */ name: "Kültür Ankara", kind: "toplayici", home: "https://kultur.ankara.bel.tr",
     listings: ["https://kultur.ankara.bel.tr/etkinlikler"],
     link: /kultur\.ankara\.bel\.tr\/(etkinlik|etkinlikler)\/[^?#]+/i, render: true, city: "ankara" },
+  // Kendi kaynağı olmayan Ankara ilçe belediyeleri: etkinlik takvimi kendiliğinden bulunur (23.12.2026)
+  ...belediyeKaynak("ankara", "Ankara"),
 ];

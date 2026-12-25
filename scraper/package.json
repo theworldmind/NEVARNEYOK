@@ -9,7 +9,7 @@
     "pages": "node build-pages.mjs",
     "social": "node social.mjs",
     "all": "node run.mjs && node build-pages.mjs && node social.mjs",
-    "test": "node test/run-tests.mjs"
+    "test": "node test/run-tests.mjs && node test/belediye-test.mjs"
   },
   "dependencies": {
     "playwright": "1.63.0"
