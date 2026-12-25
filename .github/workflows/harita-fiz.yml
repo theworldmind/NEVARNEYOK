@@ -22,4 +22,4 @@ jobs:
       - name: Dala yaz
         if: always()
         run: |
-          cd /tmp/cikti && ls -la && git init -q -b harita-uydu && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-uydu
+          cd /tmp/cikti && ls -la && git init -q -b harita-uydu4 && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-uydu4

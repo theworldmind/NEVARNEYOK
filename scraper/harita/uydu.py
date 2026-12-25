@@ -29,15 +29,16 @@ def uydu():
         if not len(i) or not len(j):return q,None,0,0,'dışarıda'
         lng=boy(x0+(j+.5)*C);lat=enl(z0+(i+.5)*C);mx,my=np.meshgrid(((lng-t.left)/(t.right-t.left)*n-.5).astype(np.float32),((t.top-lat)/(t.top-t.bottom)*n-.5).astype(np.float32))
         d=cv2.remap(np.moveaxis(v,0,2),mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);ok=(lng>=t.left)&(lng<t.right);ok2=(lat>t.bottom)&(lat<=t.top)
+        d=(255*np.sqrt(np.clip(d/3600,0,1))).astype(np.uint8)
         return q,d,(i,ok2),(j,ok),float(np.percentile(v,98))
     R={}
-    for ad,W,H,x0,z0,C,n,T in(('uydu',20700,8400,X0,Z0,.8,1200,[(a,b) for a in range(35,43) for b in range(25,45)]),('cevre',6496,3664,round((35.4-32.853)*852-20774/2),round(-(mz(39.05)-M0)*852-11725/2),3.2,320,[(a,b) for a in range(32,46) for b in range(22,49)])):
+    for ad,W,H,x0,z0,C,n,T in(('uydu',41400,16800,X0,Z0,.4,2400,[(a,b) for a in range(35,43) for b in range(25,45)]),):
         M=np.zeros((H,W,3),np.uint8);s=0;h=[];P=[]
-        with ThreadPoolExecutor(8) as p:
+        with ThreadPoolExecutor(6) as p:
             for q,d,i,j,e in p.map(lambda q:karo(q,W,H,x0,z0,C,n),T):
                 if d is None:h.append((q,e));continue
-                s+=1;P.append(e);i,oi=i;j,oj=j;v=(255*np.sqrt(np.clip(d/3600,0,1))).astype(np.uint8)[np.ix_(oi,oj)];M[np.ix_(i[oi],j[oj])]=v[...,::-1]
-        cv2.imwrite(O+ad+'.jpg',M,[1,93]);b=open(O+ad+'.jpg','rb').read();os.remove(O+ad+'.jpg');R[ad]=dict(karo=s,x0=x0,z0=z0,W=W,H=H,yuzde98=np.median(P),hata=h[:3],mb=boluk(ad+'.jpg',b));del M
+                s+=1;P.append(e);i,oi=i;j,oj=j;v=d[np.ix_(oi,oj)];M[np.ix_(i[oi],j[oj])]=v[...,::-1]
+        [cv2.imwrite(O+f'u4.{q}.jpg',M[:,q*4140:(q+1)*4140],[1,92]) for q in range(10)];R[ad]=dict(karo=s,x0=x0,z0=z0,W=W,H=H)
     return R
 def ortu():
     import shapely
@@ -85,4 +86,4 @@ def gece():
             try:d=al(u);open(O+f'gece-{L}-{k}.png','wb').write(d);R[f'{L}{k}']=(len(d),str(d[:60]) if d[:4]!=b'\x89PNG' else 'png')
             except Exception as e:R[f'{L}{k}']=str(e)[:120]
     return R
-for f in(gece,uydu,ortu):dene(f)
+for f in(uydu,):dene(f)
