@@ -61,6 +61,9 @@ export function parseList(html) {
   return out;
 }
 
+// b<no>: Biletinial seansı, v<salon>/<no>: Biletiva koltuk sayfası, ötekiler tam adres
+export function kisaBag(u) { let m; if ((m = u.match(/biletinial\.com\/.*[?&]seanceId=(\d+)/i))) return "b" + m[1]; if ((m = u.match(/biletiva\.com\/seats\/([^?#]+)/i))) return "v" + m[1]; return /^https:\/\//.test(u) && !/sinemalar\.com/.test(u) ? u : ""; }
+
 /* Filmin Ankara seans sayfası: 7 günün her biri için salon → [saat, biçim] */
 export function parseSeances(html) {
   const days = {}, cinemas = {};
@@ -71,14 +74,17 @@ export function parseSeances(html) {
       const nm = card.match(/href="https?:\/\/www\.sinemalar\.com\/sinemasalonu\/(\d+)\/[^"]*"[^>]*>\s*<h3>([\s\S]*?)<\/h3>/);
       if (!nm) continue;
       const cid = +nm[1];
-      if (!cinemas[cid]) cinemas[cid] = { name: txt(nm[2]).replace(new RegExp("^" + CITY_NAME + "\\s+", "i"), ""), addr: txt((card.match(/<div class="card-info dark">([^<]*)<\/div>/) || [])[1] || "").replace(/\s*\d+([.,]\d+)?\s*km$/i, "") };
+      if (!cinemas[cid]) cinemas[cid] = { name: txt(nm[2]).replace(new RegExp("^" + CITY_NAME + "\\s+", "i"), ""), addr: txt((card.match(/<div class="card-info dark">([^<]*)<\/div>/) || [])[1] || "").replace(/\s*\d+([.,]\d+)?\s*km$/i, ""), ...(card.match(/href="tel:([^"]+)"/) ? { tel: txt(card.match(/href="tel:([^"]+)"/)[1]) } : {}) };
       for (const sg of card.split(/<div class="seance"/).slice(1)) {
         const fmt = [((sg.match(/data-dimension="([^"]*)"/) || [])[1] || ""), ((sg.match(/data-language="([^"]*)"/) || [])[1] || "")].filter(Boolean).join(" ");
+        const oz = txt((sg.match(/\dD\s*-\s*([^<-]+?)\s*-\s*[^<-]+</) || [])[1] || ""), bicim = oz && !/^standart$/i.test(oz) ? fmt.replace(/^(\dD)?/, (m) => (m + " " + oz).trim()) : fmt; // 4DX, IMAX gibi salon türü
         // saat iki biçimde yazılır: online bilet satan salonda düğme (<a class="btn …"><span>19:30</span>), satmayanda düz etiket (<div class="chip">19:00</div>)
         // (15.11.2026: yalnızca düğme okunuyordu; Samsun Piazza gibi bilet satmayan salonlar bütün illerde kayboluyordu)
         const times = [...sg.matchAll(/(?:<a class="btn secondary vertical[^"]*"[^>]*>\s*<span>|<div class="chip[^"]*">\s*)(\d{1,2}:\d{2})\s*</g)].map((m) => m[1].padStart(5, "0"));
+        // Seansın kendi bilet/koltuk sayfası (26.12.2026, kullanıcı: "bilet almak isteyeni bir siteye atıyorsun"): yalnızca bağlantı saklanır, sayfa açılmaz
+        const bag = Object.fromEntries([...sg.matchAll(/<a class="btn secondary vertical([^>]*)>\s*<span>(\d{1,2}:\d{2})\s*</g)].map((m) => [m[2].padStart(5, "0"), kisaBag(decodeEntities((m[1].match(/href="([^"]+)"/) || [])[1] || ""))]));
         if (!times.length) { if (/\d{1,2}:\d{2}/.test(sg)) parseSeances.miss = (parseSeances.miss || 0) + 1; continue; }
-        ((days[d] ||= {})[cid] ||= []).push([times, fmt]);
+        ((days[d] ||= {})[cid] ||= []).push([times, bicim, times.map((t) => bag[t] || "")]);
       }
     }
   }
@@ -122,7 +128,7 @@ export async function main() {
     const s = {};
     for (const [d, byC] of Object.entries(days)) {
       if (d < today) continue;
-      s[d] = Object.entries(byC).map(([cid, groups]) => [+cid, groups.map(([t, fmt]) => `${t.join(",")}${fmt ? "|" + fmt : ""}`).join(";")]);
+      s[d] = Object.entries(byC).map(([cid, groups]) => [+cid, groups.map(([t, fmt]) => `${t.join(",")}${fmt ? "|" + fmt : ""}`).join(";"), ...(groups.some((g) => g[2].some(Boolean)) ? [groups.map((g) => g[2].join(",")).join(";")] : [])]);
     }
     const nS = Object.values(s).flat().reduce((n, [, g]) => n + g.split(/[;,]/).length, 0);
     if (!nS && !(f.release >= today)) return; // ilde seansı olmayan eski filmler alınmaz
