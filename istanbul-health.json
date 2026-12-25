@@ -1,0 +1,61 @@
+{
+ "runAt": "2026-12-25T22:46:21.707Z",
+ "mode": "full",
+ "total": 77,
+ "written": true,
+ "sources": {
+  "akm": {
+   "id": "akm",
+   "name": "Atatürk Kültür Merkezi",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 23,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.akmistanbul.gov.tr/tr/etkinlikler: 24 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | KÜLTÜR SOKAĞI |  |  | 2027-01-02)"
+   ],
+   "seconds": 19,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:46:21.707Z",
+   "okCount": 23
+  },
+  "issanat": {
+   "id": "issanat",
+   "name": "İş Sanat",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 17,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "issanat.com.tr/sahne-sanatlari/etkinlikler/: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 34,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:46:21.707Z",
+   "okCount": 17
+  },
+  "meetup": {
+   "id": "meetup",
+   "name": "Meetup",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 39,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.meetup.com/find/tr--istanbul/: 34 bağlantı, 34 yapısal, 8 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 1 (ör. Stylish New Year's Eve Party in Maçka | InterNations Istanbul | Join InterNations to see location, Istanbul, Istanbul |  | 2026-12-31); kalite 7 (ör. Free Coaching Q&A | Career & Personal Growth | Online event |  |  | 2027-01-04)"
+   ],
+   "seconds": 24,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:46:21.707Z",
+   "okCount": 39
+  }
+ }
+}

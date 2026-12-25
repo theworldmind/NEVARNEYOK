@@ -1,0 +1,68 @@
+{
+ "runAt": "2026-12-25T22:47:01.720Z",
+ "mode": "full",
+ "total": 155,
+ "written": true,
+ "sources": {
+  "izmirart": {
+   "id": "izmirart",
+   "name": "İzmir.Art",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 146,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.izmir.art/etkinlikler?page=1: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=2: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=3: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=4: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=5: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=6: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=7: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.izmir.art/etkinlikler?page=8: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 173,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:47:01.720Z",
+   "okCount": 146
+  },
+  "aassm": {
+   "id": "aassm",
+   "name": "Ahmed Adnan Saygun Sanat Merkezi",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 12,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.aassm.org.tr/etkinlikler: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 4 (ör. AASSM | Küçük Salon |  |  | 2026-11-26)"
+   ],
+   "seconds": 17,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:47:01.720Z",
+   "okCount": 12
+  },
+  "meetup": {
+   "id": "meetup",
+   "name": "Meetup",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 9,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.meetup.com/find/tr--izmir/: 4 bağlantı, 4 yapısal, 8 JSON kaydı, durum 200",
+    "elenen: kalite 7 (ör. Free Coaching Q&A | Career & Personal Growth | Online event |  |  | 2027-01-04)"
+   ],
+   "seconds": 11,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:47:01.720Z",
+   "okCount": 9
+  }
+ }
+}
