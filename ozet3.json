@@ -1,0 +1,113 @@
+{
+ "gece": {
+  "VIIRS_Black_Marble0": [
+   9517899,
+   "png"
+  ],
+  "VIIRS_Black_Marble1": [
+   10786541,
+   "png"
+  ],
+  "VIIRS_Night_Lights0": [
+   2780410,
+   "png"
+  ],
+  "VIIRS_Night_Lights1": [
+   2902193,
+   "png"
+  ],
+  "VIIRS_CityLights_20120": [
+   9580549,
+   "png"
+  ],
+  "VIIRS_CityLights_20121": [
+   12721659,
+   "png"
+  ]
+ },
+ "liste": [
+  "rgbnir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E000_S2RGBNIR.tif",
+  "rgbnir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E001_S2RGBNIR.tif",
+  "rgbnir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E002_S2RGBNIR.tif",
+  "rgbnir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E003_S2RGBNIR.tif"
+ ],
+ "uydu": {
+  "uydu": {
+   "karo": 132,
+   "x0": -6240,
+   "z0": -2880,
+   "W": 20700,
+   "H": 8400,
+   "yuzde98": 1931.0,
+   "hata": [
+    [
+     [
+      35,
+      25
+     ],
+     "dışarıda"
+    ],
+    [
+     [
+      35,
+      26
+     ],
+     "dışarıda"
+    ],
+    [
+     [
+      35,
+      27
+     ],
+     "dışarıda"
+    ]
+   ],
+   "mb": 50.8
+  },
+  "cevre": {
+   "karo": 260,
+   "x0": -8217,
+   "z0": -4904,
+   "W": 6496,
+   "H": 3664,
+   "yuzde98": 1808.0,
+   "hata": [
+    [
+     [
+      32,
+      22
+     ],
+     "dışarıda"
+    ],
+    [
+     [
+      32,
+      23
+     ],
+     "dışarıda"
+    ],
+    [
+     [
+      32,
+      24
+     ],
+     "dışarıda"
+    ]
+   ],
+   "mb": 6.0
+  }
+ },
+ "ortu": {
+  "say": {
+   "karo": 27,
+   "3": 245845930,
+   "0": 247508484,
+   "1": 811255605,
+   "2": 485885482,
+   "4": 14952221,
+   "5": 465422278
+  },
+  "hucre": 206791,
+  "mb": 55.1
+ }
+}
