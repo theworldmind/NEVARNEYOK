@@ -1,0 +1,40 @@
+name: Ara birleştirme
+on: { push: { branches: [veri-ara-is] } }
+permissions: { contents: write, actions: read }
+env: { TZ: Europe/Istanbul }
+jobs:
+  birlestir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh run download 51854113674 -p 'il-*' -D /tmp/il || true
+          gh run download 51854113674 -n ankara -D /tmp/ank || true
+          gh run download 51854113674 -n kesif -D /tmp/k || true
+          cp -r /tmp/ank/* data/ || true
+          git fetch --depth 1 origin harita-etk && mkdir -p data/c && { ls /tmp/il/*/_tr.json || git show FETCH_HEAD:c/_tr.json > data/c/_tr.json; }
+      - name: Taramaları yerine koy
+        run: |
+          mkdir -p data/c/src
+          shopt -s nullglob globstar
+          for f in /tmp/il/**/*.json; do
+            b=$(basename "$f")
+            case "$b" in
+              _tr*) cp "$f" "data/c/$b" ;;
+              *-films.json) cp "$f" "data/c/$b" ;;
+              *) cp "$f" "data/c/src/$b" ;;
+            esac
+          done
+          ls data/c | head -50
+      - name: Birleştir
+        working-directory: scraper
+        run: node sehirler-birlestir.mjs
+      - working-directory: scraper
+        continue-on-error: true
+        run: node festival.mjs; node saglik.mjs || true
+      - run: |
+          mkdir /tmp/v && cp -r data/c data/*.json /tmp/v/ && rm -rf /tmp/v/c/src/*.tmp && cp /tmp/k/kesif.txt /tmp/v/ || true
+          cd /tmp/v && git init -q -b veri-ara && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Tam tarama" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" veri-ara
