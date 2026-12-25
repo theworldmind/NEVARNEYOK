@@ -1,0 +1,25 @@
+# Harita: yükselti, bina türleri, ağaç boyu ve yeşil alan verisi -> "harita-fiz" dalı. Yalnızca bu dalda çalışır, siteyi yayınlamaz.
+name: Harita fiziki veri
+on:
+  push:
+    branches: [harita-fiz-is]
+permissions:
+  contents: write
+concurrency: { group: harita-fiz, cancel-in-progress: true }
+jobs:
+  veri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Araçlar
+        run: |
+          pip install -q osmium shapely numpy opencv-python-headless rasterio duckdb
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin
+      - run: python scraper/harita/fiz.py
+      - name: Dala yaz
+        if: always()
+        run: |
+          cd /tmp/cikti && ls -la && git init -q -b harita-fiz && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-fiz
