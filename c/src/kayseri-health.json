@@ -1,0 +1,150 @@
+{
+ "runAt": "2026-12-25T22:16:52.363Z",
+ "mode": "full",
+ "total": 64,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 60,
+   "prevCount": 66,
+   "error": "",
+   "notes": [
+    "açık veri: 56 seans",
+    "biletinial.com/tr-tr/tiyatro/kayseri: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/kayseri: 3 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 89,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:16:52.363Z",
+   "okCount": 60
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 16,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/kayseri-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kayseri-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kayseri-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kayseri-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=kayseri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 145,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:15:07.254Z",
+   "okCount": 16
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans"
+   ],
+   "seconds": 1,
+   "failStreak": 54,
+   "lastOk": null,
+   "okCount": null
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 6,
+   "prevCount": 14,
+   "error": "",
+   "notes": [
+    "allevents.in/kayseri: 8 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/all: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/concerts: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/parties: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/comedy: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/performances: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/workshops: 8 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kayseri/kids: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 168,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:16:52.363Z",
+   "okCount": 6
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
+   "prevCount": 1,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/kayseri: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. GÖMME DOLAP |  |  |  | 2026-12-25)"
+   ],
+   "seconds": 12,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:16:52.363Z",
+   "okCount": 1
+  },
+  "kayseribld": {
+   "id": "kayseribld",
+   "name": "Kayseri Büyükşehir",
+   "kind": "kurum",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 1,
+   "error": "",
+   "notes": [
+    "www.kayseri.bel.tr/etkinlikler: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 18 (ör. DÜŞÜNEN ŞEHİR DERGİSİ 25 SAYISI |  |  |  | 2026-11-26)"
+   ],
+   "seconds": 13,
+   "failStreak": 1,
+   "lastOk": "2026-12-13T02:49:28.997Z",
+   "okCount": 1
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, belediye: melikgazi.bel.tr=okunamadı; kocasinan.bel.tr=takvim yok; talas.bel.tr=takvim yok"
+   ],
+   "seconds": 26,
+   "failStreak": 1,
+   "lastOk": null,
+   "okCount": null
+  }
+ }
+}

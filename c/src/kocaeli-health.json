@@ -1,0 +1,132 @@
+{
+ "runAt": "2026-12-25T22:18:08.543Z",
+ "mode": "full",
+ "total": 209,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 191,
+   "prevCount": 219,
+   "error": "",
+   "notes": [
+    "açık veri: 160 seans, 6 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/kocaeli: 77 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/kocaeli: 18 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/kocaeli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/kocaeli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 129,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:08.543Z",
+   "okCount": 191
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 154,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/kocaeli-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kocaeli-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kocaeli-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/kocaeli-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=kocaeli: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 120,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:17:02.485Z",
+   "okCount": 154
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans"
+   ],
+   "seconds": 1,
+   "failStreak": 53,
+   "lastOk": null,
+   "okCount": null
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 42,
+   "prevCount": 51,
+   "error": "",
+   "notes": [
+    "allevents.in/kocaeli: 16 bağlantı, 12 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/all: 44 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/concerts: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/parties: 7 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/comedy: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/performances: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/kocaeli/kids: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 179,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:08.543Z",
+   "okCount": 42
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
+   "prevCount": 7,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/kocaeli: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 6 (ör. Mevlana platformu 4. Gala gecesi Murat01 | Birebir TV Gebze Stüdyoları |  |  | 2026-12-15)"
+   ],
+   "seconds": 18,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:08.543Z",
+   "okCount": 1
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 3,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 3 seans, belediye: kocaeli.bel.tr=takvim yok; izmit.bel.tr=açılmadı; gebze.bel.tr=3; golcuk.bel.tr=okunamadı"
+   ],
+   "seconds": 111,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:08.543Z",
+   "okCount": 3
+  }
+ }
+}

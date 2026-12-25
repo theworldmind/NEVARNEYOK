@@ -1,0 +1,167 @@
+{
+ "runAt": "2026-12-25T22:12:33.909Z",
+ "mode": "full",
+ "total": 825,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 754,
+   "prevCount": 837,
+   "error": "",
+   "notes": [
+    "açık veri: 560 seans, 38 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/izmir: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/izmir: 58 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/izmir: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/izmir: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 225,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 754
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 296,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/izmir-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/izmir-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/izmir-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/izmir-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=izmir: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 195,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:10:16.461Z",
+   "okCount": 296
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 7,
+   "prevCount": 2,
+   "error": "",
+   "notes": [
+    "açık veri: 7 seans"
+   ],
+   "seconds": 2,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 7
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 112,
+   "prevCount": 118,
+   "error": "",
+   "notes": [
+    "allevents.in/izmir: 18 bağlantı, 42 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/all: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/concerts: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/parties: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/comedy: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/performances: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/workshops: 9 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/izmir/kids: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 207,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 112
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 32,
+   "prevCount": 45,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/izmir: 35 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 36 (ör. Yılbaşı Partisi Freed İzmir | Freed İzmir | Adatepe Mahallesi Erdem Caddesi No: 1 - Buca / İzmir, İzmir |  | 2026-12-25); başka il (adres/mekân) 1 (ör. notwork kulis | İzmir | 23 Ocak | Sosyal Sahne | İzmir | Kazımdirik Mah., Ankara Cad., Folkart Time No:56/1, İç Kapı: |  | 2027-01-23)"
+   ],
+   "seconds": 113,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 32
+  },
+  "repertuvar": {
+   "id": "repertuvar",
+   "name": "Repertuvar",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4,
+   "prevCount": 1,
+   "error": "",
+   "notes": [
+    "açık veri: 4 seans, 3 gün okundu, 0 mekân adı"
+   ],
+   "seconds": 72,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 4
+  },
+  "izmirks": {
+   "id": "izmirks",
+   "name": "İzmir Kültürsanat",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 19,
+   "prevCount": 35,
+   "error": "",
+   "notes": [
+    "açık veri: 30 seans, seans alanları: entityStatus,sessionType,shortDescription,longDescription,eventRule,eventDate,eventEndDate,saleStartDate,eventImageUrl,maxBuyQuantity,isBlockPrice,serviceFeePercent,event,venue,company,categories,id,modifierId,createdDate,updatedDate",
+    "elenen: geçmiş 11 (ör. ''İzmir'in Bilinmeyen Bir Günü'' Fotoğraf Sergisi | Konak Metro Sanat Galerisi |  | İzmir | 2026-12-24)"
+   ],
+   "seconds": 17,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:33.909Z",
+   "okCount": 19
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, belediye: karsiyaka.bel.tr=okunamadı; bornova.bel.tr=okunamadı; konak.bel.tr=açılmadı; buca.bel.tr=yaklaşan yok; bayrakli.bel.tr=okunamadı; cigli.bel.tr=takvim yok; urla.bel.tr=okunamadı"
+   ],
+   "seconds": 134,
+   "failStreak": 1,
+   "lastOk": null,
+   "okCount": null
+  }
+ }
+}

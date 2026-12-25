@@ -1,0 +1,573 @@
+{
+ "runAt": "2026-12-25T22:01:26.628Z",
+ "mode": "full",
+ "total": 2113,
+ "written": true,
+ "sources": {
+  "biletix": {
+   "id": "biletix",
+   "name": "Biletix",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 643,
+   "prevCount": 527,
+   "error": "",
+   "notes": [
+    "açık veri: 390 seans, 387 detay sayfası, dizinde 3081 kayıt",
+    "elenen: etkinlik değil 2 (ör. Ofest Ankara - Kombine | Milyon Performance Hall Ankara |  | Ankara | 2027-01-22); geçmiş 5 (ör. Ankara Açık Büfe Mum Workshop - Ankara Mum Atölyesi | Bo Essences & Workshop Studio | YENİMAHALLE, Ankara |  | 2026-12-25)"
+   ],
+   "seconds": 532,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 643
+  },
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1637,
+   "prevCount": 1618,
+   "error": "",
+   "notes": [
+    "açık veri: 1193 seans, 88 detay sayfası",
+    "biletinial.com/tr-tr/sehrineozel/ankara: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/tiyatro/ankara: 153 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/ankara: 151 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/ankara: 15 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 159,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 1637
+  },
+  "sanatcepte": {
+   "id": "sanatcepte",
+   "name": "Sanatçepte",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 249,
+   "prevCount": 233,
+   "error": "",
+   "notes": [
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler?search=ankara: 115 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 319 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
+   ],
+   "seconds": 140,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 249
+  },
+  "bubilet": {
+   "id": "bubilet",
+   "name": "Bubilet",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.bubilet.com.tr/ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 5,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "passo": {
+   "id": "passo",
+   "name": "Passo",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 15,
+   "prevCount": 9,
+   "error": "",
+   "notes": [
+    "www.passo.com.tr/tr/kategori/konser/4615: 5 bağlantı, 0 yapısal, 15 JSON kaydı, durum 200",
+    "www.passo.com.tr/tr/arama?city=Ankara: 409 bağlantı, 0 yapısal, 493 JSON kaydı, durum 200, daha fazla düğmesi sınıra ulaştı (liste kesilmiş olabilir)",
+    "elenen: geçmiş 130 (ör. Turkish Airlines İspanya Süper Kupası |  |  |  | 0001-01-01); etkinlik değil 31 (ör. Galatasaray A.Ş. - Tümosan Konyaspor | YENİ ADANA STADYUMU |  |  | 2027-01-04)",
+    "süre doldu: 9 detay sayfası bu tur atlandı"
+   ],
+   "seconds": 666,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 15
+  },
+  "mobilet": {
+   "id": "mobilet",
+   "name": "Mobilet",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.mobilet.com/tr/search/?city=ankara: 17 bağlantı, 0 yapısal, 17 JSON kaydı, durum 200",
+    "elenen: geçmiş 17 (ör. Sandland Antalya (Aralık) |  |  |  | 2026-12-01)"
+   ],
+   "seconds": 61,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "iticket": {
+   "id": "iticket",
+   "name": "iTicket",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "iticket.com.tr/tr/events: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/en/events/music: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 16,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 7,
+   "prevCount": 6,
+   "error": "",
+   "notes": [
+    "açık veri: 8 seans",
+    "elenen: geçmiş 1 (ör. CHRISTMAS MARKET @terrace | Pixel Ankara |  | Ankara | 2026-12-25)"
+   ],
+   "seconds": 2,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 7
+  },
+  "tiyatrolar": {
+   "id": "tiyatrolar",
+   "name": "tiyatrolar.com.tr",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
+   "prevCount": 2,
+   "error": "",
+   "notes": [
+    "tiyatrolar.com.tr/ankara-tiyatro-oyunlari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/tiyatro-oyunlari?sehir=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "site haritası: 0 adres",
+    "elenen: geçmiş 1 (ör. Dünyadaki En Güzel Şey | Kavaklıdere Mahallesi Esat Caddesi No: 28/A Çankaya, Ankara |  |  | 2017-05-13)"
+   ],
+   "seconds": 22,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 1
+  },
+  "bilkent": {
+   "id": "bilkent",
+   "name": "Bilkent Bilet",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 12,
+   "prevCount": 13,
+   "error": "",
+   "notes": [
+    "ticket.bilkent.edu.tr/: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 9,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 12
+  },
+  "biletino": {
+   "id": "biletino",
+   "name": "Biletino",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "biletino.com/tr/ankara/: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 11,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "dob": {
+   "id": "dob",
+   "name": "Ankara DOB",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 29,
+   "prevCount": 44,
+   "error": "",
+   "notes": [
+    "açık veri: 29 seans"
+   ],
+   "seconds": 16,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 29
+  },
+  "cso": {
+   "id": "cso",
+   "name": "CSO",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "liste açılmadı: https://www.cso.gov.tr/tr/konserler (page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.cso.gov.tr/tr/konserler\nCall log:\n  - navigating to \"https://www.cso.gov.tr/tr/konserler\", waiting until \"domcontentloaded\"\n)"
+   ],
+   "seconds": 1,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "abb-tiyatro": {
+   "id": "abb-tiyatro",
+   "name": "ABB Şehir Tiyatroları",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.ankara.bel.tr/sehir-tiyatrolari: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 9,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "abb-kultur": {
+   "id": "abb-kultur",
+   "name": "Ankara Büyükşehir Kültür",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.ankara.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 20 takvim satırı, durum 200",
+    "elenen: geçmiş 20 (ör. Anneler Günü Kadınlar Matinesi | Ankara Büyükşehir Belediyesi Başkent Sosyal Tesisi Salonu |  | Ankara | 2026-05-10)"
+   ],
+   "seconds": 6,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "cankaya": {
+   "id": "cankaya",
+   "name": "Çankaya Belediyesi",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.cankaya.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 7,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "yenimahalle": {
+   "id": "yenimahalle",
+   "name": "Yenimahalle Belediyesi",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.yenimahalle.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 10,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "kecioren": {
+   "id": "kecioren",
+   "name": "Keçiören Belediyesi",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.kecioren.bel.tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
+   ],
+   "seconds": 7,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "etimesgut": {
+   "id": "etimesgut",
+   "name": "Etimesgut Belediyesi",
+   "kind": "kurum",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 5,
+   "error": "",
+   "notes": [
+    "www.etimesgut.bel.tr/etkinlikler: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 10 (ör. BİR HALK DÜŞMANI |  |  | Ankara | 2026-12-01)"
+   ],
+   "seconds": 13,
+   "failStreak": 1,
+   "lastOk": "2026-12-13T05:02:14.564Z",
+   "okCount": 5
+  },
+  "mamak": {
+   "id": "mamak",
+   "name": "Mamak Belediyesi",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4,
+   "prevCount": 4,
+   "error": "",
+   "notes": [
+    "açık veri: 14 seans",
+    "elenen: geçmiş 10 (ör. Söyleşi ve İmza Etkinliği | Şehitlik Uyanık Kütüphane |  | Ankara | 2026-12-05)"
+   ],
+   "seconds": 9,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 4
+  },
+  "odtu-kkm": {
+   "id": "odtu-kkm",
+   "name": "ODTÜ KKM",
+   "kind": "mekan",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "kkm.metu.edu.tr/tr/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
+   ],
+   "seconds": 11,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "akansel": {
+   "id": "akansel",
+   "name": "Akansel",
+   "kind": "mekan",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 2,
+   "error": "",
+   "notes": [
+    "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200"
+   ],
+   "seconds": 8,
+   "failStreak": 2,
+   "lastOk": "2026-12-12T18:40:12.923Z",
+   "okCount": 2
+  },
+  "cermodern": {
+   "id": "cermodern",
+   "name": "CerModern",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 11,
+   "prevCount": 12,
+   "error": "",
+   "notes": [
+    "www.cermodern.org/etkinlikler: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 12 takvim satırı, durum 200",
+    "elenen: geçmiş 1 (ör. Paşa Konağına Kaç Talip Sığar? | CerModern |  | Ankara | 2026-12-25)"
+   ],
+   "seconds": 7,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 11
+  },
+  "erimtan": {
+   "id": "erimtan",
+   "name": "Erimtan Müzesi",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 8,
+   "prevCount": 13,
+   "error": "",
+   "notes": [
+    "erimtanmuseum.org/tr/takvim?&month=12&year=2026: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 12 takvim satırı, durum 200",
+    "erimtanmuseum.org/tr/takvim?&month=1&year=2027: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 7 takvim satırı, durum 200",
+    "afiş: 8/8 etkinlik sayfasından",
+    "elenen: geçmiş 11 (ör. Bitki Ressamlığı: Bilim ve Sanatın Buluşması | Erimtan Arkeoloji ve Sanat Müzesi |  | Ankara | 2026-12-05)"
+   ],
+   "seconds": 23,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 8
+  },
+  "film-ankara": {
+   "id": "film-ankara",
+   "name": "Ankara Film Festivali",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, programda 69 film"
+   ],
+   "seconds": 3,
+   "failStreak": 40,
+   "lastOk": null,
+   "okCount": null
+  },
+  "repertuvar": {
+   "id": "repertuvar",
+   "name": "Repertuvar",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4,
+   "prevCount": 2,
+   "error": "",
+   "notes": [
+    "açık veri: 4 seans, 2 gün okundu, 0 mekân adı"
+   ],
+   "seconds": 73,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 4
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 1,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/ankara-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/ankara-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 116,
+   "failStreak": 27,
+   "lastOk": "2026-11-28T20:45:20.738Z",
+   "okCount": 1
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 199,
+   "prevCount": 139,
+   "error": "",
+   "notes": [
+    "allevents.in/ankara: 66 bağlantı, 48 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/all: 62 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/concerts: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/music: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/parties: 36 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/comedy: 40 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/performances: 41 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/ankara/theatre: 19 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 483,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 199
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 81,
+   "prevCount": 140,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/ankara: 84 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 119 (ör. Worst Baddest Brat’s are in Christmas Ankara Party | Zürafa PSM | Meşrutiyet Mahallesi Konur Sokak No: 33 - Çankaya / Ankara,  |  | 2026-12-25)"
+   ],
+   "seconds": 311,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:01:26.628Z",
+   "okCount": 81
+  },
+  "ra": {
+   "id": "ra",
+   "name": "Resident Advisor",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "ra.co/events/tr/ankara: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 5,
+   "failStreak": 36,
+   "lastOk": null,
+   "okCount": null
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, belediye: altindag.bel.tr=okunamadı; sincan.bel.tr=okunamadı; pursaklar.bel.tr=açılmadı 403; golbasi.bel.tr=okunamadı; polatli.bel.tr=okunamadı"
+   ],
+   "seconds": 64,
+   "failStreak": 1,
+   "lastOk": null,
+   "okCount": null
+  }
+ }
+}

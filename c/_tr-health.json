@@ -1,0 +1,125 @@
+{
+ "runAt": "2026-12-13T02:37:05.057Z",
+ "mode": "full",
+ "total": 4089,
+ "written": true,
+ "sources": {
+  "sanatcepte": {
+   "id": "sanatcepte",
+   "name": "Sanatçepte",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 720,
+   "prevCount": 750,
+   "error": "",
+   "notes": [
+    "www.sanatcepte.gov.tr/etkinlik/etkinlikler: 314 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: etkinlik değil 2 (ör. Türk Telekom Prime Kahve Konserleri Can Özhan ve Cumhuriyetin Gelecek Solistleri – Butik Konservatuvar Projesi | Türk Telekom Opera Salonu - Alt Fuaye |  | İstanbul | 2027-01-02)"
+   ],
+   "seconds": 95,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 720
+  },
+  "akansel": {
+   "id": "akansel",
+   "name": "Akansel",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 8,
+   "prevCount": 10,
+   "error": "",
+   "notes": [
+    "akanselegitimdanismanlik.com/seminerler.aspx: 0 bağlantı, 0 yapısal, 0 JSON kaydı, 8 takvim satırı, durum 200"
+   ],
+   "seconds": 9,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 8
+  },
+  "dob": {
+   "id": "dob",
+   "name": "DOB",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 181,
+   "prevCount": 185,
+   "error": "",
+   "notes": [
+    "açık veri: 181 seans"
+   ],
+   "seconds": 16,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 181
+  },
+  "tiyatrolar": {
+   "id": "tiyatrolar",
+   "name": "tiyatrolar.com.tr",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 52,
+   "prevCount": 57,
+   "error": "",
+   "notes": [
+    "tiyatrolar.com.tr/: 219 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=1: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=2: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=3: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "tiyatrolar.com.tr/sahnedekiler/?tip=4: 54 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "site haritası: 2000 adres",
+    "elenen: geçmiş 356 (ör. Tebdil |  |  |  | 2024-04-23); etkinlik değil 19 (ör. Günah Koleksiyoncusu |  |  |  | 2026-12-14)"
+   ],
+   "seconds": 207,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 52
+  },
+  "iticket": {
+   "id": "iticket",
+   "name": "iTicket",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "iticket.com.tr/etkinlikler/tumu?page=1: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=2: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=3: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=4: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=5: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=6: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=7: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "iticket.com.tr/etkinlikler/tumu?page=8: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 236,
+   "failStreak": 35,
+   "lastOk": "2026-11-25T07:06:29.502Z",
+   "okCount": null
+  },
+  "biletix": {
+   "id": "biletix",
+   "name": "Biletix",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 5754,
+   "prevCount": 5951,
+   "error": "",
+   "notes": [
+    "açık veri: 2995 seans, 2921 detay sayfası, dizinde 2995 kayıt",
+    "elenen: kalite 27 (ör. Claude Code Ve Codex İle Proje Bazlı Yapay Zeka Eğitimi | Online Etkinlikler |  | İstanbul | 2026-12-16); etkinlik değil 31 (ör. Ofest Eskişehir - Kombine | Milyon Performance Eskişehir |  | Eskişehir | 2026-12-18); geçmiş 127 (ör. Tufting Atölyesi - Aralık | Highlights in Antalya Workshops | MURATPAŞA, Antalya |  | 2026-12-01)"
+   ],
+   "seconds": 3411,
+   "failStreak": 0,
+   "lastOk": "2026-12-13T02:37:05.057Z",
+   "okCount": 5754
+  }
+ }
+}

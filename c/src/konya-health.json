@@ -1,0 +1,132 @@
+{
+ "runAt": "2026-12-25T22:18:27.276Z",
+ "mode": "full",
+ "total": 127,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 116,
+   "prevCount": 182,
+   "error": "",
+   "notes": [
+    "açık veri: 107 seans, 1 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/konya: 50 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/konya: 5 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/konya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/konya: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 124,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:27.276Z",
+   "okCount": 116
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 48,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/konya-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/konya-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/konya-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/konya-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=konya: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 120,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:17:18.522Z",
+   "okCount": 48
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans"
+   ],
+   "seconds": 1,
+   "failStreak": 54,
+   "lastOk": null,
+   "okCount": null
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 11,
+   "prevCount": 17,
+   "error": "",
+   "notes": [
+    "allevents.in/konya: 9 bağlantı, 5 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/all: 28 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/concerts: 10 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/parties: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/comedy: 13 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/performances: 17 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/workshops: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/konya/kids: 11 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 170,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:27.276Z",
+   "okCount": 11
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
+   "prevCount": 3,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/konya: 2 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 3 (ör. Tirat Gecesi | Gala Sanat Atölyesi |  |  | 2026-12-13); kalite 1 (ör. InTalks: Bir Fikrin Yolculuğu | Çevrim İçi | Türkiye, Konya |  | 2027-01-16)"
+   ],
+   "seconds": 16,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:27.276Z",
+   "okCount": 1
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 4 seans, belediye: konya.bel.tr=4 (2 yersiz); selcuklu.bel.tr=takvim yok; meram.bel.tr=takvim yok; karatay.bel.tr=takvim yok"
+   ],
+   "seconds": 41,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:18:27.276Z",
+   "okCount": 4
+  }
+ }
+}

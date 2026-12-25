@@ -1,0 +1,131 @@
+{
+ "runAt": "2026-12-25T22:24:52.429Z",
+ "mode": "full",
+ "total": 17,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 29,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, şehir numarası bulunamadı: sinop",
+    "liste açılmadı: https://biletinial.com/tr-tr/tiyatro/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/tiyatro/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/tiyatro/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/muzik/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/muzik/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/muzik/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/stand-up/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/stand-up/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/stand-up/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/cocuk-aktiviteleri/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/cocuk-aktiviteleri/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/cocuk-aktiviteleri/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/opera-bale/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/opera-bale/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/opera-bale/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/festival/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/festival/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/festival/sinop\", waiting until \"domcontentloaded\"\n)",
+    "liste açılmadı: https://biletinial.com/tr-tr/egitim/sinop (page.goto: net::ERR_TIMED_OUT at https://biletinial.com/tr-tr/egitim/sinop\nCall log:\n  - navigating to \"https://biletinial.com/tr-tr/egitim/sinop\", waiting until \"domcontentloaded\"\n)"
+   ],
+   "seconds": 604,
+   "failStreak": 1,
+   "lastOk": "2026-12-13T03:00:46.483Z",
+   "okCount": 29
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 0,
+   "prevCount": 4,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/sinop-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/sinop-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/sinop-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/sinop-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=sinop: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=sinop: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=sinop: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=sinop: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 124,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:25:53.424Z",
+   "okCount": 4
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans"
+   ],
+   "seconds": 1,
+   "failStreak": 54,
+   "lastOk": null,
+   "okCount": null
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "allevents.in/sinop: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/sinop/all: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/concerts: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/parties: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/comedy: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/performances: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/workshops: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404",
+    "allevents.in/sinop/kids: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 404"
+   ],
+   "seconds": 156,
+   "failStreak": 54,
+   "lastOk": null,
+   "okCount": null
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 1,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/sinop: 1 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 9,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:24:52.429Z",
+   "okCount": 1
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": false,
+   "status": "bos",
+   "count": 0,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 0 seans, belediye: sinop.bel.tr=takvim yok"
+   ],
+   "seconds": 5,
+   "failStreak": 1,
+   "lastOk": null,
+   "okCount": null
+  }
+ }
+}

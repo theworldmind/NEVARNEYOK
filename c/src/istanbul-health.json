@@ -1,0 +1,220 @@
+{
+ "runAt": "2026-12-25T22:12:32.574Z",
+ "mode": "full",
+ "total": 5256,
+ "written": true,
+ "sources": {
+  "biletinial": {
+   "id": "biletinial",
+   "name": "Biletinial",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 4627,
+   "prevCount": 4024,
+   "error": "",
+   "notes": [
+    "açık veri: 3274 seans, 288 detay sayfası",
+    "biletinial.com/tr-tr/tiyatro/istanbul: 160 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/muzik/istanbul: 154 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/stand-up/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/cocuk-aktiviteleri/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/opera-bale/istanbul: 12 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/festival/istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "biletinial.com/tr-tr/egitim/istanbul: 71 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 542,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 4627
+  },
+  "radar": {
+   "id": "radar",
+   "name": "Radar Türkiye",
+   "kind": "toplayici",
+   "ok": false,
+   "status": "dustu",
+   "count": 31,
+   "prevCount": 651,
+   "error": "",
+   "notes": [
+    "www.radarturkiye.com/istanbul-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/istanbul-muzik-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/istanbul-tiyatro-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/istanbul-hafta-sonu-etkinlikleri: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=1&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=2&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=3&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403",
+    "www.radarturkiye.com/etkinlikler?genre=4&city=istanbul: 0 bağlantı, 0 yapısal, 0 JSON kaydı, durum 403"
+   ],
+   "seconds": 147,
+   "failStreak": 33,
+   "lastOk": "2026-11-26T07:09:57.483Z",
+   "okCount": 651
+  },
+  "bugece": {
+   "id": "bugece",
+   "name": "BUGECE",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 52,
+   "prevCount": 59,
+   "error": "",
+   "notes": [
+    "açık veri: 60 seans",
+    "elenen: geçmiş 8 (ör. BUGECE NYE 2027 🎅🏼🎄 | Check The Location |  | Istanbul | 2026-12-17)"
+   ],
+   "seconds": 2,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 52
+  },
+  "allevents": {
+   "id": "allevents",
+   "name": "AllEvents",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 581,
+   "prevCount": 592,
+   "error": "",
+   "notes": [
+    "allevents.in/istanbul: 677 bağlantı, 71 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/all: 26 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/concerts: 42 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/parties: 22 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/comedy: 21 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/performances: 29 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/workshops: 43 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "allevents.in/istanbul/kids: 20 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 942,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 581
+  },
+  "biletimgo": {
+   "id": "biletimgo",
+   "name": "biletimGO",
+   "kind": "bilet",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 466,
+   "prevCount": 468,
+   "error": "",
+   "notes": [
+    "www.biletimgo.com/sehir-etkinlikleri/istanbul: 497 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 10 (ör. SODA YILBAŞI SANAT PAZARI | Kosinitza Kafe Yeldeğirmeni | Rasimpaşa, İskele Sk. No:56, 34744 Kadıköy/Istanbul, İstanbu |  | 2026-12-25); etkinlik değil 2 (ör. Beşiktaş Standup Gecesi - Boğaziçi Komedi Kulübü | Maltica Gastropub Beşiktaş | Sinanpaşa Mahallesi Şht. Asım Caddesi No: 42 - Beşiktaş / İs |  | 2026-12-28); başka il (adres/mekân) 1 (ör. Mozaik Lambası Atölyesi İstanbul Workshops - Ocak Etkinlikleri | Bağımsız Sanat Vakfı | Hobyar Mahallesi Ankara Caddesi No; 3 - Fatih / İstanbul, İs |  | 2027-01-01); kalite 1 (ör. İş Sağlığı ve Güvenliği Webinarları 2026 | StreamYard - Online | StreamYard üzerinde Online olarak gerçekleşecektir., İstanbu |  | 2027-04-01)"
+   ],
+   "seconds": 728,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 466
+  },
+  "iksv": {
+   "id": "iksv",
+   "name": "İKSV",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 15,
+   "prevCount": 16,
+   "error": "",
+   "notes": [
+    "açık veri: 15 seans, alanlar: articleId,category,headline,date,date1,enddate,place,alias,thumb,ticket,flag1,activity,zoneName,zoneGroupName,zoneGroupId,zoneId,zone,endDate,time,dateFormatted,endDateFormatted,files,programs,order,tags,tagIds,section,director,description,day,dayString,monthString,month,year,flag2,flag3,flag4,flag5"
+   ],
+   "seconds": 43,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 15
+  },
+  "zorlupsm": {
+   "id": "zorlupsm",
+   "name": "Zorlu PSM",
+   "kind": "mekan",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 34,
+   "prevCount": 34,
+   "error": "",
+   "notes": [
+    "www.zorlupsm.com/etkinlikler: 34 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 1 (ör. Resa Saffa Park | PSM GENÇ |  |  | 2026-12-19)"
+   ],
+   "seconds": 23,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 34
+  },
+  "ibbst": {
+   "id": "ibbst",
+   "name": "İBB Şehir Tiyatroları",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 15,
+   "prevCount": 7,
+   "error": "",
+   "notes": [
+    "sehirtiyatrolari.ibb.istanbul/oyunlar: 16 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200"
+   ],
+   "seconds": 13,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 15
+  },
+  "repertuvar": {
+   "id": "repertuvar",
+   "name": "Repertuvar",
+   "kind": "toplayici",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 24,
+   "prevCount": 18,
+   "error": "",
+   "notes": [
+    "açık veri: 24 seans, 8 gün okundu, 0 mekân adı"
+   ],
+   "seconds": 67,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 24
+  },
+  "kulturistanbul": {
+   "id": "kulturistanbul",
+   "name": "Kültür AŞ",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 6,
+   "prevCount": 11,
+   "error": "",
+   "notes": [
+    "kultur.istanbul/etkinlikler/: 14 bağlantı, 0 yapısal, 0 JSON kaydı, durum 200",
+    "elenen: geçmiş 9 (ör. Çok Düşünüyoruz |  |  |  | 2026-12-25)"
+   ],
+   "seconds": 38,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 6
+  },
+  "belediye": {
+   "id": "belediye",
+   "name": "Belediyeler",
+   "kind": "kurum",
+   "ok": true,
+   "status": "calisiyor",
+   "count": 14,
+   "prevCount": 0,
+   "error": "",
+   "notes": [
+    "açık veri: 14 seans, belediye: kadikoy.bel.tr=okunamadı; besiktas.bel.tr=okunamadı (4 yersiz); sisli.bel.tr=açılmadı; uskudar.bel.tr=takvim yok; bakirkoy.bel.tr=takvim yok; atasehir.bel.tr=8 (1 yersiz); maltepe.bel.tr=okunamadı; kartal.bel.tr=1; beyoglu.bel.tr=takvim yok; sariyer.bel.tr=3; fatih.bel.tr=açılmadı; umraniye.bel.tr=2 (1 yersiz); pendik.bel.tr=açılmadı; zeytinburnu.bel.tr=açılmadı"
+   ],
+   "seconds": 413,
+   "failStreak": 0,
+   "lastOk": "2026-12-25T22:12:32.574Z",
+   "okCount": 14
+  }
+ }
+}
