@@ -1,0 +1,15 @@
+name: Koltuk yoklaması
+on: { push: { branches: [koltuk-is] } }
+permissions: { contents: write }
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: mkdir -p /tmp/k && cd /tmp/k && npm init -y >/dev/null && npm i playwright >/dev/null && npx playwright install --with-deps chromium >/dev/null && cp $GITHUB_WORKSPACE/scraper/koltuk.mjs . && node koltuk.mjs
+      - run: |
+          mkdir /tmp/s && cp -r /tmp/k/out /tmp/s/ && cd /tmp/s && git init -q -b koltuk && git add out && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm yoklama
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" koltuk
