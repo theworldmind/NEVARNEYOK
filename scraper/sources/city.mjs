@@ -75,9 +75,17 @@ if (CITY === "kayseri") ONE.push({ id: "kayseribld", name: "Kayseri Büyükşehi
 
 // Yalnızca o ilin mekân ve belediye siteleri (19.11.2026, kullanıcı: "ne varsa ne yoksa hepsi"; keşifte etkinlik sayfaları görülenler)
 const L = (id, name, home, listing, link, x = {}) => ({ id, name, kind: "mekan", home, listings: [listing], link, render: true, city: C.id, maxDetail: 120, concurrency: 3, budgetMin: 12, ...x });
+const M = (il) => L("meetup", "Meetup", "https://www.meetup.com", `https://www.meetup.com/find/tr--${il}/`, /meetup\.com\/[^\/?#]+\/events\/\d+/i, { kind: "toplayici", scrolls: 4, maxDetail: 90 });
 const LOCAL = {
-  antalya: [L("antalya-bel", "Antalya Büyükşehir", "https://www.antalya.bel.tr", "https://www.antalya.bel.tr/tr/etkinlikler", /antalya\.bel\.tr\/tr\/etkinlik-detay\/[a-z0-9-]+/i, { kind: "kurum" })],
-  eskisehir: [L("efkm", "Eskişehir Fuar ve Kongre Merkezi", "https://www.efkm.com.tr", "https://www.efkm.com.tr/etkinlikler", /efkm\.com\.tr\/etkinlikler\/[a-z0-9-]+-\d+/i)],
+  antalya: [M("antalya"), L("antalya-bel", "Antalya Büyükşehir", "https://www.antalya.bel.tr", "https://www.antalya.bel.tr/tr/etkinlikler", /antalya\.bel\.tr\/tr\/etkinlik-detay\/[a-z0-9-]+/i, { kind: "kurum" })],
+  // 26.12.2026 keşfi (kullanıcı: "veri kaynaklarımızı çoğalt"): kurumların kendi programları; robots izinli
+  istanbul: [L("akm", "Atatürk Kültür Merkezi", "https://www.akmistanbul.gov.tr", "https://www.akmistanbul.gov.tr/tr/etkinlikler", /akmistanbul\.gov\.tr\/tr\/etkinlik\/[a-z0-9-]+/i, { kind: "kurum", defaultVenue: "Atatürk Kültür Merkezi", scrolls: 8 }),
+    L("issanat", "İş Sanat", "https://www.issanat.com.tr", "https://issanat.com.tr/sahne-sanatlari/etkinlikler/", /issanat\.com\.tr\/etkinlik\/[a-z0-9-]+/i, { defaultVenue: "İş Kuleleri Salonu" }), M("istanbul")],
+  izmir: [L("izmirart", "İzmir.Art", "https://www.izmir.art", "https://www.izmir.art/etkinlikler", /izmir\.art\/etkinlikler\/(?!deneme$)[a-z0-9-]+/i, { kind: "kurum", listings: Array.from({ length: 14 }, (_, i) => `https://www.izmir.art/etkinlikler?page=${i + 1}`), maxDetail: 180, budgetMin: 25 }),
+    L("aassm", "Ahmed Adnan Saygun Sanat Merkezi", "https://www.aassm.org.tr", "https://www.aassm.org.tr/etkinlikler", /aassm\.org\.tr\/tr\/Etkinlikler\/Detay\/-?\d+/i, { kind: "kurum", defaultVenue: "Ahmed Adnan Saygun Sanat Merkezi" }), M("izmir")],
+  bursa: [M("bursa")],
+  ankara: [M("ankara")],
+  eskisehir: [M("eskisehir"), L("efkm", "Eskişehir Fuar ve Kongre Merkezi", "https://www.efkm.com.tr", "https://www.efkm.com.tr/etkinlikler", /efkm\.com\.tr\/etkinlikler\/[a-z0-9-]+-\d+/i)],
 };
 // Belediyelerin etkinlik takvimleri: her ilde büyükşehir/merkez ve kültür programı yoğun ilçeler, her taramada (23.12.2026)
 export default CITY === "tr" ? TR : [...ONE, ...(LOCAL[C.id] || []), ...belediyeKaynak(C.id, C.name)];

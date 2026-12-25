@@ -1,0 +1,21 @@
+name: Yeni kaynaklar
+on: { push: { branches: [veri-ek-is] } }
+permissions: { contents: write }
+env: { TZ: Europe/Istanbul }
+jobs:
+  ek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - working-directory: scraper
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          mkdir -p /tmp/v
+          for c in "istanbul|İstanbul" "izmir|İzmir" "ankara|Ankara" "antalya|Antalya" "bursa|Bursa" "eskisehir|Eskişehir"; do
+            CITY=${c%|*} CITY_NAME=${c#*|} SOURCES_FILE=./sources/city.mjs OUT_FILE=/tmp/v/${c%|*}.json HEALTH_FILE=/tmp/v/${c%|*}-health.json HEALTH_MD=scraper/out/h.md SOURCE_TIMEOUT_MIN=25 PARALLEL=3 timeout 1500 node run.mjs --only=akm,issanat,izmirart,aassm,meetup 2>&1 | tail -40 > /tmp/v/${c%|*}.log || true
+          done
+          cd /tmp/v && git init -q -b veri-ek && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Yeni kaynaklar" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" veri-ek
