@@ -16,10 +16,10 @@ jobs:
         with: { python-version: "3.12" }
       - name: Araçlar
         run: |
-          pip install -q osmium shapely numpy opencv-python-headless rasterio duckdb
+          pip install -q osmium shapely numpy opencv-python-headless rasterio duckdb pyarrow
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin
-      - run: python scraper/harita/fiz.py
+      - run: python scraper/harita/ulke.py
       - name: Dala yaz
         if: always()
         run: |
-          cd /tmp/cikti && ls -la && git init -q -b harita-fiz && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-fiz
+          cd /tmp/cikti && ls -la && git init -q -b harita-ulke && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-ulke
