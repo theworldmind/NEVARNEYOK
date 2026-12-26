@@ -33,7 +33,7 @@ def karo(g):
     m=np.zeros((n,n),np.uint8)
     for x,z in M:
         p=int((x*20-x0)/C);q=int((z*20-z0)/C);m[max(0,q-4):max(0,q+204),max(0,p-4):max(0,p+204)]=1
-    a=np.where(m[...,None]>0,a,90).astype(np.uint8);b=io.BytesIO();Image.fromarray(a).save(b,'WEBP',quality=46,method=5);return k,b.getvalue()
+    a=np.where(m[...,None]>0,a,90).astype(np.uint8);b=io.BytesIO();Image.fromarray(a).save(b,'WEBP',quality=42,method=5);return k,b.getvalue()
 def mor(k):
     r=0
     for i in range(10):r|=((k[0]>>i)&1)<<(2*i)|((k[1]>>i)&1)<<(2*i+1)
