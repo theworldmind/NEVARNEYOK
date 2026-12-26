@@ -1,4 +1,4 @@
-name: Harita çatı renkleri
+name: Harita raylı sistem ve vapur
 on:
   push:
     branches: [harita-fiz-is]
@@ -7,13 +7,12 @@ permissions:
 jobs:
   veri:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -q numpy opencv-python-headless rasterio pillow
-      - run: python scraper/harita/cati10.py
-      - name: Dala yaz
-        run: |
-          cd /tmp/cikti && ls | wc -l && du -sm . && git init -q -b cati10 && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "10 m çatı renkleri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cati10
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool && pip install -q osmium
+          curl -sSfL -o /tmp/tr.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
+          osmium tags-filter /tmp/tr.pbf r/route=subway,light_rail,tram,train,monorail,ferry,funicular,aerialway,bus,trolleybus w/route=ferry -o /tmp/h.pbf --overwrite
+          python3 scraper/harita/rayli.py /tmp/h.pbf
+      - run: cd /tmp/cikti && git init -q -b rayli && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "raylı sistem ve vapur çizgileri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" rayli
