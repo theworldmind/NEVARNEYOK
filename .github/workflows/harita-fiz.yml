@@ -18,8 +18,8 @@ jobs:
         run: |
           pip install -q osmium shapely numpy opencv-python-headless rasterio duckdb pyarrow
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin
-      - run: python scraper/harita/uydu.py
+      - run: python scraper/harita/agac_dene.py
       - name: Dala yaz
         if: always()
         run: |
-          cd /tmp/cikti && ls -la && git init -q -b harita-uydu4 && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-uydu4
+          cd /tmp/cikti && ls -la && git init -q -b agac-dene && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "Harita fiziki veri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" agac-dene
