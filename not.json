@@ -1,0 +1,919 @@
+{
+ "v2": [
+  "forests/v2/global/dinov3_global_chm_v2_ml3/chm/",
+  "forests/v2/global/dinov3_global_chm_v2_ml3/metadata/",
+  [
+   "forests/v2/global/dinov3_global_chm_v2_ml3/",
+   "0"
+  ],
+  [
+   "forests/v2/global/dinov3_global_chm_v2_ml3/tiles.geojson",
+   "58856501"
+  ]
+ ],
+ "v2ust": [
+  "forests/v2/global/dinov3_global_chm_v2_ml3/",
+  "forests/v2/global/dinov3_global_chm_v2_ml3_10m_mean/",
+  "forests/v2/global/dinov3_global_chm_v2_ml3_10m_p95/",
+  [
+   "forests/v2/global/",
+   "0"
+  ]
+ ],
+ "v1": [
+  "forests/v1/alsgedi_global_v6_float/chm/",
+  "forests/v1/alsgedi_global_v6_float/metadata/",
+  "forests/v1/alsgedi_global_v6_float/msk/",
+  [
+   "forests/v1/alsgedi_global_v6_float/",
+   "0"
+  ],
+  [
+   "forests/v1/alsgedi_global_v6_float/CHM_acquisition_date.tif",
+   "2014008198"
+  ],
+  [
+   "forests/v1/alsgedi_global_v6_float/tiles.geojson",
+   "15167629"
+  ]
+ ],
+ "ndvi": [
+  "rgbnir/",
+  "swir/"
+ ],
+ "ndvi2": [
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E000_NDVI.tif",
+   "16944543"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E001_NDVI.tif",
+   "20417802"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E002_NDVI.tif",
+   "99762319"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E003_NDVI.tif",
+   "90412781"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E004_NDVI.tif",
+   "28943179"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E008_NDVI.tif",
+   "186748737"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E009_NDVI.tif",
+   "189276350"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E015_NDVI.tif",
+   "54682941"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E016_NDVI.tif",
+   "241266726"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E017_NDVI.tif",
+   "35354676"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E018_NDVI.tif",
+   "29048640"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E019_NDVI.tif",
+   "65203977"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E020_NDVI.tif",
+   "244156082"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E021_NDVI.tif",
+   "283389481"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E022_NDVI.tif",
+   "260342332"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E023_NDVI.tif",
+   "115529120"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E024_NDVI.tif",
+   "52655978"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E025_NDVI.tif",
+   "63207726"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E026_NDVI.tif",
+   "264067685"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E027_NDVI.tif",
+   "277885684"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E028_NDVI.tif",
+   "281009138"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E029_NDVI.tif",
+   "286038271"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E030_NDVI.tif",
+   "264888337"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E031_NDVI.tif",
+   "232214570"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E032_NDVI.tif",
+   "216724027"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E033_NDVI.tif",
+   "210080529"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E034_NDVI.tif",
+   "222281144"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E035_NDVI.tif",
+   "243400206"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E036_NDVI.tif",
+   "242173574"
+  ],
+  [
+   "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E037_NDVI.tif",
+   "233171030"
+  ]
+ ],
+ "swir": [
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E000_SWIR.tif",
+   "756424"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E001_SWIR.tif",
+   "1743089"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E002_SWIR.tif",
+   "10637832"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E003_SWIR.tif",
+   "9789683"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E004_SWIR.tif",
+   "2671887"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E008_SWIR.tif",
+   "23753369"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E009_SWIR.tif",
+   "22645113"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E015_SWIR.tif",
+   "4639981"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E016_SWIR.tif",
+   "33197657"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E017_SWIR.tif",
+   "3514445"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E018_SWIR.tif",
+   "3082031"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E019_SWIR.tif",
+   "4389125"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E020_SWIR.tif",
+   "32607199"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E021_SWIR.tif",
+   "42264840"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E022_SWIR.tif",
+   "36674316"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E023_SWIR.tif",
+   "6275084"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E024_SWIR.tif",
+   "1764197"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E025_SWIR.tif",
+   "4984816"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E026_SWIR.tif",
+   "28426605"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E027_SWIR.tif",
+   "41688416"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E028_SWIR.tif",
+   "42286123"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E029_SWIR.tif",
+   "43873601"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E030_SWIR.tif",
+   "41884222"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E031_SWIR.tif",
+   "41949965"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E032_SWIR.tif",
+   "40024700"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E033_SWIR.tif",
+   "37871644"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E034_SWIR.tif",
+   "39437069"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E035_SWIR.tif",
+   "40566362"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E036_SWIR.tif",
+   "41021437"
+  ],
+  [
+   "swir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E037_SWIR.tif",
+   "40738265"
+  ]
+ ],
+ "v2-bolu-9": "ValueError('zero-size array to reduction operation fmin which has no identity')",
+ "v2-bolu": {
+  "ad": [
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221011002.tif",
+    "360166630"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 32768, 'height': 32768, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "boy": [
+   2210,
+   1963
+  ],
+  "enaz": 0.0,
+  "ort": 4.841393840345026,
+  "yz": [
+   0.0,
+   0.0,
+   17.0,
+   24.0
+  ],
+  "sn": 0.9271008968353271
+ },
+ "v2-kizilcahamam-9": "ValueError('zero-size array to reduction operation fmin which has no identity')",
+ "v2-kizilcahamam": {
+  "ad": [
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221011102.tif",
+    "271648370"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 32768, 'height': 32768, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "boy": [
+   2205,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 1.7006595932964155,
+  "yz": [
+   0.0,
+   0.0,
+   6.0,
+   16.0
+  ],
+  "sn": 0.9901158809661865
+ },
+ "v2-rize-9": "ValueError('zero-size array to reduction operation fmin which has no identity')",
+ "v2-rize": {
+  "ad": [
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221110011.tif",
+    "291047653"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 32768, 'height': 32768, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "boy": [
+   2221,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 11.672443737663224,
+  "yz": [
+   0.0,
+   12.0,
+   21.0,
+   26.0
+  ],
+  "sn": 0.8586404323577881
+ },
+ "v2-antalya": {
+  "ad": [
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221012330.tif",
+    "227571612"
+   ],
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221012331.tif",
+    "190315977"
+   ],
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221012332.tif",
+    "293565200"
+   ],
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221012333.tif",
+    "17261117"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 32768, 'height': 32768, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "boy": [
+   2099,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 4.623442459242039,
+  "yz": [
+   0.0,
+   4.0,
+   11.0,
+   16.0
+  ],
+  "sn": 0.9613559246063232
+ },
+ "v2-ankara-9": "ValueError('zero-size array to reduction operation fmin which has no identity')",
+ "v2-ankara": {
+  "ad": [
+   [
+    "forests/v2/global/dinov3_global_chm_v2_ml3/chm/1221011123.tif",
+    "58189913"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 32768, 'height': 32768, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "boy": [
+   2188,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 0.6985166785301874,
+  "yz": [
+   0.0,
+   0.0,
+   3.0,
+   8.0
+  ],
+  "sn": 0.8307747840881348
+ },
+ "v1-bolu": {
+  "ad": [
+   [
+    "forests/v1/alsgedi_global_v6_float/chm/122101100.tif",
+    "885542484"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 65536, 'height': 65536, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [],
+  "boy": [
+   2210,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 4.711104885542815,
+  "yz": [
+   0.0,
+   0.0,
+   17.0,
+   25.0
+  ],
+  "sn": 3.1517837047576904
+ },
+ "v1-kizilcahamam": {
+  "ad": [
+   [
+    "forests/v1/alsgedi_global_v6_float/chm/122101110.tif",
+    "596658405"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 65536, 'height': 65536, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [],
+  "boy": [
+   2205,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 1.4613722824847417,
+  "yz": [
+   0.0,
+   0.0,
+   5.0,
+   15.0
+  ],
+  "sn": 1.4838004112243652
+ },
+ "v1-rize": {
+  "ad": [
+   [
+    "forests/v1/alsgedi_global_v6_float/chm/122111001.tif",
+    "444781189"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 65536, 'height': 65536, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [],
+  "boy": [
+   2221,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 5.099535522364748,
+  "yz": [
+   0.0,
+   5.0,
+   11.0,
+   15.0
+  ],
+  "sn": 1.3915793895721436
+ },
+ "v1-antalya": {
+  "ad": [
+   [
+    "forests/v1/alsgedi_global_v6_float/chm/122101233.tif",
+    "487963482"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 65536, 'height': 65536, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [],
+  "boy": [
+   2099,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 3.9519580923116635,
+  "yz": [
+   0.0,
+   2.0,
+   11.0,
+   16.0
+  ],
+  "sn": 1.859260082244873
+ },
+ "v1-ankara": {
+  "ad": [
+   [
+    "forests/v1/alsgedi_global_v6_float/chm/122101112.tif",
+    "252107480"
+   ]
+  ],
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': None, 'width': 65536, 'height': 65536, 'count': 1, 'crs': CRS.from_wkt('PROJCS[\"WGS 84 / Pseudo-Mercator\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Mercator_1SP\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"scale_factor\",1],PA",
+  "ust": [],
+  "boy": [
+   2188,
+   2237
+  ],
+  "enaz": 0.0,
+  "ort": 0.4749879253603391,
+  "yz": [
+   0.0,
+   0.0,
+   1.0,
+   8.0
+  ],
+  "sn": 0.7986650466918945
+ },
+ "ndvi-bolu": {
+  "k": "ndvi/2021/N40/ESA_WorldCover_10m_2021_v200_N40E031_NDVI.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': 255.0, 'width': 12000, 'height': 12000, 'count': 3, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"d",
+  "acik": [
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    150.0,
+    222.0,
+    239.0
+   ],
+   [
+    138.0,
+    202.0,
+    230.0
+   ],
+   [
+    123.0,
+    177.0,
+    214.0
+   ]
+  ]
+ },
+ "rgbnir-bolu": {
+  "k": "rgbnir/2021/N40/ESA_WorldCover_10m_2021_v200_N40E031_S2RGBNIR.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint16', 'nodata': 0.0, 'width': 12000, 'height': 12000, 'count': 4, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"de",
+  "acik": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    141.0,
+    394.0,
+    1277.0
+   ],
+   [
+    233.0,
+    463.0,
+    1177.0
+   ],
+   [
+    145.0,
+    293.0,
+    864.0
+   ],
+   [
+    802.0,
+    1991.0,
+    3059.0
+   ]
+  ]
+ },
+ "ndvi-kizilcahamam": {
+  "k": "ndvi/2021/N40/ESA_WorldCover_10m_2021_v200_N40E032_NDVI.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': 255.0, 'width': 12000, 'height': 12000, 'count': 3, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"d",
+  "acik": [
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    148.0,
+    201.0,
+    227.0
+   ],
+   [
+    142.0,
+    174.0,
+    219.0
+   ],
+   [
+    138.0,
+    163.0,
+    210.0
+   ]
+  ]
+ },
+ "rgbnir-kizilcahamam": {
+  "k": "rgbnir/2021/N40/ESA_WorldCover_10m_2021_v200_N40E032_S2RGBNIR.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint16', 'nodata': 0.0, 'width': 12000, 'height': 12000, 'count': 4, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"de",
+  "acik": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    285.0,
+    823.0,
+    1754.0
+   ],
+   [
+    357.0,
+    673.0,
+    1404.0
+   ],
+   [
+    201.0,
+    461.0,
+    1129.0
+   ],
+   [
+    1596.0,
+    2130.0,
+    2827.0
+   ]
+  ]
+ },
+ "ndvi-rize": {
+  "k": "ndvi/2021/N40/ESA_WorldCover_10m_2021_v200_N40E040_NDVI.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': 255.0, 'width': 12000, 'height': 12000, 'count': 3, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"d",
+  "acik": [
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    223.0,
+    233.0,
+    240.0
+   ],
+   [
+    202.0,
+    220.0,
+    231.0
+   ],
+   [
+    148.0,
+    199.0,
+    223.0
+   ]
+  ]
+ },
+ "rgbnir-rize": {
+  "k": "rgbnir/2021/N40/ESA_WorldCover_10m_2021_v200_N40E040_S2RGBNIR.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint16', 'nodata': 0.0, 'width': 12000, 'height': 12000, 'count': 4, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"de",
+  "acik": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    199.0,
+    309.0,
+    637.0
+   ],
+   [
+    289.0,
+    470.0,
+    832.0
+   ],
+   [
+    185.0,
+    290.0,
+    606.0
+   ],
+   [
+    1675.0,
+    2614.0,
+    3815.0
+   ]
+  ]
+ },
+ "ndvi-antalya": {
+  "k": "ndvi/2021/N36/ESA_WorldCover_10m_2021_v200_N36E030_NDVI.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': 255.0, 'width': 12000, 'height': 12000, 'count': 3, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"d",
+  "acik": [
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    165.0,
+    202.0,
+    226.0
+   ],
+   [
+    148.0,
+    189.0,
+    213.0
+   ],
+   [
+    141.0,
+    181.0,
+    207.0
+   ]
+  ]
+ },
+ "rgbnir-antalya": {
+  "k": "rgbnir/2021/N36/ESA_WorldCover_10m_2021_v200_N36E030_S2RGBNIR.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint16', 'nodata': 0.0, 'width': 12000, 'height': 12000, 'count': 4, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"de",
+  "acik": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    310.0,
+    628.0,
+    1614.0
+   ],
+   [
+    374.0,
+    595.0,
+    1259.0
+   ],
+   [
+    164.0,
+    367.0,
+    899.0
+   ],
+   [
+    1660.0,
+    2035.0,
+    2722.0
+   ]
+  ]
+ },
+ "ndvi-ankara": {
+  "k": "ndvi/2021/N39/ESA_WorldCover_10m_2021_v200_N39E032_NDVI.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint8', 'nodata': 255.0, 'width': 12000, 'height': 12000, 'count': 3, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"d",
+  "acik": [
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    132.0,
+    167.0,
+    215.0
+   ],
+   [
+    128.0,
+    153.0,
+    202.0
+   ],
+   [
+    124.0,
+    143.0,
+    183.0
+   ]
+  ]
+ },
+ "rgbnir-ankara": {
+  "k": "rgbnir/2021/N39/ESA_WorldCover_10m_2021_v200_N39E032_S2RGBNIR.tif",
+  "prof": "{'driver': 'GTiff', 'dtype': 'uint16', 'nodata': 0.0, 'width': 12000, 'height': 12000, 'count': 4, 'crs': CRS.from_wkt('GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"de",
+  "acik": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ust": [
+   2,
+   4,
+   8,
+   16
+  ],
+  "yz": [
+   [
+    512.0,
+    1185.0,
+    2475.0
+   ],
+   [
+    523.0,
+    961.0,
+    2165.0
+   ],
+   [
+    325.0,
+    740.0,
+    1872.0
+   ],
+   [
+    1275.0,
+    2142.0,
+    3283.0
+   ]
+  ]
+ }
+}
