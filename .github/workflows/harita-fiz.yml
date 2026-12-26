@@ -1,17 +1,18 @@
-name: Harita 20 m uydu ve orman
+name: Harita fiziki veri
 on:
   push:
     branches: [harita-fiz-is]
 permissions:
   contents: write
-concurrency: { group: harita-fiz-${{ github.sha }} }
+concurrency:
+  group: harita-fiz-${{ github.sha }}
 jobs:
   veri:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      matrix: { d: ["1", ""] }
+      matrix: { d: ["1", "0"] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,7 +21,7 @@ jobs:
           pip install -q numpy opencv-python-headless rasterio pillow
           mkdir -p /tmp/is && git fetch -q --depth 1 origin harita-uydu && git archive FETCH_HEAD | tar x -C /tmp/is
           cp scraper/harita/{coz.cpp,renk.py,cevre.py} /tmp/is/ && cd /tmp/is && g++ -O3 -march=native -fopenmp coz.cpp -o coz && ./coz && python cevre.py && ls -la | head -40
-      - run: DENE=${{ matrix.d }} python scraper/harita/karo20.py
+      - run: DENE=${{ matrix.d == '1' && '1' || '' }} python scraper/harita/karo20.py
       - name: Dala yaz
         run: |
           cd /tmp/cikti && ls | wc -l && du -sm . && git init -q -b karo20${{ matrix.d }} && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "20 m uydu ve orman" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" karo20${{ matrix.d }}
