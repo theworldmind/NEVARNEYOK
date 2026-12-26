@@ -10,6 +10,6 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scraper/harita/genis.py
+      - run: T="${{ github.token }}" python3 scraper/harita/genis.py
       - run: |
           cd /tmp/cikti && git init -q -b harita-genis && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "geniş çevre" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" harita-genis
