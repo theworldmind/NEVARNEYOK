@@ -11,5 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          pip install -q duckdb shapely ijson; mkdir -p /tmp/cikti; python3 -u scraper/harita/acikbina.py; ls -la /tmp/cikti
-      - run: cd /tmp/cikti && git init -q -b acikbina-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" acikbina-is
+          pip install -q duckdb shapely ijson numpy; mkdir -p /tmp/cikti; python3 -u scraper/harita/il81.py; ls -la /tmp/cikti
+      - run: cd /tmp/cikti && git init -q -b il81-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" il81-is
