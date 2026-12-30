@@ -21,7 +21,7 @@ class H(osmium.SimpleHandler):
         if t.get('aerialway') in('cable_car','gondola','chair_lift','mixed_lift'):O['C'].append([t['aerialway'],t.get('name',''),r(g())])
     def area(s,a):
         t=a.tags;h=t.get('historic');b=t.get('building')
-        k='K' if (h in('castle','fort','fortress') or b=='castle') and t.get('castle_type') not in('palace','stately','manor','kremlin') else 'T' if h in('theatre','amphitheatre','odeon','stadium') or t.get('theatre:type')=='amphi' or (t.get('building')=='ruins' and 'iyatro' in t.get('name','')) or t.get('archaeological_site')=='theatre' or 'Antik Tiyatro' in t.get('name','') else 'G' if t.get('generator:source')=='solar' or t.get('plant:source')=='solar' or t.get('man_made')=='solar_plant' else 0
+        k='K' if (h in('castle','fort','fortress') or b=='castle') and t.get('castle_type') not in('palace','stately','manor','kremlin') else 'T' if h in('theatre','amphitheatre','odeon','stadium') or t.get('theatre:type')=='amphi' or (t.get('building')=='ruins' and 'iyatro' in t.get('name','')) or t.get('archaeological_site')=='theatre' or 'Antik Tiyatro' in t.get('name','') or (h and any(q in t.get('name','')+t.get('name:en','') for q in('iyatro','Theatre','Theater','Odeon'))) or (b and h and 'theat' in t.get('name:en','').lower()) or (t.get('tourism')=='attraction' and any(q in t.get('name','') for q in('iyatro','Theatre','Theater','Odeon'))) else 'G' if t.get('generator:source')=='solar' or t.get('plant:source')=='solar' or t.get('man_made')=='solar_plant' else 0
         if k:
             try:L=[[(p.lon,p.lat) for p in q] for q in a.outer_rings()]
             except Exception:return
