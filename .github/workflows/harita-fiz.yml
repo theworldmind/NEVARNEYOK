@@ -1,4 +1,4 @@
-name: Harita bilinen yerler ve bina türleri
+name: Harita canlı veri
 on:
   push:
     branches: [harita-fiz-is]
@@ -13,6 +13,5 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool && pip install -q osmium
           curl -sSfL -o /tmp/tr.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
-          mkdir -p /tmp/cikti; for u in https://qrank.toolforge.org/download/qrank.csv.gz https://qrank.wmcloud.org/download/qrank.csv.gz; do curl -sSfL -m 900 -o /tmp/qrank.csv.gz $u && break || true; done; ls -la /tmp/qrank.csv.gz || true
-          python3 scraper/harita/unlu.py /tmp/tr.pbf; ls -la /tmp/cikti
-      - run: cd /tmp/cikti && git init -q -b unlu && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bilinen yerler ve bina türleri" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" unlu
+          mkdir -p /tmp/cikti; python3 scraper/harita/canli.py /tmp/tr.pbf; ls -la /tmp/cikti
+      - run: cd /tmp/cikti && git init -q -b canli-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "canlı harita verisi" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" canli-is
