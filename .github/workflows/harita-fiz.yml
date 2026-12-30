@@ -7,9 +7,9 @@ permissions:
 jobs:
   veri:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - run: |
-          pip install -q duckdb numpy rasterio; mkdir -p /tmp/cikti; python3 -u scraper/harita/yapi81.py; ls -la /tmp/cikti
-      - run: cd /tmp/cikti && git init -q -b yapi81-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" yapi81-is
+          pip install -q duckdb numpy shapely; mkdir -p /tmp/cikti; python3 -u scraper/harita/msek.py; ls -la /tmp/cikti
+      - run: cd /tmp/cikti && git init -q -b msek-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" msek-is
