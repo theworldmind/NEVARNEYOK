@@ -7,9 +7,9 @@ permissions:
 jobs:
   veri:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - run: |
-          pip install -q duckdb shapely; mkdir -p /tmp/cikti; python3 scraper/harita/bosluk.py; ls -la /tmp/cikti
-      - run: cd /tmp/cikti && git init -q -b bosluk-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bosluk-is
+          pip install -q duckdb shapely ijson; mkdir -p /tmp/cikti; python3 -u scraper/harita/acikbina.py; ls -la /tmp/cikti
+      - run: cd /tmp/cikti && git init -q -b acikbina-is && git add . && git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "bina kaynakları karşılaştırması" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" acikbina-is
