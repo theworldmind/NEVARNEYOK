@@ -7,9 +7,9 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u kesif.py 2>&1 | tee gunluk.txt
+      - run: timeout 2400 python3 -u kesif.py 2>&1 | tee gunluk.txt
       - run: |
           mkdir o; cp kesif.json gunluk.txt o/ || true; cd o; git init -q -b uydu-kesif-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "keşif"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-kesif-sonuc
