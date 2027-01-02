@@ -1,0 +1,14 @@
+name: Referans fotoğraf
+on:
+  push:
+    branches: [foto-is]
+permissions:
+  contents: write
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -u ara.py 2>&1 | tee gunluk.txt; cp gunluk.txt o/; cd o; git init -q -b foto-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "referans"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" foto-sonuc
