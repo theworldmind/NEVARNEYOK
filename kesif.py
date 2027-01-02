@@ -13,7 +13,7 @@ def ls(p,d='/'):
 for p in('data/','stac/','data/json/','data/tif/'):
     r=ls(p);print(p,len(r),r[:12],flush=True)
 S={}
-Z=[z for z in ls('data/json/') if re.search(r'zone=3[5-8][ST]/',z)]
+Z=[z for z in ls('data/json/') if re.search(r'zone=3[5-8]N/',z)]
 print('dilimler',Z,flush=True)
 for z in Z:
     R=ls(z);print(z,len(R),R[:4],flush=True)
