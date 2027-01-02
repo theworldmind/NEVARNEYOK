@@ -1,0 +1,49 @@
+name: Bahar taraması
+on:
+  push:
+    branches: [bahar-is]
+permissions:
+  contents: write
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.l.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "m=$(python3 -c "import json;print(json.dumps([l.strip() for l in open('calis.txt') if l.strip()]))")" >> $GITHUB_OUTPUT
+  oku:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        p: ${{ fromJson(needs.liste.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q rasterio numpy scipy pillow
+      - run: python3 -u oku.py ${{ matrix.p }}
+      - id: ad
+        run: echo "ad=$(echo '${{ matrix.p }}' | tr ' ' '_')" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p_${{ steps.ad.outputs.ad }}
+          path: cikti
+  topla:
+    needs: oku
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: gelen
+          merge-multiple: true
+      - run: |
+          cd gelen; ls | wc -l; du -sh .
+          for k in 0 1 2 3; do mkdir ../b$k; done
+          i=0; for o in o_*.json; do s=${o#o_}; s=${s%.json}; mv *_$s.* ../b$((i%4))/; i=$((i+1)); done
+          for k in 0 1 2 3; do cd ../b$k; git init -q -b bahar-$k; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "parsel sonuçları $k"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bahar-$k; done
