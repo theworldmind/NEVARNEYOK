@@ -1,29 +1,17 @@
-import json,urllib.request as U,re,concurrent.futures as cf,time,collections
+import json,urllib.request as U,re,io,concurrent.futures as cf
+from PIL import Image
 B='https://satellogic-earthview.s3.us-west-2.amazonaws.com/'
-def ls(p,d='/'):
-    o=[];t=''
-    while 1:
-        for i in range(4):
-            try:b=U.urlopen(B+'?list-type=2&prefix='+U.quote(p)+('&delimiter=/' if d else '')+t,timeout=60).read().decode();break
-            except Exception as e:time.sleep(2);b=''
-        o+=re.findall(r'<Prefix>([^<]+)</Prefix>',b)[1:] if d else re.findall(r'<Key>([^<]+)</Key>',b)
-        m=re.search(r'<NextContinuationToken>([^<]+)<',b)
-        if not m:return o
-        t='&continuation-token='+U.quote(m[1],safe='')
-for p in('data/','stac/','data/json/','data/tif/'):
-    r=ls(p);print(p,len(r),r[:12],flush=True)
-S={}
-Z=[z for z in ls('data/json/') if re.search(r'zone=3[5-8]N/',z)]
-print('dilimler',Z,flush=True)
-for z in Z:
-    R=ls(z);print(z,len(R),R[:4],flush=True)
-    S[z]=R
-json.dump(S,open('kesif.json','w'))
-# birer örnek
-n=0
-for z in S:
-    if S[z]:
-        k=ls(S[z][0],None);print('örnek',len(k),k[:3],flush=True)
-        for x in k:
-            if x.endswith('.json'):print(U.urlopen(B+x).read().decode()[:1800]);n+=1;break
-    if n>1:break
+def f(q):
+    z,x,y=q
+    try:
+        b=U.urlopen(B+f'?list-type=2&prefix=data/png/zone={z}N/region={x}_{y}/',timeout=40).read().decode();k=re.findall('<Key>([^<]+)<',b)
+        return (Image.open(io.BytesIO(U.urlopen(B+k[0],timeout=60).read())).convert('RGB'),k[0]) if k else None
+    except Exception as e:print(e);return None
+for il,m in json.load(open('istek.json')).items():
+    s=Image.new('RGB',(1536,1536))
+    with cf.ThreadPoolExecutor(16) as ex:
+        for i,r in enumerate(ex.map(f,m)):
+            if r:
+                s.paste(r[0].resize((384,384)),(i//4*384,i%4*384))
+                if i==0:print(il,r[1],r[0].size)
+    s.save(f'o/satl_{il}.jpg',quality=92)

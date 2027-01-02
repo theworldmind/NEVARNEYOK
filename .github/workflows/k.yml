@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           mkdir o
-          true 
-          (pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q sen2sr mlstac matplotlib scikit-image einops rasterio pillow numpy && pip show sen2sr | grep -i licen; python3 -u sr.py) > o/sr.txt 2>&1 || true
+          pip install -q pillow; python3 -u kesif.py > o/gunluk.txt 2>&1
+          true
           wait; cp kesif.json o/ || true
           cd o; git init -q -b uydu-kesif-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "keşif"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-kesif-sonuc
