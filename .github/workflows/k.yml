@@ -9,12 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - uses: actions/checkout@v4
       - run: |
           sudo apt-get install -qq -y osmium-tool >/dev/null
           (curl -fsSL --speed-limit 400000 --speed-time 40 -o t.pbf https://download.openstreetmap.fr/extracts/europe/turkey-latest.osm.pbf || curl -fsSL --speed-limit 400000 --speed-time 40 -o t.pbf https://download.openstreetmap.fr/extracts/asia/turkey-latest.osm.pbf || curl -fsSL --retry 3 -o t.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf); ls -la t.pbf
           mkdir o
-          osmium tags-filter -o p.pbf t.pbf wr/building:part
-          osmium export -a type,id -o o/parca.geojsonseq -f geojsonseq --geometry-types=polygon p.pbf
-          osmium tags-filter -o q.pbf t.pbf wr/building=public,government,civic,mosque,church,synagogue,cathedral,university,college,school,hospital,hotel,stadium,sports_hall,sports_centre,train_station,transportation,museum,library,commercial,retail,office,warehouse,industrial,palace,castle,tower,parliament,supermarket,mall,kindergarten,dormitory,grandstand,hangar,monument wr/roof:shape wr/building:colour wr/roof:colour wr/building:material wr/amenity=library,townhall,courthouse,theatre,hospital,university,place_of_worship,parliament wr/tourism=museum wr/office=government wr/height wr/shop=mall wr/leisure=stadium
-          osmium export -a type,id -o o/ozel.geojsonseq -f geojsonseq --geometry-types=polygon q.pbf
-          cd o; wc -l *; gzip -9 *; ls -la; split -b 90M ozel.geojsonseq.gz ozel.gz. ; rm ozel.geojsonseq.gz; git init -q -b uydu-yapi; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "osm yapı ayrıntısı"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-yapi
+          osmium tags-filter -o p.pbf t.pbf wr/building wr/building:part
+          osmium export -a type,id -f geojsonseq --geometry-types=polygon p.pbf | python3 buyuk.py | tee o/g.txt
+          cd o; ls -la; split -b 90M bina.jsonl.gz bina.gz. ; rm bina.jsonl.gz; git init -q -b uydu-yapi; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "osm binaları"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-yapi
