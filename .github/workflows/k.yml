@@ -7,16 +7,10 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
+      - uses: actions/checkout@v4
       - run: |
-          sudo apt-get install -qq -y osmium-tool >/dev/null
-          curl -sSL -o t.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
           mkdir o
-          osmium tags-filter -o s.pbf t.pbf wr/landuse=greenhouse_horticulture wr/building=greenhouse
-          osmium export -o o/sera.geojsonseq -f geojsonseq --geometry-types=polygon s.pbf
-          osmium tags-filter -o g.pbf t.pbf wr/plant:source=solar wr/power=generator wr/generator:source=solar
-          osmium export -o o/gunes.geojsonseq -f geojsonseq --geometry-types=polygon g.pbf
-          osmium tags-filter -o q.pbf t.pbf wr/landuse=quarry,landfill,construction wr/aeroway=runway,apron,aerodrome
-          osmium export -o o/ocak.geojsonseq -f geojsonseq --geometry-types=polygon q.pbf
-          cd o; wc -l *; gzip *; git init -q -b uydu-kesif-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "osm sera, güneş, ocak"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-kesif-sonuc
+          (pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -q sen2sr mlstac matplotlib scikit-image einops rasterio pillow numpy; python3 -u sr2.py) > o/sr.txt 2>&1 || true
+          cd o; git init -q -b uydu-keskin; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "onaylı yerler keskin"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-keskin
