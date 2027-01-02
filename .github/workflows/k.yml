@@ -7,12 +7,16 @@ permissions:
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
       - run: |
+          sudo apt-get install -qq -y osmium-tool >/dev/null
+          curl -sSL -o t.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
           mkdir o
-          pip install -q pillow; python3 -u kesif.py > o/gunluk.txt 2>&1
-          true
-          wait; cp kesif.json o/ || true
-          cd o; git init -q -b uydu-kesif-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "keşif"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-kesif-sonuc
+          osmium tags-filter -o s.pbf t.pbf wr/landuse=greenhouse_horticulture wr/building=greenhouse
+          osmium export -o o/sera.geojsonseq -f geojsonseq --geometry-types=polygon s.pbf
+          osmium tags-filter -o g.pbf t.pbf wr/plant:source=solar wr/power=generator wr/generator:source=solar
+          osmium export -o o/gunes.geojsonseq -f geojsonseq --geometry-types=polygon g.pbf
+          osmium tags-filter -o q.pbf t.pbf wr/landuse=quarry,landfill,construction wr/aeroway=runway,apron,aerodrome
+          osmium export -o o/ocak.geojsonseq -f geojsonseq --geometry-types=polygon q.pbf
+          cd o; wc -l *; gzip *; git init -q -b uydu-kesif-sonuc; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "osm sera, güneş, ocak"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" uydu-kesif-sonuc
