@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 12
+      max-parallel: 10
       matrix:
         p: ${{ fromJson(needs.liste.outputs.m) }}
     steps:
@@ -43,4 +43,7 @@ jobs:
           path: gelen
           merge-multiple: true
       - run: |
-          D=$(cat cikis.txt); cd gelen; ls -la | head -50; git init -q -b $D; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "parsel sonuçları"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" $D
+          cd gelen; ls | wc -l; du -sh .
+          for k in 0 1 2 3; do mkdir ../b$k; done
+          i=0; for o in o_*.json; do s=${o#o_}; s=${s%.json}; mv *_$s.* ../b$((i%4))/; i=$((i+1)); done
+          for k in 0 1 2 3; do cd ../b$k; git init -q -b parsel-$k; git add .; git -c user.name=nvny -c user.email=nvny@users.noreply.github.com commit -qm "parsel sonuçları $k"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" parsel-$k; done
